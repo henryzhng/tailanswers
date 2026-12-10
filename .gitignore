@@ -1,0 +1,6 @@
+.venv/
+.cache/
+__pycache__/
+*.egg-info/
+build/
+assets/tailanswers-references-v1.0.tar.gz

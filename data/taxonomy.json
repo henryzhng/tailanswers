@@ -1,0 +1,921 @@
+{
+  "source_taxonomy_version": "0.4",
+  "domains": [
+    {
+      "domain_id": "ANI",
+      "name": "Animals",
+      "leaves": [
+        {
+          "leaf_id": "ANI.MAM",
+          "name": "Mammals",
+          "question_noun": "mammal",
+          "definition": "Any mammal species or well-known group of mammals, wild or domestic, living or recently extinct.",
+          "exclusions": "Breed names that are proper nouns."
+        },
+        {
+          "leaf_id": "ANI.BRD",
+          "name": "Birds",
+          "question_noun": "bird",
+          "definition": "Any bird species or well-known group of birds, wild or domestic, living or recently extinct.",
+          "exclusions": "Breed names that are proper nouns."
+        },
+        {
+          "leaf_id": "ANI.FSH",
+          "name": "Fish",
+          "question_noun": "fish",
+          "definition": "Any fish (bony, cartilaginous or jawless) species or well-known group of fish.",
+          "exclusions": "Shellfish, cetaceans and other non-fish called 'fish' (starfish, jellyfish, cuttlefish)."
+        },
+        {
+          "leaf_id": "ANI.REP",
+          "name": "Reptiles",
+          "question_noun": "reptile",
+          "definition": "Any reptile: snakes, lizards, turtles and tortoises, crocodilians, tuatara, and extinct reptiles commonly named as such.",
+          "exclusions": "Amphibians."
+        },
+        {
+          "leaf_id": "ANI.AMP",
+          "name": "Amphibians",
+          "question_noun": "amphibian",
+          "definition": "Any amphibian: frogs, toads, salamanders, newts, caecilians.",
+          "exclusions": "Reptiles."
+        },
+        {
+          "leaf_id": "ANI.INS",
+          "name": "Insects",
+          "question_noun": "insect",
+          "definition": "Any insect species or well-known group of insects, including larval names (e.g. maggot).",
+          "exclusions": "Spiders, mites, ticks, centipedes and other non-insect arthropods."
+        },
+        {
+          "leaf_id": "ANI.MOL",
+          "name": "Mollusks",
+          "question_noun": "mollusk",
+          "definition": "Any mollusk: snails, slugs, bivalves, cephalopods, chitons and related groups.",
+          "exclusions": "Crustaceans and other non-mollusk shellfish."
+        },
+        {
+          "leaf_id": "ANI.CRU",
+          "name": "Crustaceans",
+          "question_noun": "crustacean",
+          "definition": "Any crustacean: crabs, lobsters, shrimps, barnacles, krill, woodlice and related groups.",
+          "exclusions": "Mollusks and insects."
+        }
+      ]
+    },
+    {
+      "domain_id": "PLT",
+      "name": "Plants and fungi",
+      "leaves": [
+        {
+          "leaf_id": "PLT.TRE",
+          "name": "Trees",
+          "question_noun": "tree",
+          "definition": "A kind of tree: a woody perennial plant usually with a single main trunk.",
+          "exclusions": "Shrubs that never reach tree form; the wood or fruit of a tree as opposed to the tree."
+        },
+        {
+          "leaf_id": "PLT.SHR",
+          "name": "Shrubs",
+          "question_noun": "shrub",
+          "definition": "A kind of shrub or bush: a woody plant smaller than a tree, usually with several stems.",
+          "exclusions": "Plants that are normally trees."
+        },
+        {
+          "leaf_id": "PLT.GRS",
+          "name": "Grasses, sedges and cereals",
+          "question_noun": "grass, sedge or rush",
+          "definition": "A grass, sedge, rush or cereal plant.",
+          "exclusions": "Lawn-care or hay products as opposed to plants."
+        },
+        {
+          "leaf_id": "PLT.HRB",
+          "name": "Herbs (culinary and medicinal)",
+          "question_noun": "herb",
+          "definition": "A plant valued for flavoring, scent or medicinal use, such as the culinary herbs.",
+          "exclusions": "None."
+        },
+        {
+          "leaf_id": "PLT.FRN",
+          "name": "Ferns and fern allies",
+          "question_noun": "fern",
+          "definition": "A fern, including horsetails.",
+          "exclusions": "Flowering plants with fern-like leaves."
+        },
+        {
+          "leaf_id": "PLT.VIN",
+          "name": "Vines and climbing plants",
+          "question_noun": "vine or climbing plant",
+          "definition": "A plant that climbs, trails or twines, such as ivy, wisteria or clematis.",
+          "exclusions": "Ground covers that do not climb."
+        },
+        {
+          "leaf_id": "PLT.FLW",
+          "name": "Flowering ornamental plants",
+          "question_noun": "flower",
+          "definition": "A plant grown mainly for its flowers.",
+          "exclusions": "None."
+        },
+        {
+          "leaf_id": "PLT.FUN",
+          "name": "Fungi",
+          "question_noun": "fungus",
+          "definition": "A fungus, including mushrooms, molds, yeasts, rusts and smuts.",
+          "exclusions": "Lichens; slime molds."
+        }
+      ]
+    },
+    {
+      "domain_id": "FOD",
+      "name": "Food and drink",
+      "leaves": [
+        {
+          "leaf_id": "FOD.FRU",
+          "name": "Fruits",
+          "question_noun": "fruit",
+          "definition": "A fruit eaten as food.",
+          "exclusions": "None."
+        },
+        {
+          "leaf_id": "FOD.VEG",
+          "name": "Vegetables",
+          "question_noun": "vegetable",
+          "definition": "A plant part eaten as a savory food.",
+          "exclusions": "Herbs and spices."
+        },
+        {
+          "leaf_id": "FOD.CHS",
+          "name": "Cheeses",
+          "question_noun": "cheese",
+          "definition": "A kind of cheese.",
+          "exclusions": "Brand names."
+        },
+        {
+          "leaf_id": "FOD.BRD",
+          "name": "Breads and baked goods",
+          "question_noun": "bread or baked good",
+          "definition": "A kind of bread, roll, flatbread, pastry, cake or other baked item.",
+          "exclusions": "Unbaked desserts."
+        },
+        {
+          "leaf_id": "FOD.DES",
+          "name": "Desserts and confectionery",
+          "question_noun": "dessert or sweet",
+          "definition": "A dessert, confection or sweet.",
+          "exclusions": "Ordinary fruit served plain."
+        },
+        {
+          "leaf_id": "FOD.DSH",
+          "name": "Savory dishes",
+          "question_noun": "savory dish",
+          "definition": "A named prepared savory dish, such as a stew, soup or casserole type.",
+          "exclusions": "Single ingredients; desserts."
+        },
+        {
+          "leaf_id": "FOD.CND",
+          "name": "Condiments, sauces and spices",
+          "question_noun": "condiment, sauce or spice",
+          "definition": "A condiment, sauce, dressing or spice used to flavor food.",
+          "exclusions": "Main ingredients."
+        },
+        {
+          "leaf_id": "FOD.BEV",
+          "name": "Beverages",
+          "question_noun": "drink",
+          "definition": "A beverage, alcoholic or non-alcoholic.",
+          "exclusions": "Brand names."
+        }
+      ]
+    },
+    {
+      "domain_id": "ERT",
+      "name": "Earth and environment",
+      "leaves": [
+        {
+          "leaf_id": "ERT.LND",
+          "name": "Landforms",
+          "question_noun": "landform",
+          "definition": "A natural landform or terrain feature on land (hills, valleys, plateaus, canyons).",
+          "exclusions": "Bodies of water."
+        },
+        {
+          "leaf_id": "ERT.CST",
+          "name": "Coastal features",
+          "question_noun": "natural coastal feature",
+          "definition": "A natural feature of coasts and shorelines (spits, coves, atolls, estuaries).",
+          "exclusions": "Man-made harbor structures."
+        },
+        {
+          "leaf_id": "ERT.GLC",
+          "name": "Glacial and ice features",
+          "question_noun": "glacial or ice feature",
+          "definition": "A landform or ice feature made by glaciers or ice (moraines, eskers, crevasses, icebergs).",
+          "exclusions": "Weather events such as snowfall."
+        },
+        {
+          "leaf_id": "ERT.WAT",
+          "name": "Bodies of water and watercourses",
+          "question_noun": "body of water",
+          "definition": "A natural or artificial body of water or watercourse (lakes, ponds, creeks, canals).",
+          "exclusions": "Proper names of specific lakes or rivers."
+        },
+        {
+          "leaf_id": "ERT.WTH",
+          "name": "Weather, atmospheric phenomena and clouds",
+          "question_noun": "weather phenomenon",
+          "definition": "A weather event, atmospheric phenomenon, wind type, form of precipitation or cloud type.",
+          "exclusions": "Climate zones; seasons."
+        },
+        {
+          "leaf_id": "ERT.ECO",
+          "name": "Ecosystems, biomes and habitats",
+          "question_noun": "ecosystem or habitat",
+          "definition": "A type of ecosystem, biome or natural habitat (tundra, savanna, marsh, reef).",
+          "exclusions": "Specific named places."
+        },
+        {
+          "leaf_id": "ERT.SED",
+          "name": "Soils and sediments",
+          "question_noun": "soil or sediment",
+          "definition": "A type of soil, sediment or loose deposit (loam, silt, loess, marl).",
+          "exclusions": "Solid rocks (MAT.ROC)."
+        },
+        {
+          "leaf_id": "ERT.HAZ",
+          "name": "Natural hazards and disasters",
+          "question_noun": "natural disaster",
+          "definition": "A kind of natural hazard or disaster (earthquake, avalanche, lahar, tsunami).",
+          "exclusions": "Human-made disasters."
+        }
+      ]
+    },
+    {
+      "domain_id": "MAT",
+      "name": "Materials and substances",
+      "leaves": [
+        {
+          "leaf_id": "MAT.MIN",
+          "name": "Minerals",
+          "question_noun": "mineral",
+          "definition": "A naturally occurring mineral species or well-known mineral group.",
+          "exclusions": "Rocks (aggregates of minerals); man-made compounds."
+        },
+        {
+          "leaf_id": "MAT.GEM",
+          "name": "Gemstones",
+          "question_noun": "gemstone",
+          "definition": "A mineral or organic material cut or polished as a gem.",
+          "exclusions": "Imitation gems."
+        },
+        {
+          "leaf_id": "MAT.ROC",
+          "name": "Rocks",
+          "question_noun": "type of rock",
+          "definition": "A kind of rock (igneous, sedimentary or metamorphic).",
+          "exclusions": "Individual minerals; loose sediments."
+        },
+        {
+          "leaf_id": "MAT.MET",
+          "name": "Metals",
+          "question_noun": "metallic element",
+          "definition": "A metallic chemical element.",
+          "exclusions": "Alloys (MAT.ALY)."
+        },
+        {
+          "leaf_id": "MAT.ALY",
+          "name": "Alloys",
+          "question_noun": "alloy",
+          "definition": "A named metal alloy (bronze, pewter, electrum).",
+          "exclusions": "Pure elements."
+        },
+        {
+          "leaf_id": "MAT.BLD",
+          "name": "Construction and ceramic materials",
+          "question_noun": "building material",
+          "definition": "A material used in construction, masonry or ceramics (concrete, stucco, terracotta, porcelain).",
+          "exclusions": "Tools; finished structures."
+        },
+        {
+          "leaf_id": "MAT.PLY",
+          "name": "Plastics, resins and polymers",
+          "question_noun": "plastic or polymer",
+          "definition": "A plastic, synthetic or natural resin, rubber or other polymer material.",
+          "exclusions": "Brand names that are not in generic use."
+        },
+        {
+          "leaf_id": "MAT.FIB",
+          "name": "Fibers",
+          "question_noun": "textile fiber",
+          "definition": "A natural or synthetic fiber used for textiles, rope or paper (jute, sisal, nylon).",
+          "exclusions": "Woven fabrics (HOU.FAB)."
+        }
+      ]
+    },
+    {
+      "domain_id": "SCI",
+      "name": "Science and mathematics",
+      "leaves": [
+        {
+          "leaf_id": "SCI.ANA",
+          "name": "Anatomy",
+          "question_noun": "part of the human body",
+          "definition": "A named part of the human body: organ, bone, muscle, gland, vessel or region.",
+          "exclusions": "Cells and organelles (SCI.CEL)."
+        },
+        {
+          "leaf_id": "SCI.CEL",
+          "name": "Cells and cell structures",
+          "question_noun": "cell type or cell structure",
+          "definition": "A type of cell or a structure inside or on a cell (neuron, ribosome, cilium).",
+          "exclusions": "Whole organs."
+        },
+        {
+          "leaf_id": "SCI.MIC",
+          "name": "Microorganisms",
+          "question_noun": "microorganism",
+          "definition": "A microorganism or well-known microbial group (bacteria, protists, microscopic algae), named by a common noun.",
+          "exclusions": "Capitalized binomial or genus names used as proper names."
+        },
+        {
+          "leaf_id": "SCI.CHM",
+          "name": "Chemical compounds",
+          "question_noun": "chemical compound",
+          "definition": "A named chemical compound or common chemical substance (ammonia, benzene, glucose).",
+          "exclusions": "Elements alone; brand names."
+        },
+        {
+          "leaf_id": "SCI.AST",
+          "name": "Astronomical objects",
+          "question_noun": "type of astronomical object",
+          "definition": "A kind of astronomical object or phenomenon (comet, quasar, nebula), not a named individual body.",
+          "exclusions": "Proper names of planets, stars and constellations."
+        },
+        {
+          "leaf_id": "SCI.GEO",
+          "name": "Geometric shapes",
+          "question_noun": "geometric shape",
+          "definition": "A named geometric figure or solid (rhombus, nonagon, torus).",
+          "exclusions": "Non-geometric mathematical terms."
+        },
+        {
+          "leaf_id": "SCI.UNT",
+          "name": "Units of measurement",
+          "question_noun": "unit of measurement",
+          "definition": "A named unit of measurement, including historical and non-SI units.",
+          "exclusions": "Abbreviations and symbols."
+        },
+        {
+          "leaf_id": "SCI.DIS",
+          "name": "Diseases and medical conditions",
+          "question_noun": "disease or medical condition",
+          "definition": "A named disease, disorder or medical condition (measles, gout, rickets).",
+          "exclusions": "Symptoms alone; eponymous names that are proper nouns."
+        }
+      ]
+    },
+    {
+      "domain_id": "TOL",
+      "name": "Tools and machines",
+      "leaves": [
+        {
+          "leaf_id": "TOL.HND",
+          "name": "Hand tools",
+          "question_noun": "hand tool",
+          "definition": "A tool held and worked by hand, such as a hammer, chisel or wrench.",
+          "exclusions": "None."
+        },
+        {
+          "leaf_id": "TOL.MSR",
+          "name": "Measuring instruments",
+          "question_noun": "measuring instrument",
+          "definition": "An instrument for measuring a physical quantity (barometer, caliper, hygrometer).",
+          "exclusions": "Units of measurement."
+        },
+        {
+          "leaf_id": "TOL.FST",
+          "name": "Fasteners",
+          "question_noun": "fastener",
+          "definition": "A device that joins or holds things together (rivet, dowel, grommet, toggle).",
+          "exclusions": "Adhesives."
+        },
+        {
+          "leaf_id": "TOL.KIT",
+          "name": "Kitchen implements",
+          "question_noun": "cooking utensil",
+          "definition": "A utensil, tool or vessel used to prepare or cook food (whisk, colander, mandoline).",
+          "exclusions": "Tableware used for eating (HOU.TAB)."
+        },
+        {
+          "leaf_id": "TOL.MPT",
+          "name": "Machine parts",
+          "question_noun": "mechanical part",
+          "definition": "A mechanical component of a machine or engine (cam, piston, sprocket, flywheel).",
+          "exclusions": "Whole machines; electronic components."
+        },
+        {
+          "leaf_id": "TOL.AGR",
+          "name": "Garden and farm tools",
+          "question_noun": "garden or farm tool",
+          "definition": "A tool or implement used in gardening or farming (hoe, scythe, harrow, dibble).",
+          "exclusions": "Large self-propelled vehicles."
+        },
+        {
+          "leaf_id": "TOL.MED",
+          "name": "Medical and surgical instruments",
+          "question_noun": "medical instrument",
+          "definition": "An instrument used in medicine, surgery or dentistry (scalpel, forceps, speculum).",
+          "exclusions": "Drugs; large imaging machines."
+        },
+        {
+          "leaf_id": "TOL.CON",
+          "name": "Containers and vessels",
+          "question_noun": "container",
+          "definition": "A kind of container or vessel for holding, storing or carrying things (barrel, ewer, amphora, demijohn).",
+          "exclusions": "Vehicles; buildings and rooms."
+        }
+      ]
+    },
+    {
+      "domain_id": "BLT",
+      "name": "Built environment and transport",
+      "leaves": [
+        {
+          "leaf_id": "BLT.ARC",
+          "name": "Architectural elements",
+          "question_noun": "architectural element",
+          "definition": "A structural or decorative element of a building (lintel, cornice, buttress, gable).",
+          "exclusions": "Whole buildings; rooms."
+        },
+        {
+          "leaf_id": "BLT.DWL",
+          "name": "Dwellings and shelters",
+          "question_noun": "type of dwelling",
+          "definition": "A kind of house, dwelling or shelter (yurt, bungalow, igloo, chalet).",
+          "exclusions": "Non-residential buildings."
+        },
+        {
+          "leaf_id": "BLT.BLD",
+          "name": "Non-residential buildings and structures",
+          "question_noun": "type of building",
+          "definition": "A kind of building or structure, dwellings included (silo, pagoda, granary, lighthouse).",
+          "exclusions": "Rooms."
+        },
+        {
+          "leaf_id": "BLT.RMS",
+          "name": "Rooms",
+          "question_noun": "room",
+          "definition": "A kind of room or interior space (pantry, scullery, vestibule, attic).",
+          "exclusions": "Whole buildings."
+        },
+        {
+          "leaf_id": "BLT.RTE",
+          "name": "Roads, routes and paths",
+          "question_noun": "road, route or path",
+          "definition": "A kind of road, street, path or route (avenue, boulevard, causeway, towpath).",
+          "exclusions": "Proper names of specific roads."
+        },
+        {
+          "leaf_id": "BLT.VEH",
+          "name": "Land vehicles",
+          "question_noun": "land vehicle",
+          "definition": "A kind of land vehicle, motorized or not (sedan, tram, rickshaw, landau).",
+          "exclusions": "Brand and model names."
+        },
+        {
+          "leaf_id": "BLT.AIR",
+          "name": "Aircraft",
+          "question_noun": "aircraft",
+          "definition": "A kind of aircraft (biplane, glider, airship, autogyro).",
+          "exclusions": "Brand and model names; spacecraft."
+        },
+        {
+          "leaf_id": "BLT.WCR",
+          "name": "Watercraft",
+          "question_noun": "boat or ship",
+          "definition": "A kind of boat, ship or other watercraft (ketch, dhow, sampan, galleon).",
+          "exclusions": "Names of individual ships."
+        }
+      ]
+    },
+    {
+      "domain_id": "HOU",
+      "name": "Household and clothing",
+      "leaves": [
+        {
+          "leaf_id": "HOU.GAR",
+          "name": "Garments",
+          "question_noun": "garment",
+          "definition": "An article of clothing worn on the body (tunic, kimono, cardigan, sarong).",
+          "exclusions": "Headwear, footwear and jewelry (own leaves)."
+        },
+        {
+          "leaf_id": "HOU.HED",
+          "name": "Headwear",
+          "question_noun": "type of hat or headwear",
+          "definition": "A hat, cap, hood or other headwear (fedora, beret, turban, bonnet).",
+          "exclusions": "Hairstyles."
+        },
+        {
+          "leaf_id": "HOU.FTW",
+          "name": "Footwear",
+          "question_noun": "type of footwear",
+          "definition": "A kind of shoe, boot, sandal or other footwear (moccasin, clog, espadrille).",
+          "exclusions": "Brand names; hosiery."
+        },
+        {
+          "leaf_id": "HOU.JWL",
+          "name": "Jewelry and accessories",
+          "question_noun": "piece of jewelry",
+          "definition": "A kind of jewelry or personal ornament (brooch, anklet, torc, tiara).",
+          "exclusions": "Gem materials (MAT.GEM)."
+        },
+        {
+          "leaf_id": "HOU.FUR",
+          "name": "Furniture",
+          "question_noun": "piece of furniture",
+          "definition": "A kind of furniture (ottoman, armoire, credenza, settee).",
+          "exclusions": "Fixtures built into the structure."
+        },
+        {
+          "leaf_id": "HOU.BED",
+          "name": "Bedding and linens",
+          "question_noun": "item of bedding or household linen",
+          "definition": "An item of bedding or household linen (duvet, bolster, counterpane, doily).",
+          "exclusions": "Beds themselves (HOU.FUR)."
+        },
+        {
+          "leaf_id": "HOU.TAB",
+          "name": "Tableware and drinking vessels",
+          "question_noun": "item of tableware",
+          "definition": "An item used for serving, eating or drinking at table (tureen, goblet, ramekin, tankard).",
+          "exclusions": "Cooking utensils (TOL.KIT)."
+        },
+        {
+          "leaf_id": "HOU.FAB",
+          "name": "Fabrics and textiles",
+          "question_noun": "fabric",
+          "definition": "A kind of woven, knitted or felted fabric (chiffon, tweed, gingham, muslin).",
+          "exclusions": "None."
+        }
+      ]
+    },
+    {
+      "domain_id": "ART",
+      "name": "Arts and language",
+      "leaves": [
+        {
+          "leaf_id": "ART.INS",
+          "name": "Musical instruments",
+          "question_noun": "musical instrument",
+          "definition": "A musical instrument (bassoon, sitar, marimba, theremin).",
+          "exclusions": "Brand names."
+        },
+        {
+          "leaf_id": "ART.DNC",
+          "name": "Dances",
+          "question_noun": "dance",
+          "definition": "A named dance or dance style (waltz, tango, polka, hornpipe).",
+          "exclusions": "Generic dance moves."
+        },
+        {
+          "leaf_id": "ART.TEC",
+          "name": "Art techniques and media",
+          "question_noun": "art technique or medium",
+          "definition": "A visual-art technique, process or medium (fresco, etching, gouache, collage).",
+          "exclusions": "Art movements and styles."
+        },
+        {
+          "leaf_id": "ART.LIT",
+          "name": "Literary genres and forms",
+          "question_noun": "literary genre or form",
+          "definition": "A genre or form of literature (novella, fable, satire, memoir).",
+          "exclusions": "None."
+        },
+        {
+          "leaf_id": "ART.POE",
+          "name": "Poetic forms",
+          "question_noun": "poetic form",
+          "definition": "A named form or type of poem or stanza (sonnet, villanelle, haiku, ode).",
+          "exclusions": "Metrical feet."
+        },
+        {
+          "leaf_id": "ART.LNG",
+          "name": "Grammatical and linguistic terms",
+          "question_noun": "linguistic term",
+          "definition": "A technical term of grammar or linguistics naming a unit or category (morpheme, diphthong, gerund).",
+          "exclusions": "None."
+        },
+        {
+          "leaf_id": "ART.MUS",
+          "name": "Musical forms and compositions",
+          "question_noun": "type of musical composition",
+          "definition": "A named musical form or type of composition (fugue, sonata, nocturne, toccata).",
+          "exclusions": "Instruments; popular-music genres."
+        },
+        {
+          "leaf_id": "ART.RHT",
+          "name": "Figures of speech",
+          "question_noun": "figure of speech",
+          "definition": "A named rhetorical device or figure of speech (simile, litotes, zeugma).",
+          "exclusions": "Grammatical categories."
+        }
+      ]
+    },
+    {
+      "domain_id": "SPT",
+      "name": "Sports and games",
+      "leaves": [
+        {
+          "leaf_id": "SPT.SPO",
+          "name": "Sports",
+          "question_noun": "sport",
+          "definition": "A sport or athletic activity (lacrosse, curling, fencing).",
+          "exclusions": "Board and card games; brand names."
+        },
+        {
+          "leaf_id": "SPT.MAR",
+          "name": "Martial arts and combat sports",
+          "question_noun": "martial art",
+          "definition": "A martial art or combat sport (judo, kendo, capoeira, savate).",
+          "exclusions": "Individual moves (SPT.MOV)."
+        },
+        {
+          "leaf_id": "SPT.EQP",
+          "name": "Sports equipment",
+          "question_noun": "piece of sports equipment",
+          "definition": "Equipment used to play a sport (shuttlecock, puck, javelin, stirrup).",
+          "exclusions": "Clothing unless specific to the sport."
+        },
+        {
+          "leaf_id": "SPT.MOV",
+          "name": "Moves and maneuvers",
+          "question_noun": "named move or maneuver in a sport or game",
+          "definition": "A named move, technique, jump or maneuver in a sport or game (axel, gambit, slalom, suplex).",
+          "exclusions": "Generic verbs (run, kick)."
+        },
+        {
+          "leaf_id": "SPT.CRD",
+          "name": "Card games",
+          "question_noun": "card game",
+          "definition": "A card game (cribbage, canasta, euchre, solitaire).",
+          "exclusions": "Trademarked game names."
+        },
+        {
+          "leaf_id": "SPT.BRD",
+          "name": "Board and tabletop games",
+          "question_noun": "board game",
+          "definition": "A traditional board or tabletop game (chess, backgammon, mancala, go).",
+          "exclusions": "Trademarked game names."
+        },
+        {
+          "leaf_id": "SPT.POS",
+          "name": "Playing positions",
+          "question_noun": "playing position in a team sport",
+          "definition": "A named position or role in a team sport (goalkeeper, quarterback, libero, hooker).",
+          "exclusions": "Coaching and officiating roles."
+        },
+        {
+          "leaf_id": "SPT.TOY",
+          "name": "Toys",
+          "question_noun": "toy",
+          "definition": "A kind of toy or plaything (kite, whirligig, kaleidoscope, marionette).",
+          "exclusions": "Brand names."
+        }
+      ]
+    },
+    {
+      "domain_id": "OCC",
+      "name": "Occupations and roles",
+      "leaves": [
+        {
+          "leaf_id": "OCC.TRD",
+          "name": "Skilled trades and crafts",
+          "question_noun": "skilled trade or craftsperson",
+          "definition": "A person in a skilled manual trade or craft (cooper, farrier, glazier, wheelwright).",
+          "exclusions": "Professional and office roles."
+        },
+        {
+          "leaf_id": "OCC.HLT",
+          "name": "Healthcare roles",
+          "question_noun": "healthcare professional",
+          "definition": "A person whose job is in healthcare (midwife, podiatrist, anesthetist).",
+          "exclusions": "Patients; non-clinical hospital staff."
+        },
+        {
+          "leaf_id": "OCC.SCI",
+          "name": "Scientists",
+          "question_noun": "kind of scientist",
+          "definition": "A scientist named by field (entomologist, seismologist, botanist).",
+          "exclusions": "Names of individual scientists."
+        },
+        {
+          "leaf_id": "OCC.CRE",
+          "name": "Creative and performing roles",
+          "question_noun": "creative or performing artist",
+          "definition": "A person in a creative or performing role (sculptor, choreographer, puppeteer).",
+          "exclusions": "None."
+        },
+        {
+          "leaf_id": "OCC.MAR",
+          "name": "Maritime roles",
+          "question_noun": "maritime job or role",
+          "definition": "A job or rank aboard ships or in seafaring (boatswain, coxswain, purser, helmsman).",
+          "exclusions": "Watercraft."
+        },
+        {
+          "leaf_id": "OCC.AGR",
+          "name": "Agricultural roles",
+          "question_noun": "job in farming, forestry or fishing",
+          "definition": "A job in farming, herding, forestry or fishing (shepherd, drover, vintner, forester).",
+          "exclusions": "Agricultural tools."
+        },
+        {
+          "leaf_id": "OCC.LAW",
+          "name": "Legal and governmental roles",
+          "question_noun": "legal or governmental role",
+          "definition": "A legal, judicial or governmental office or role (magistrate, bailiff, notary, alderman).",
+          "exclusions": "Titles of nobility."
+        },
+        {
+          "leaf_id": "OCC.REL",
+          "name": "Religious roles",
+          "question_noun": "religious role or office",
+          "definition": "A religious office, clergy rank or religious role (abbot, imam, deacon, cantor).",
+          "exclusions": "Proper names of religious figures."
+        }
+      ]
+    },
+    {
+      "domain_id": "MED",
+      "name": "Medicine and health",
+      "leaves": [
+        {
+          "leaf_id": "MED.PRC",
+          "name": "Medical procedures",
+          "question_noun": "medical procedure",
+          "definition": "A surgical, diagnostic or other medical procedure (appendectomy, biopsy, dialysis, transfusion, colonoscopy).",
+          "exclusions": "Medications; therapies (MED.THR); medical specialties."
+        },
+        {
+          "leaf_id": "MED.THR",
+          "name": "Therapies",
+          "question_noun": "type of therapy",
+          "definition": "A kind of therapy or treatment approach (physiotherapy, chemotherapy, acupuncture, hydrotherapy).",
+          "exclusions": "Individual drugs (MED.MDC)."
+        },
+        {
+          "leaf_id": "MED.MDC",
+          "name": "Medications",
+          "question_noun": "medication",
+          "definition": "A drug or class of drugs used to treat or prevent illness (aspirin, insulin, antibiotic, antihistamine).",
+          "exclusions": "Brand names (capitalized); recreational drugs."
+        },
+        {
+          "leaf_id": "MED.SYM",
+          "name": "Symptoms",
+          "question_noun": "symptom",
+          "definition": "A sign or sensation of illness or injury (fever, nausea, rash, vertigo, tinnitus).",
+          "exclusions": "Named diseases (SCI.DIS); injuries (MED.INJ)."
+        },
+        {
+          "leaf_id": "MED.INJ",
+          "name": "Injuries",
+          "question_noun": "injury",
+          "definition": "A physical injury to the body (fracture, sprain, concussion, laceration, bruise).",
+          "exclusions": "Diseases; symptoms."
+        },
+        {
+          "leaf_id": "MED.FLU",
+          "name": "Bodily fluids",
+          "question_noun": "bodily fluid",
+          "definition": "A fluid produced by or found in the body (bile, lymph, saliva, mucus, plasma).",
+          "exclusions": "Hormones (MED.HOR)."
+        },
+        {
+          "leaf_id": "MED.HOR",
+          "name": "Hormones",
+          "question_noun": "hormone",
+          "definition": "A hormone (insulin, cortisol, oxytocin, melatonin, adrenaline).",
+          "exclusions": "Drugs that are not hormones."
+        }
+      ]
+    },
+    {
+      "domain_id": "IDE",
+      "name": "Knowledge, belief and the supernatural",
+      "leaves": [
+        {
+          "leaf_id": "IDE.SCI",
+          "name": "Branches of science and mathematics",
+          "question_noun": "branch of science or mathematics",
+          "definition": "A natural science, a branch of one, or a branch of mathematics (geology, entomology, seismology, topology, calculus).",
+          "exclusions": "Medical specialties are allowed; scientists (OCC.SCI) are people, not fields."
+        },
+        {
+          "leaf_id": "IDE.SOS",
+          "name": "Social sciences",
+          "question_noun": "social science",
+          "definition": "A social science or branch of one (sociology, economics, anthropology, criminology, demography).",
+          "exclusions": "Humanities such as history and literature."
+        },
+        {
+          "leaf_id": "IDE.DOC",
+          "name": "Doctrines and ideologies",
+          "question_noun": "philosophical or political doctrine",
+          "definition": "A philosophical, political or religious doctrine or ideology (stoicism, nihilism, socialism, pacifism, deism).",
+          "exclusions": "Named religions and movements that are capitalized."
+        },
+        {
+          "leaf_id": "IDE.MYT",
+          "name": "Mythical creatures",
+          "question_noun": "mythical creature",
+          "definition": "A creature of myth, legend or folklore (dragon, griffin, wyvern, kelpie, basilisk).",
+          "exclusions": "Named individual characters (capitalized)."
+        },
+        {
+          "leaf_id": "IDE.SPR",
+          "name": "Spirits and supernatural beings",
+          "question_noun": "spirit or supernatural being",
+          "definition": "A spirit, ghost, deity type or other supernatural being (poltergeist, banshee, seraph, djinn, wraith).",
+          "exclusions": "Named gods (capitalized)."
+        },
+        {
+          "leaf_id": "IDE.RIT",
+          "name": "Religious rites",
+          "question_noun": "religious rite or ceremony",
+          "definition": "A religious rite, sacrament or ceremony (baptism, communion, exorcism, ordination, confirmation).",
+          "exclusions": "Secular celebrations (TIM.OCC)."
+        },
+        {
+          "leaf_id": "IDE.OCC",
+          "name": "Divination and magic",
+          "question_noun": "form of divination or magic",
+          "definition": "A form of fortune-telling, magic or occult practice (astrology, palmistry, necromancy, alchemy, numerology).",
+          "exclusions": "Stage magic tricks."
+        }
+      ]
+    },
+    {
+      "domain_id": "COM",
+      "name": "Communication and expression",
+      "leaves": [
+        {
+          "leaf_id": "COM.PUN",
+          "name": "Punctuation and typographic symbols",
+          "question_noun": "punctuation mark or typographic symbol",
+          "definition": "A punctuation mark, diacritic or typographic symbol (semicolon, ampersand, asterisk, pilcrow, umlaut).",
+          "exclusions": "Letters, digits and words for them."
+        },
+        {
+          "leaf_id": "COM.PUB",
+          "name": "Publications",
+          "question_noun": "type of publication",
+          "definition": "A kind of publication (newspaper, magazine, pamphlet, almanac, gazette, quarterly).",
+          "exclusions": "Literary genres (ART.LIT); named titles."
+        },
+        {
+          "leaf_id": "COM.REF",
+          "name": "Reference books",
+          "question_noun": "type of reference book",
+          "definition": "A kind of reference book (dictionary, thesaurus, encyclopedia, atlas, gazetteer, concordance).",
+          "exclusions": "Named works."
+        },
+        {
+          "leaf_id": "COM.BKP",
+          "name": "Parts of a book",
+          "question_noun": "part of a book",
+          "definition": "A part or section of a book (preface, index, appendix, colophon, flyleaf, frontispiece).",
+          "exclusions": "Parts of a page layout that are not book parts."
+        },
+        {
+          "leaf_id": "COM.MSG",
+          "name": "Letters and messages",
+          "question_noun": "type of letter or message",
+          "definition": "A kind of letter, note or message (telegram, memo, postcard, epistle, missive, circular).",
+          "exclusions": "Electronic formats written as two words."
+        },
+        {
+          "leaf_id": "COM.GES",
+          "name": "Gestures and facial expressions",
+          "question_noun": "gesture or facial expression",
+          "definition": "A gesture or facial expression (nod, shrug, curtsy, frown, grimace, smirk).",
+          "exclusions": "Sign-language signs."
+        },
+        {
+          "leaf_id": "COM.VOC",
+          "name": "Vocal sounds",
+          "question_noun": "sound made with the voice",
+          "definition": "A sound made with the voice other than ordinary speech (sigh, giggle, groan, yelp, whimper, chuckle).",
+          "exclusions": "Words and speech acts."
+        },
+        {
+          "leaf_id": "COM.NOI",
+          "name": "Noises",
+          "question_noun": "noise",
+          "definition": "A kind of noise or sound (thud, clang, creak, whoosh, rumble, crackle).",
+          "exclusions": "Music and musical terms."
+        }
+      ]
+    }
+  ]
+}

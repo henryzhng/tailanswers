@@ -1,0 +1,11 @@
+{
+  "version": "v1.0",
+  "questions": 1032,
+  "seed_answers": 29118,
+  "files_sha256": {
+    "data/questions.jsonl": "69374e855a196d7c5050e910478bfb84b6f6a5a3432c10fff8b19ec78d28d1ec",
+    "data/question_metadata.jsonl": "558026d88f515502b02cc858788f97e41e7e90110b63ccfbf5e57cc39580a9de",
+    "data/seed_answers.jsonl": "be2b9e061a3aebc479cfe415e3c804c8b75efc731ed110224fcd5113a60d1850",
+    "data/taxonomy.json": "afb6d94a496e4df1e05e04f5f9829296041e4bef3bed4aaddaec30e193bd37b9"
+  }
+}

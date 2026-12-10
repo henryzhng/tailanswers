@@ -1,0 +1,1032 @@
+{"question_id":"ANI.AMP.category.p0","prompt":"Name an amphibian. Answer with one word."}
+{"question_id":"ANI.BRD.category.p0","prompt":"Name a bird. Answer with one word."}
+{"question_id":"ANI.BRD.category.seabird.p0","prompt":"Name a seabird. Answer with one word."}
+{"question_id":"ANI.BRD.combo.k.p0","prompt":"Name a one-word bird ending in K."}
+{"question_id":"ANI.BRD.letter.b.p0","prompt":"Name a one-word bird starting with B."}
+{"question_id":"ANI.BRD.letter.g.p0","prompt":"Name a one-word bird starting with G."}
+{"question_id":"ANI.BRD.letter.k.p0","prompt":"Name a one-word bird starting with K."}
+{"question_id":"ANI.BRD.letter.m.p0","prompt":"Name a one-word bird starting with M."}
+{"question_id":"ANI.BRD.letter.o.p0","prompt":"Name a one-word bird starting with O."}
+{"question_id":"ANI.BRD.letter.p.p0","prompt":"Name a one-word bird starting with P."}
+{"question_id":"ANI.BRD.letter.r.p0","prompt":"Name a one-word bird starting with R."}
+{"question_id":"ANI.BRD.letter.t.p0","prompt":"Name a one-word bird starting with T."}
+{"question_id":"ANI.BRD.property.domestic-bird.p0","prompt":"Name a domestic bird. Answer with one word."}
+{"question_id":"ANI.BRD.property.flightless-bird.p0","prompt":"Name a flightless bird. Answer with one word."}
+{"question_id":"ANI.BRD.property.migratory-bird.p0","prompt":"Name a migratory bird. Answer with one word."}
+{"question_id":"ANI.BRD.property.nocturnal-bird.p0","prompt":"Name a nocturnal bird. Answer with one word."}
+{"question_id":"ANI.CRU.category.marine-crustacean.p0","prompt":"Name a marine crustacean. Answer with one word."}
+{"question_id":"ANI.CRU.category.p0","prompt":"Name a crustacean. Answer with one word."}
+{"question_id":"ANI.CRU.letter.c.p0","prompt":"Name a one-word crustacean starting with C."}
+{"question_id":"ANI.CRU.property.crustacean-with-a-hard-shell.p0","prompt":"Name a crustacean with a hard shell. Answer with one word."}
+{"question_id":"ANI.CRU.property.crustacean-with-a-segmented-body.p0","prompt":"Name a crustacean with a segmented body. Answer with one word."}
+{"question_id":"ANI.CRU.property.crustacean-with-pincers.p0","prompt":"Name a crustacean with pincers. Answer with one word."}
+{"question_id":"ANI.FSH.category.flatfish.p0","prompt":"Name a flatfish. Answer with one word."}
+{"question_id":"ANI.FSH.category.p0","prompt":"Name a fish. Answer with one word."}
+{"question_id":"ANI.FSH.combo.s.l8.p0","prompt":"Name a one-word fish with exactly eight letters, starting with S."}
+{"question_id":"ANI.FSH.letter.c.p0","prompt":"Name a one-word fish starting with C."}
+{"question_id":"ANI.FSH.letter.g.p0","prompt":"Name a one-word fish starting with G."}
+{"question_id":"ANI.FSH.letter.h.p0","prompt":"Name a one-word fish starting with H."}
+{"question_id":"ANI.FSH.letter.l.p0","prompt":"Name a one-word fish starting with L."}
+{"question_id":"ANI.FSH.letter.p.p0","prompt":"Name a one-word fish starting with P."}
+{"question_id":"ANI.FSH.letter.r.p0","prompt":"Name a one-word fish starting with R."}
+{"question_id":"ANI.FSH.letter.t.p0","prompt":"Name a one-word fish starting with T."}
+{"question_id":"ANI.FSH.letter.w.p0","prompt":"Name a one-word fish starting with W."}
+{"question_id":"ANI.FSH.property.cold-water-fish.p0","prompt":"Name a cold water fish. Answer with one word."}
+{"question_id":"ANI.FSH.property.freshwater-fish.p0","prompt":"Name a freshwater fish. Answer with one word."}
+{"question_id":"ANI.FSH.property.predatory-fish.p0","prompt":"Name a predatory fish. Answer with one word."}
+{"question_id":"ANI.FSH.property.tropical-fish.p0","prompt":"Name a tropical fish. Answer with one word."}
+{"question_id":"ANI.INS.category.beetle.p0","prompt":"Name a beetle. Answer with one word."}
+{"question_id":"ANI.INS.category.larval-insect.p0","prompt":"Name a larval insect. Answer with one word."}
+{"question_id":"ANI.INS.category.p0","prompt":"Name an insect. Answer with one word."}
+{"question_id":"ANI.INS.combo.n.p0","prompt":"Name a one-word insect ending in N."}
+{"question_id":"ANI.INS.letter.a.p0","prompt":"Name a one-word insect starting with A."}
+{"question_id":"ANI.INS.letter.b.p0","prompt":"Name a one-word insect starting with B."}
+{"question_id":"ANI.INS.letter.c.p0","prompt":"Name a one-word insect starting with C."}
+{"question_id":"ANI.INS.letter.d.p0","prompt":"Name a one-word insect starting with D."}
+{"question_id":"ANI.INS.letter.h.p0","prompt":"Name a one-word insect starting with H."}
+{"question_id":"ANI.INS.letter.m.p0","prompt":"Name a one-word insect starting with M."}
+{"question_id":"ANI.INS.letter.s.p0","prompt":"Name a one-word insect starting with S."}
+{"question_id":"ANI.INS.property.insect-with-wings.p0","prompt":"Name an insect with wings. Answer with one word."}
+{"question_id":"ANI.INS.property.parasitic-insect.p0","prompt":"Name a parasitic insect. Answer with one word."}
+{"question_id":"ANI.INS.property.pollinating-insect.p0","prompt":"Name a pollinating insect. Answer with one word."}
+{"question_id":"ANI.INS.property.social-insect.p0","prompt":"Name a social insect. Answer with one word."}
+{"question_id":"ANI.MAM.category.p0","prompt":"Name a mammal. Answer with one word."}
+{"question_id":"ANI.MAM.category.primate-mammal.p0","prompt":"Name a primate mammal. Answer with one word."}
+{"question_id":"ANI.MAM.combo.b.l7.p0","prompt":"Name a one-word mammal with exactly seven letters, starting with B."}
+{"question_id":"ANI.MAM.letter.a.p0","prompt":"Name a one-word mammal starting with A."}
+{"question_id":"ANI.MAM.letter.b.p0","prompt":"Name a one-word mammal starting with B."}
+{"question_id":"ANI.MAM.letter.d.p0","prompt":"Name a one-word mammal starting with D."}
+{"question_id":"ANI.MAM.letter.e.p0","prompt":"Name a one-word mammal starting with E."}
+{"question_id":"ANI.MAM.letter.h.p0","prompt":"Name a one-word mammal starting with H."}
+{"question_id":"ANI.MAM.letter.k.p0","prompt":"Name a one-word mammal starting with K."}
+{"question_id":"ANI.MAM.letter.o.p0","prompt":"Name a one-word mammal starting with O."}
+{"question_id":"ANI.MAM.letter.r.p0","prompt":"Name a one-word mammal starting with R."}
+{"question_id":"ANI.MAM.property.carnivorous-mammal.p0","prompt":"Name a carnivorous mammal. Answer with one word."}
+{"question_id":"ANI.MAM.property.herbivorous-mammal.p0","prompt":"Name a herbivorous mammal. Answer with one word."}
+{"question_id":"ANI.MAM.property.marine-mammal.p0","prompt":"Name a marine mammal. Answer with one word."}
+{"question_id":"ANI.MAM.property.marsupial-mammal.p0","prompt":"Name a marsupial mammal. Answer with one word."}
+{"question_id":"ANI.MOL.category.bivalve-mollusk.p0","prompt":"Name a bivalve mollusk. Answer with one word."}
+{"question_id":"ANI.MOL.category.p0","prompt":"Name a mollusk. Answer with one word."}
+{"question_id":"ANI.MOL.property.edible-mollusk.p0","prompt":"Name an edible mollusk. Answer with one word."}
+{"question_id":"ANI.MOL.property.marine-mollusk.p0","prompt":"Name a marine mollusk. Answer with one word."}
+{"question_id":"ANI.MOL.property.predatory-mollusk.p0","prompt":"Name a predatory mollusk. Answer with one word."}
+{"question_id":"ANI.MOL.property.shelled-mollusk.p0","prompt":"Name a shelled mollusk. Answer with one word."}
+{"question_id":"ANI.REP.category.p0","prompt":"Name a reptile. Answer with one word."}
+{"question_id":"ANI.REP.combo.a.p0","prompt":"Name a one-word reptile ending in A."}
+{"question_id":"ANI.REP.combo.e.p0","prompt":"Name a one-word reptile ending in E."}
+{"question_id":"ANI.REP.letter.a.p0","prompt":"Name a one-word reptile starting with A."}
+{"question_id":"ANI.REP.letter.c.p0","prompt":"Name a one-word reptile starting with C."}
+{"question_id":"ANI.REP.letter.s.p0","prompt":"Name a one-word reptile starting with S."}
+{"question_id":"ANI.REP.letter.t.p0","prompt":"Name a one-word reptile starting with T."}
+{"question_id":"ANI.REP.property.aquatic-reptile.p0","prompt":"Name an aquatic reptile. Answer with one word."}
+{"question_id":"ANI.REP.property.armored-reptile.p0","prompt":"Name an armored reptile. Answer with one word."}
+{"question_id":"ANI.REP.property.flightless-reptile.p0","prompt":"Name a flightless reptile. Answer with one word."}
+{"question_id":"ANI.REP.property.venomous-snake.p0","prompt":"Name a venomous snake. Answer with one word."}
+{"question_id":"ART.DNC.category.ballroom-dance.p0","prompt":"Name a ballroom dance. Answer with one word."}
+{"question_id":"ART.DNC.category.latin-dance.p0","prompt":"Name a latin dance. Answer with one word."}
+{"question_id":"ART.DNC.category.p0","prompt":"Name a dance. Answer with one word."}
+{"question_id":"ART.DNC.combo.a.p0","prompt":"Name a one-word dance ending in A."}
+{"question_id":"ART.DNC.combo.e.p0","prompt":"Name a one-word dance ending in E."}
+{"question_id":"ART.DNC.letter.s.p0","prompt":"Name a one-word dance starting with S."}
+{"question_id":"ART.DNC.property.american-dance.p0","prompt":"Name an american dance. Answer with one word."}
+{"question_id":"ART.DNC.property.dance-for-a-celebration.p0","prompt":"Name a dance for a celebration. Answer with one word."}
+{"question_id":"ART.DNC.property.partner-dance.p0","prompt":"Name a partner dance. Answer with one word."}
+{"question_id":"ART.INS.category.p0","prompt":"Name a musical instrument. Answer with one word."}
+{"question_id":"ART.INS.category.woodwind-instrument-with-reeds.p0","prompt":"Name a woodwind instrument with reeds. Answer with one word."}
+{"question_id":"ART.INS.combo.d.p0","prompt":"Name a one-word musical instrument ending in D."}
+{"question_id":"ART.INS.combo.n.p0","prompt":"Name a one-word musical instrument ending in N."}
+{"question_id":"ART.INS.letter.b.p0","prompt":"Name a one-word musical instrument starting with B."}
+{"question_id":"ART.INS.letter.c.p0","prompt":"Name a one-word musical instrument starting with C."}
+{"question_id":"ART.INS.letter.h.p0","prompt":"Name a one-word musical instrument starting with H."}
+{"question_id":"ART.INS.letter.p.p0","prompt":"Name a one-word musical instrument starting with P."}
+{"question_id":"ART.INS.letter.s.p0","prompt":"Name a one-word musical instrument starting with S."}
+{"question_id":"ART.INS.letter.t.p0","prompt":"Name a one-word musical instrument starting with T."}
+{"question_id":"ART.INS.letter.v.p0","prompt":"Name a one-word musical instrument starting with V."}
+{"question_id":"ART.INS.property.musical-instrument-from-asia.p0","prompt":"Name a musical instrument from Asia. Answer with one word."}
+{"question_id":"ART.INS.property.musical-instrument-used-in-a-marching-ba.p0","prompt":"Name a musical instrument used in a marching band. Answer with one word."}
+{"question_id":"ART.INS.property.percussion-instrument-made-of-metal.p0","prompt":"Name a percussion instrument made of metal. Answer with one word."}
+{"question_id":"ART.INS.property.string-instrument-plucked-with-fingers.p0","prompt":"Name a string instrument plucked with fingers. Answer with one word."}
+{"question_id":"ART.LIT.category.non-fiction-literary-genre.p0","prompt":"Name a non-fiction literary genre. Answer with one word."}
+{"question_id":"ART.LIT.category.p0","prompt":"Name a literary genre or form. Answer with one word."}
+{"question_id":"ART.LIT.combo.e.p0","prompt":"Name a one-word literary genre or form ending in E."}
+{"question_id":"ART.LIT.property.literary-work-intended-to-mock-or-critic.p0","prompt":"Name a literary work intended to mock or criticize. Answer with one word."}
+{"question_id":"ART.LNG.category.linguistic-term-for-a-word-part.p0","prompt":"Name a linguistic term for a word part. Answer with one word."}
+{"question_id":"ART.LNG.category.p0","prompt":"Name a linguistic term. Answer with one word."}
+{"question_id":"ART.LNG.category.part-of-speech.p0","prompt":"Name a part of speech. Answer with one word."}
+{"question_id":"ART.LNG.combo.m.p0","prompt":"Name a one-word linguistic term ending in M."}
+{"question_id":"ART.LNG.combo.r.p0","prompt":"Name a one-word linguistic term ending in R."}
+{"question_id":"ART.LNG.letter.a.p0","prompt":"Name a one-word linguistic term starting with A."}
+{"question_id":"ART.LNG.letter.c.p0","prompt":"Name a one-word linguistic term starting with C."}
+{"question_id":"ART.LNG.letter.d.p0","prompt":"Name a one-word linguistic term starting with D."}
+{"question_id":"ART.LNG.letter.h.p0","prompt":"Name a one-word linguistic term starting with H."}
+{"question_id":"ART.LNG.letter.l.p0","prompt":"Name a one-word linguistic term starting with L."}
+{"question_id":"ART.LNG.letter.m.p0","prompt":"Name a one-word linguistic term starting with M."}
+{"question_id":"ART.LNG.letter.p.p0","prompt":"Name a one-word linguistic term starting with P."}
+{"question_id":"ART.LNG.letter.r.p0","prompt":"Name a one-word linguistic term starting with R."}
+{"question_id":"ART.LNG.letter.s.p0","prompt":"Name a one-word linguistic term starting with S."}
+{"question_id":"ART.LNG.letter.t.p0","prompt":"Name a one-word linguistic term starting with T."}
+{"question_id":"ART.MUS.category.p0","prompt":"Name a type of musical composition. Answer with one word."}
+{"question_id":"ART.MUS.category.vocal-musical-composition.p0","prompt":"Name a vocal musical composition. Answer with one word."}
+{"question_id":"ART.MUS.combo.e.p0","prompt":"Name a one-word type of musical composition ending in E."}
+{"question_id":"ART.MUS.combo.n.p0","prompt":"Name a one-word type of musical composition ending in N."}
+{"question_id":"ART.MUS.combo.t.p0","prompt":"Name a one-word type of musical composition ending in T."}
+{"question_id":"ART.MUS.letter.a.p0","prompt":"Name a one-word type of musical composition starting with A."}
+{"question_id":"ART.MUS.letter.b.p0","prompt":"Name a one-word type of musical composition starting with B."}
+{"question_id":"ART.MUS.letter.c.p0","prompt":"Name a one-word type of musical composition starting with C."}
+{"question_id":"ART.MUS.letter.p.p0","prompt":"Name a one-word type of musical composition starting with P."}
+{"question_id":"ART.MUS.letter.s.p0","prompt":"Name a one-word type of musical composition starting with S."}
+{"question_id":"ART.MUS.property.musical-composition-for-solo-keyboard.p0","prompt":"Name a musical composition for solo keyboard. Answer with one word."}
+{"question_id":"ART.POE.category.lyric-poetic-form.p0","prompt":"Name a lyric poetic form. Answer with one word."}
+{"question_id":"ART.POE.category.p0","prompt":"Name a poetic form. Answer with one word."}
+{"question_id":"ART.POE.property.poetic-form-with-a-fixed-rhyme-scheme.p0","prompt":"Name a poetic form with a fixed rhyme scheme. Answer with one word."}
+{"question_id":"ART.RHT.category.p0","prompt":"Name a figure of speech. Answer with one word."}
+{"question_id":"ART.TEC.category.p0","prompt":"Name an art technique or medium. Answer with one word."}
+{"question_id":"ART.TEC.category.painting-medium.p0","prompt":"Name a painting medium. Answer with one word."}
+{"question_id":"ART.TEC.category.printing-technique.p0","prompt":"Name a printing technique. Answer with one word."}
+{"question_id":"ART.TEC.category.sculpture-medium.p0","prompt":"Name a sculpture medium. Answer with one word."}
+{"question_id":"ART.TEC.combo.e.p0","prompt":"Name a one-word art technique or medium ending in E."}
+{"question_id":"ART.TEC.property.art-medium-made-from-minerals.p0","prompt":"Name an art medium made from minerals. Answer with one word."}
+{"question_id":"ART.TEC.property.art-technique-involving-layering.p0","prompt":"Name an art technique involving layering. Answer with one word."}
+{"question_id":"BLT.AIR.category.fixed-wing-aircraft.p0","prompt":"Name a fixed-wing aircraft. Answer with one word."}
+{"question_id":"BLT.AIR.category.p0","prompt":"Name an aircraft. Answer with one word."}
+{"question_id":"BLT.AIR.combo.e.p0","prompt":"Name a one-word aircraft ending in E."}
+{"question_id":"BLT.AIR.combo.r.p0","prompt":"Name a one-word aircraft ending in R."}
+{"question_id":"BLT.ARC.category.architectural-element-of-a-roof.p0","prompt":"Name an architectural element of a roof. Answer with one word."}
+{"question_id":"BLT.ARC.category.p0","prompt":"Name an architectural element. Answer with one word."}
+{"question_id":"BLT.ARC.combo.k.p0","prompt":"Name a one-word architectural element ending in K."}
+{"question_id":"BLT.ARC.combo.y.p0","prompt":"Name a one-word architectural element ending in Y."}
+{"question_id":"BLT.ARC.letter.b.p0","prompt":"Name a one-word architectural element starting with B."}
+{"question_id":"BLT.ARC.letter.c.p0","prompt":"Name a one-word architectural element starting with C."}
+{"question_id":"BLT.ARC.letter.d.p0","prompt":"Name a one-word architectural element starting with D."}
+{"question_id":"BLT.ARC.letter.h.p0","prompt":"Name a one-word architectural element starting with H."}
+{"question_id":"BLT.ARC.letter.r.p0","prompt":"Name a one-word architectural element starting with R."}
+{"question_id":"BLT.ARC.letter.s.p0","prompt":"Name a one-word architectural element starting with S."}
+{"question_id":"BLT.ARC.letter.t.p0","prompt":"Name a one-word architectural element starting with T."}
+{"question_id":"BLT.ARC.property.architectural-element-used-for-support.p0","prompt":"Name an architectural element used for support. Answer with one word."}
+{"question_id":"BLT.ARC.property.decorative-architectural-element.p0","prompt":"Name a decorative architectural element. Answer with one word."}
+{"question_id":"BLT.BLD.category.p0","prompt":"Name a type of building. Answer with one word."}
+{"question_id":"BLT.BLD.category.religious-building.p0","prompt":"Name a religious building. Answer with one word."}
+{"question_id":"BLT.BLD.combo.c.l7.p0","prompt":"Name a one-word type of building with exactly seven letters, starting with C."}
+{"question_id":"BLT.BLD.combo.e.p0","prompt":"Name a one-word type of building ending in E."}
+{"question_id":"BLT.BLD.letter.a.p0","prompt":"Name a one-word type of building starting with A."}
+{"question_id":"BLT.BLD.letter.b.p0","prompt":"Name a one-word type of building starting with B."}
+{"question_id":"BLT.BLD.letter.c.p0","prompt":"Name a one-word type of building starting with C."}
+{"question_id":"BLT.BLD.letter.d.p0","prompt":"Name a one-word type of building starting with D."}
+{"question_id":"BLT.BLD.letter.h.p0","prompt":"Name a one-word type of building starting with H."}
+{"question_id":"BLT.BLD.letter.l.p0","prompt":"Name a one-word type of building starting with L."}
+{"question_id":"BLT.BLD.letter.m.p0","prompt":"Name a one-word type of building starting with M."}
+{"question_id":"BLT.BLD.letter.r.p0","prompt":"Name a one-word type of building starting with R."}
+{"question_id":"BLT.BLD.letter.s.p0","prompt":"Name a one-word type of building starting with S."}
+{"question_id":"BLT.BLD.letter.t.p0","prompt":"Name a one-word type of building starting with T."}
+{"question_id":"BLT.BLD.property.building-designed-to-house-livestock.p0","prompt":"Name a building designed to house livestock. Answer with one word."}
+{"question_id":"BLT.DWL.category.p0","prompt":"Name a type of dwelling. Answer with one word."}
+{"question_id":"BLT.DWL.category.rural-dwelling.p0","prompt":"Name a rural dwelling. Answer with one word."}
+{"question_id":"BLT.DWL.combo.e.p0","prompt":"Name a one-word type of dwelling ending in E."}
+{"question_id":"BLT.DWL.combo.y.p0","prompt":"Name a one-word type of dwelling ending in Y."}
+{"question_id":"BLT.DWL.letter.c.p0","prompt":"Name a one-word type of dwelling starting with C."}
+{"question_id":"BLT.DWL.letter.m.p0","prompt":"Name a one-word type of dwelling starting with M."}
+{"question_id":"BLT.DWL.property.temporary-dwelling.p0","prompt":"Name a temporary dwelling. Answer with one word."}
+{"question_id":"BLT.RMS.category.entry-room.p0","prompt":"Name an entry room. Answer with one word."}
+{"question_id":"BLT.RMS.category.p0","prompt":"Name a room. Answer with one word."}
+{"question_id":"BLT.RMS.combo.e.p0","prompt":"Name a one-word room ending in E."}
+{"question_id":"BLT.RMS.combo.m.p0","prompt":"Name a one-word room ending in M."}
+{"question_id":"BLT.RMS.letter.c.p0","prompt":"Name a one-word room starting with C."}
+{"question_id":"BLT.RMS.letter.d.p0","prompt":"Name a one-word room starting with D."}
+{"question_id":"BLT.RMS.letter.l.p0","prompt":"Name a one-word room starting with L."}
+{"question_id":"BLT.RMS.letter.s.p0","prompt":"Name a one-word room starting with S."}
+{"question_id":"BLT.RTE.category.p0","prompt":"Name a road, route or path. Answer with one word."}
+{"question_id":"BLT.RTE.category.pedestrian-path.p0","prompt":"Name a pedestrian path. Answer with one word."}
+{"question_id":"BLT.RTE.combo.e.p0","prompt":"Name a one-word road, route or path ending in E."}
+{"question_id":"BLT.RTE.combo.y.p0","prompt":"Name a one-word road, route or path ending in Y."}
+{"question_id":"BLT.RTE.letter.c.p0","prompt":"Name a one-word road, route or path starting with C."}
+{"question_id":"BLT.RTE.letter.s.p0","prompt":"Name a one-word road, route or path starting with S."}
+{"question_id":"BLT.RTE.property.road-with-a-median.p0","prompt":"Name a road with a median. Answer with one word."}
+{"question_id":"BLT.VEH.category.p0","prompt":"Name a land vehicle. Answer with one word."}
+{"question_id":"BLT.VEH.category.railway-vehicle.p0","prompt":"Name a railway vehicle. Answer with one word."}
+{"question_id":"BLT.VEH.combo.n.p0","prompt":"Name a one-word land vehicle ending in N."}
+{"question_id":"BLT.VEH.letter.b.p0","prompt":"Name a one-word land vehicle starting with B."}
+{"question_id":"BLT.VEH.letter.c.p0","prompt":"Name a one-word land vehicle starting with C."}
+{"question_id":"BLT.VEH.letter.h.p0","prompt":"Name a one-word land vehicle starting with H."}
+{"question_id":"BLT.VEH.letter.m.p0","prompt":"Name a one-word land vehicle starting with M."}
+{"question_id":"BLT.VEH.letter.p.p0","prompt":"Name a one-word land vehicle starting with P."}
+{"question_id":"BLT.VEH.letter.s.p0","prompt":"Name a one-word land vehicle starting with S."}
+{"question_id":"BLT.VEH.letter.t.p0","prompt":"Name a one-word land vehicle starting with T."}
+{"question_id":"BLT.VEH.property.human-powered-land-vehicle.p0","prompt":"Name a human-powered land vehicle. Answer with one word."}
+{"question_id":"BLT.VEH.property.land-vehicle-for-transporting-many-passe.p0","prompt":"Name a land vehicle for transporting many passengers. Answer with one word."}
+{"question_id":"BLT.VEH.property.land-vehicle-used-for-racing.p0","prompt":"Name a land vehicle used for racing. Answer with one word."}
+{"question_id":"BLT.VEH.property.land-vehicle-without-an-engine.p0","prompt":"Name a land vehicle without an engine. Answer with one word."}
+{"question_id":"BLT.WCR.category.fishing-boat.p0","prompt":"Name a fishing boat. Answer with one word."}
+{"question_id":"BLT.WCR.category.p0","prompt":"Name a boat or ship. Answer with one word."}
+{"question_id":"BLT.WCR.category.sailing-ship.p0","prompt":"Name a sailing ship. Answer with one word."}
+{"question_id":"BLT.WCR.combo.p.p0","prompt":"Name a one-word boat or ship ending in P."}
+{"question_id":"BLT.WCR.letter.b.p0","prompt":"Name a one-word boat or ship starting with B."}
+{"question_id":"BLT.WCR.letter.c.p0","prompt":"Name a one-word boat or ship starting with C."}
+{"question_id":"BLT.WCR.letter.d.p0","prompt":"Name a one-word boat or ship starting with D."}
+{"question_id":"BLT.WCR.letter.f.p0","prompt":"Name a one-word boat or ship starting with F."}
+{"question_id":"BLT.WCR.letter.p.p0","prompt":"Name a one-word boat or ship starting with P."}
+{"question_id":"BLT.WCR.letter.s.p0","prompt":"Name a one-word boat or ship starting with S."}
+{"question_id":"BLT.WCR.letter.t.p0","prompt":"Name a one-word boat or ship starting with T."}
+{"question_id":"BLT.WCR.property.ancient-boat.p0","prompt":"Name an ancient boat. Answer with one word."}
+{"question_id":"BLT.WCR.property.boat-used-for-recreation.p0","prompt":"Name a boat used for recreation. Answer with one word."}
+{"question_id":"BLT.WCR.property.sailing-boat-with-a-single-mast.p0","prompt":"Name a sailing boat with a single mast. Answer with one word."}
+{"question_id":"BLT.WCR.property.small-open-boat-without-a-deck.p0","prompt":"Name a small open boat without a deck. Answer with one word."}
+{"question_id":"COM.BKP.category.p0","prompt":"Name a part of a book. Answer with one word."}
+{"question_id":"COM.BKP.category.textual-division-of-a-book.p0","prompt":"Name a textual division of a book. Answer with one word."}
+{"question_id":"COM.BKP.property.book-part-related-to-authorship.p0","prompt":"Name a book part related to authorship. Answer with one word."}
+{"question_id":"COM.BKP.property.part-of-a-book-at-the-end.p0","prompt":"Name a part of a book at the end. Answer with one word."}
+{"question_id":"COM.BKP.property.section-at-the-front-of-a-book.p0","prompt":"Name a section at the front of a book. Answer with one word."}
+{"question_id":"COM.BKP.property.supplementary-part-of-a-book.p0","prompt":"Name a supplementary part of a book. Answer with one word."}
+{"question_id":"COM.GES.category.p0","prompt":"Name a gesture or facial expression. Answer with one word."}
+{"question_id":"COM.GES.combo.e.p0","prompt":"Name a one-word gesture or facial expression ending in E."}
+{"question_id":"COM.MSG.category.p0","prompt":"Name a type of letter or message. Answer with one word."}
+{"question_id":"COM.NOI.category.p0","prompt":"Name a noise. Answer with one word."}
+{"question_id":"COM.NOI.combo.s.l6.p0","prompt":"Name a one-word noise with exactly six letters, starting with S."}
+{"question_id":"COM.NOI.combo.t.p0","prompt":"Name a one-word noise ending in T."}
+{"question_id":"COM.NOI.letter.b.p0","prompt":"Name a one-word noise starting with B."}
+{"question_id":"COM.NOI.letter.c.p0","prompt":"Name a one-word noise starting with C."}
+{"question_id":"COM.NOI.letter.g.p0","prompt":"Name a one-word noise starting with G."}
+{"question_id":"COM.NOI.letter.m.p0","prompt":"Name a one-word noise starting with M."}
+{"question_id":"COM.NOI.letter.p.p0","prompt":"Name a one-word noise starting with P."}
+{"question_id":"COM.NOI.letter.r.p0","prompt":"Name a one-word noise starting with R."}
+{"question_id":"COM.NOI.letter.s.p0","prompt":"Name a one-word noise starting with S."}
+{"question_id":"COM.NOI.letter.t.p0","prompt":"Name a one-word noise starting with T."}
+{"question_id":"COM.NOI.letter.w.p0","prompt":"Name a one-word noise starting with W."}
+{"question_id":"COM.NOI.property.metallic-noise.p0","prompt":"Name a metallic noise. Answer with one word."}
+{"question_id":"COM.NOI.property.noise-made-by-air.p0","prompt":"Name a noise made by air. Answer with one word."}
+{"question_id":"COM.NOI.property.noise-made-by-liquid.p0","prompt":"Name a noise made by liquid. Answer with one word."}
+{"question_id":"COM.PUB.category.p0","prompt":"Name a type of publication. Answer with one word."}
+{"question_id":"COM.PUB.combo.l.p0","prompt":"Name a one-word type of publication ending in L."}
+{"question_id":"COM.PUB.combo.n.p0","prompt":"Name a one-word type of publication ending in N."}
+{"question_id":"COM.PUB.letter.b.p0","prompt":"Name a one-word type of publication starting with B."}
+{"question_id":"COM.PUB.letter.c.p0","prompt":"Name a one-word type of publication starting with C."}
+{"question_id":"COM.PUB.letter.p.p0","prompt":"Name a one-word type of publication starting with P."}
+{"question_id":"COM.PUB.letter.r.p0","prompt":"Name a one-word type of publication starting with R."}
+{"question_id":"COM.PUB.letter.s.p0","prompt":"Name a one-word type of publication starting with S."}
+{"question_id":"COM.PUN.category.diacritic-mark.p0","prompt":"Name a diacritic mark. Answer with one word."}
+{"question_id":"COM.PUN.category.p0","prompt":"Name a punctuation mark or typographic symbol. Answer with one word."}
+{"question_id":"COM.REF.category.p0","prompt":"Name a type of reference book. Answer with one word."}
+{"question_id":"COM.VOC.category.p0","prompt":"Name a sound made with the voice. Answer with one word."}
+{"question_id":"COM.VOC.category.vocal-sound-made-by-an-infant.p0","prompt":"Name a vocal sound made by an infant. Answer with one word."}
+{"question_id":"COM.VOC.combo.e.p0","prompt":"Name a one-word sound made with the voice ending in E."}
+{"question_id":"COM.VOC.combo.l.p0","prompt":"Name a one-word sound made with the voice ending in L."}
+{"question_id":"COM.VOC.letter.c.p0","prompt":"Name a one-word sound made with the voice starting with C."}
+{"question_id":"COM.VOC.letter.h.p0","prompt":"Name a one-word sound made with the voice starting with H."}
+{"question_id":"COM.VOC.letter.s.p0","prompt":"Name a one-word sound made with the voice starting with S."}
+{"question_id":"COM.VOC.property.sound-made-with-the-voice-that-expresses.p0","prompt":"Name a sound made with the voice that expresses laughter. Answer with one word."}
+{"question_id":"ERT.CST.category.natural-coastal-tidal-zone.p0","prompt":"Name a natural coastal tidal zone. Answer with one word."}
+{"question_id":"ERT.CST.category.p0","prompt":"Name a natural coastal feature. Answer with one word."}
+{"question_id":"ERT.CST.property.coastal-feature-consisting-of-sand-or-gr.p0","prompt":"Name a coastal feature consisting of sand or gravel. Answer with one word."}
+{"question_id":"ERT.ECO.category.aquatic-ecosystem.p0","prompt":"Name an aquatic ecosystem. Answer with one word."}
+{"question_id":"ERT.ECO.category.marine-ecosystem.p0","prompt":"Name a marine ecosystem. Answer with one word."}
+{"question_id":"ERT.ECO.category.p0","prompt":"Name an ecosystem or habitat. Answer with one word."}
+{"question_id":"ERT.ECO.category.wetland-habitat.p0","prompt":"Name a wetland habitat. Answer with one word."}
+{"question_id":"ERT.ECO.combo.d.p0","prompt":"Name a one-word ecosystem or habitat ending in D."}
+{"question_id":"ERT.ECO.property.high-altitude-habitat.p0","prompt":"Name a high-altitude habitat. Answer with one word."}
+{"question_id":"ERT.GLC.category.glacial-landform.p0","prompt":"Name a glacial landform. Answer with one word."}
+{"question_id":"ERT.GLC.category.p0","prompt":"Name a glacial or ice feature. Answer with one word."}
+{"question_id":"ERT.HAZ.category.geological-natural-disaster.p0","prompt":"Name a geological natural disaster. Answer with one word."}
+{"question_id":"ERT.HAZ.category.meteorological-natural-disaster.p0","prompt":"Name a meteorological natural disaster. Answer with one word."}
+{"question_id":"ERT.HAZ.category.p0","prompt":"Name a natural disaster. Answer with one word."}
+{"question_id":"ERT.HAZ.combo.e.p0","prompt":"Name a one-word natural disaster ending in E."}
+{"question_id":"ERT.HAZ.property.natural-disaster-involving-soil-or-rock.p0","prompt":"Name a natural disaster involving soil or rock. Answer with one word."}
+{"question_id":"ERT.LND.category.p0","prompt":"Name a landform. Answer with one word."}
+{"question_id":"ERT.LND.category.volcanic-landform.p0","prompt":"Name a volcanic landform. Answer with one word."}
+{"question_id":"ERT.LND.combo.e.p0","prompt":"Name a one-word landform ending in E."}
+{"question_id":"ERT.LND.combo.s.l5.p0","prompt":"Name a one-word landform with exactly five letters, starting with S."}
+{"question_id":"ERT.LND.letter.a.p0","prompt":"Name a one-word landform starting with A."}
+{"question_id":"ERT.LND.letter.c.p0","prompt":"Name a one-word landform starting with C."}
+{"question_id":"ERT.LND.letter.d.p0","prompt":"Name a one-word landform starting with D."}
+{"question_id":"ERT.LND.letter.g.p0","prompt":"Name a one-word landform starting with G."}
+{"question_id":"ERT.LND.letter.h.p0","prompt":"Name a one-word landform starting with H."}
+{"question_id":"ERT.LND.letter.p.p0","prompt":"Name a one-word landform starting with P."}
+{"question_id":"ERT.LND.letter.r.p0","prompt":"Name a one-word landform starting with R."}
+{"question_id":"ERT.LND.letter.t.p0","prompt":"Name a one-word landform starting with T."}
+{"question_id":"ERT.LND.property.landform-created-by-erosion.p0","prompt":"Name a landform created by erosion. Answer with one word."}
+{"question_id":"ERT.LND.property.landform-that-is-an-island.p0","prompt":"Name a landform that is an island. Answer with one word."}
+{"question_id":"ERT.LND.property.landform-with-steep-sides.p0","prompt":"Name a landform with steep sides. Answer with one word."}
+{"question_id":"ERT.SED.category.p0","prompt":"Name a soil or sediment. Answer with one word."}
+{"question_id":"ERT.SED.property.coarse-grained-sediment.p0","prompt":"Name a coarse-grained sediment. Answer with one word."}
+{"question_id":"ERT.WAT.category.p0","prompt":"Name a body of water. Answer with one word."}
+{"question_id":"ERT.WAT.combo.t.p0","prompt":"Name a one-word body of water ending in T."}
+{"question_id":"ERT.WAT.letter.b.p0","prompt":"Name a one-word body of water starting with B."}
+{"question_id":"ERT.WAT.property.flowing-body-of-water.p0","prompt":"Name a flowing body of water. Answer with one word."}
+{"question_id":"ERT.WTH.category.form-of-precipitation.p0","prompt":"Name a form of precipitation. Answer with one word."}
+{"question_id":"ERT.WTH.category.p0","prompt":"Name a weather phenomenon. Answer with one word."}
+{"question_id":"ERT.WTH.combo.n.p0","prompt":"Name a one-word weather phenomenon ending in N."}
+{"question_id":"ERT.WTH.combo.t.p0","prompt":"Name a one-word weather phenomenon ending in T."}
+{"question_id":"ERT.WTH.letter.c.p0","prompt":"Name a one-word weather phenomenon starting with C."}
+{"question_id":"ERT.WTH.letter.d.p0","prompt":"Name a one-word weather phenomenon starting with D."}
+{"question_id":"ERT.WTH.letter.f.p0","prompt":"Name a one-word weather phenomenon starting with F."}
+{"question_id":"ERT.WTH.letter.s.p0","prompt":"Name a one-word weather phenomenon starting with S."}
+{"question_id":"ERT.WTH.letter.t.p0","prompt":"Name a one-word weather phenomenon starting with T."}
+{"question_id":"ERT.WTH.property.atmospheric-phenomenon-involving-light.p0","prompt":"Name an atmospheric phenomenon involving light. Answer with one word."}
+{"question_id":"ERT.WTH.property.destructive-weather-phenomenon.p0","prompt":"Name a destructive weather phenomenon. Answer with one word."}
+{"question_id":"ERT.WTH.property.weather-phenomenon-that-reduces-visibili.p0","prompt":"Name a weather phenomenon that reduces visibility. Answer with one word."}
+{"question_id":"FOD.BEV.category.fermented-malt-beverage.p0","prompt":"Name a fermented malt beverage. Answer with one word."}
+{"question_id":"FOD.BEV.category.p0","prompt":"Name a drink. Answer with one word."}
+{"question_id":"FOD.BEV.combo.l.p0","prompt":"Name a one-word drink ending in L."}
+{"question_id":"FOD.BEV.letter.a.p0","prompt":"Name a one-word drink starting with A."}
+{"question_id":"FOD.BEV.letter.b.p0","prompt":"Name a one-word drink starting with B."}
+{"question_id":"FOD.BEV.letter.c.p0","prompt":"Name a one-word drink starting with C."}
+{"question_id":"FOD.BEV.letter.g.p0","prompt":"Name a one-word drink starting with G."}
+{"question_id":"FOD.BEV.letter.m.p0","prompt":"Name a one-word drink starting with M."}
+{"question_id":"FOD.BEV.letter.p.p0","prompt":"Name a one-word drink starting with P."}
+{"question_id":"FOD.BEV.letter.r.p0","prompt":"Name a one-word drink starting with R."}
+{"question_id":"FOD.BEV.letter.s.p0","prompt":"Name a one-word drink starting with S."}
+{"question_id":"FOD.BEV.property.alcoholic-beverage-made-from-grapes.p0","prompt":"Name an alcoholic beverage made from grapes. Answer with one word."}
+{"question_id":"FOD.BEV.property.fermented-drink.p0","prompt":"Name a fermented drink. Answer with one word."}
+{"question_id":"FOD.BEV.property.hot-caffeinated-beverage.p0","prompt":"Name a hot caffeinated beverage. Answer with one word."}
+{"question_id":"FOD.BEV.property.hot-drink.p0","prompt":"Name a hot drink. Answer with one word."}
+{"question_id":"FOD.BRD.category.flatbread.p0","prompt":"Name a flatbread. Answer with one word."}
+{"question_id":"FOD.BRD.category.p0","prompt":"Name a bread or baked good. Answer with one word."}
+{"question_id":"FOD.BRD.combo.e.p0","prompt":"Name a one-word bread or baked good ending in E."}
+{"question_id":"FOD.BRD.letter.b.p0","prompt":"Name a one-word bread or baked good starting with B."}
+{"question_id":"FOD.BRD.letter.c.p0","prompt":"Name a one-word bread or baked good starting with C."}
+{"question_id":"FOD.BRD.letter.p.p0","prompt":"Name a one-word bread or baked good starting with P."}
+{"question_id":"FOD.BRD.letter.t.p0","prompt":"Name a one-word bread or baked good starting with T."}
+{"question_id":"FOD.BRD.property.rolled-dough-pastry.p0","prompt":"Name a rolled dough pastry. Answer with one word."}
+{"question_id":"FOD.BRD.property.savory-baked-good.p0","prompt":"Name a savory baked good. Answer with one word."}
+{"question_id":"FOD.BRD.property.sweet-baked-good.p0","prompt":"Name a sweet baked good. Answer with one word."}
+{"question_id":"FOD.BRD.property.unleavened-bread.p0","prompt":"Name an unleavened bread. Answer with one word."}
+{"question_id":"FOD.BRD.property.yeast-leavened-bread.p0","prompt":"Name a yeast-leavened bread. Answer with one word."}
+{"question_id":"FOD.CHS.category.fresh-cheese.p0","prompt":"Name a fresh cheese. Answer with one word."}
+{"question_id":"FOD.CHS.category.p0","prompt":"Name a cheese. Answer with one word."}
+{"question_id":"FOD.CHS.property.aged-cheese.p0","prompt":"Name an aged cheese. Answer with one word."}
+{"question_id":"FOD.CHS.property.soft-cheese.p0","prompt":"Name a soft cheese. Answer with one word."}
+{"question_id":"FOD.CND.category.dried-chili-pepper-variety.p0","prompt":"Name a dried chili pepper variety. Answer with one word."}
+{"question_id":"FOD.CND.category.p0","prompt":"Name a condiment, sauce or spice. Answer with one word."}
+{"question_id":"FOD.CND.combo.e.p0","prompt":"Name a one-word condiment, sauce or spice ending in E."}
+{"question_id":"FOD.CND.letter.c.p0","prompt":"Name a one-word condiment, sauce or spice starting with C."}
+{"question_id":"FOD.CND.letter.m.p0","prompt":"Name a one-word condiment, sauce or spice starting with M."}
+{"question_id":"FOD.CND.property.dried-spice.p0","prompt":"Name a dried spice. Answer with one word."}
+{"question_id":"FOD.CND.property.seed-spice.p0","prompt":"Name a seed spice. Answer with one word."}
+{"question_id":"FOD.DES.category.baked-dessert.p0","prompt":"Name a baked dessert. Answer with one word."}
+{"question_id":"FOD.DES.category.frozen-dessert.p0","prompt":"Name a frozen dessert. Answer with one word."}
+{"question_id":"FOD.DES.category.p0","prompt":"Name a dessert or sweet. Answer with one word."}
+{"question_id":"FOD.DES.combo.e.p0","prompt":"Name a one-word dessert or sweet ending in E."}
+{"question_id":"FOD.DES.letter.c.p0","prompt":"Name a one-word dessert or sweet starting with C."}
+{"question_id":"FOD.DES.letter.m.p0","prompt":"Name a one-word dessert or sweet starting with M."}
+{"question_id":"FOD.DES.letter.p.p0","prompt":"Name a one-word dessert or sweet starting with P."}
+{"question_id":"FOD.DES.letter.s.p0","prompt":"Name a one-word dessert or sweet starting with S."}
+{"question_id":"FOD.DES.property.deep-fried-dessert.p0","prompt":"Name a deep-fried dessert. Answer with one word."}
+{"question_id":"FOD.DES.property.dessert-with-a-crust.p0","prompt":"Name a dessert with a crust. Answer with one word."}
+{"question_id":"FOD.DES.property.layered-dessert.p0","prompt":"Name a layered dessert. Answer with one word."}
+{"question_id":"FOD.DSH.category.savory-dish-consisting-of-a-soup.p0","prompt":"Name a savory dish consisting of a soup. Answer with one word."}
+{"question_id":"FOD.DSH.category.savory-dish-served-as-a-dip.p0","prompt":"Name a savory dish served as a dip. Answer with one word."}
+{"question_id":"FOD.DSH.combo.i.p0","prompt":"Name a one-word savory dish ending in I."}
+{"question_id":"FOD.DSH.combo.n.p0","prompt":"Name a one-word savory dish ending in N."}
+{"question_id":"FOD.DSH.letter.b.p0","prompt":"Name a one-word savory dish starting with B."}
+{"question_id":"FOD.DSH.letter.c.p0","prompt":"Name a one-word savory dish starting with C."}
+{"question_id":"FOD.DSH.letter.g.p0","prompt":"Name a one-word savory dish starting with G."}
+{"question_id":"FOD.DSH.letter.h.p0","prompt":"Name a one-word savory dish starting with H."}
+{"question_id":"FOD.DSH.letter.l.p0","prompt":"Name a one-word savory dish starting with L."}
+{"question_id":"FOD.DSH.letter.p.p0","prompt":"Name a one-word savory dish starting with P."}
+{"question_id":"FOD.DSH.letter.s.p0","prompt":"Name a one-word savory dish starting with S."}
+{"question_id":"FOD.DSH.letter.t.p0","prompt":"Name a one-word savory dish starting with T."}
+{"question_id":"FOD.DSH.property.savory-dish-containing-noodles.p0","prompt":"Name a savory dish containing noodles. Answer with one word."}
+{"question_id":"FOD.DSH.property.savory-dish-made-with-beans.p0","prompt":"Name a savory dish made with beans. Answer with one word."}
+{"question_id":"FOD.DSH.property.savory-dish-served-in-a-bowl.p0","prompt":"Name a savory dish served in a bowl. Answer with one word."}
+{"question_id":"FOD.FRU.category.citrus-fruit.p0","prompt":"Name a citrus fruit. Answer with one word."}
+{"question_id":"FOD.FRU.category.stone-fruit.p0","prompt":"Name a stone fruit. Answer with one word."}
+{"question_id":"FOD.FRU.combo.e.p0","prompt":"Name a one-word fruit ending in E."}
+{"question_id":"FOD.FRU.combo.n.p0","prompt":"Name a one-word fruit ending in N."}
+{"question_id":"FOD.FRU.letter.a.p0","prompt":"Name a one-word fruit starting with A."}
+{"question_id":"FOD.FRU.letter.b.p0","prompt":"Name a one-word fruit starting with B."}
+{"question_id":"FOD.FRU.letter.c.p0","prompt":"Name a one-word fruit starting with C."}
+{"question_id":"FOD.FRU.letter.g.p0","prompt":"Name a one-word fruit starting with G."}
+{"question_id":"FOD.FRU.letter.l.p0","prompt":"Name a one-word fruit starting with L."}
+{"question_id":"FOD.FRU.letter.m.p0","prompt":"Name a one-word fruit starting with M."}
+{"question_id":"FOD.FRU.letter.p.p0","prompt":"Name a one-word fruit starting with P."}
+{"question_id":"FOD.FRU.property.fruit-that-grows-on-a-vine.p0","prompt":"Name a fruit that grows on a vine. Answer with one word."}
+{"question_id":"FOD.FRU.property.fruit-with-a-rind.p0","prompt":"Name a fruit with a rind. Answer with one word."}
+{"question_id":"FOD.FRU.property.fruit-with-edible-skin.p0","prompt":"Name a fruit with edible skin. Answer with one word."}
+{"question_id":"FOD.FRU.property.tropical-fruit.p0","prompt":"Name a tropical fruit. Answer with one word."}
+{"question_id":"FOD.VEG.category.p0","prompt":"Name a vegetable. Answer with one word."}
+{"question_id":"FOD.VEG.category.root-vegetable.p0","prompt":"Name a root vegetable. Answer with one word."}
+{"question_id":"FOD.VEG.combo.o.p0","prompt":"Name a one-word vegetable ending in O."}
+{"question_id":"FOD.VEG.letter.c.p0","prompt":"Name a one-word vegetable starting with C."}
+{"question_id":"FOD.VEG.letter.p.p0","prompt":"Name a one-word vegetable starting with P."}
+{"question_id":"FOD.VEG.letter.s.p0","prompt":"Name a one-word vegetable starting with S."}
+{"question_id":"FOD.VEG.property.podded-vegetable.p0","prompt":"Name a podded vegetable. Answer with one word."}
+{"question_id":"FOD.VEG.property.vegetable-with-an-edible-flower.p0","prompt":"Name a vegetable with an edible flower. Answer with one word."}
+{"question_id":"HOU.BED.category.p0","prompt":"Name an item of bedding or household linen. Answer with one word."}
+{"question_id":"HOU.BED.property.bed-linen-made-of-cotton.p0","prompt":"Name a bed linen made of cotton. Answer with one word."}
+{"question_id":"HOU.BED.property.piece-of-bedding-that-covers-a-mattress.p0","prompt":"Name a piece of bedding that covers a mattress. Answer with one word."}
+{"question_id":"HOU.BED.property.piece-of-bedding-used-for-warmth.p0","prompt":"Name a piece of bedding used for warmth. Answer with one word."}
+{"question_id":"HOU.FAB.category.cotton-fabric.p0","prompt":"Name a cotton fabric. Answer with one word."}
+{"question_id":"HOU.FAB.category.natural-fiber-fabric.p0","prompt":"Name a natural fiber fabric. Answer with one word."}
+{"question_id":"HOU.FAB.category.p0","prompt":"Name a fabric. Answer with one word."}
+{"question_id":"HOU.FAB.combo.g.p0","prompt":"Name a one-word fabric ending in G."}
+{"question_id":"HOU.FAB.letter.c.p0","prompt":"Name a one-word fabric starting with C."}
+{"question_id":"HOU.FAB.letter.d.p0","prompt":"Name a one-word fabric starting with D."}
+{"question_id":"HOU.FAB.letter.f.p0","prompt":"Name a one-word fabric starting with F."}
+{"question_id":"HOU.FAB.letter.h.p0","prompt":"Name a one-word fabric starting with H."}
+{"question_id":"HOU.FAB.letter.p.p0","prompt":"Name a one-word fabric starting with P."}
+{"question_id":"HOU.FAB.letter.s.p0","prompt":"Name a one-word fabric starting with S."}
+{"question_id":"HOU.FAB.letter.t.p0","prompt":"Name a one-word fabric starting with T."}
+{"question_id":"HOU.FAB.letter.w.p0","prompt":"Name a one-word fabric starting with W."}
+{"question_id":"HOU.FAB.property.sheer-fabric.p0","prompt":"Name a sheer fabric. Answer with one word."}
+{"question_id":"HOU.FAB.property.wool-fabric.p0","prompt":"Name a wool fabric. Answer with one word."}
+{"question_id":"HOU.FAB.property.woven-cotton-fabric.p0","prompt":"Name a woven cotton fabric. Answer with one word."}
+{"question_id":"HOU.FTW.category.athletic-shoe.p0","prompt":"Name an athletic shoe. Answer with one word."}
+{"question_id":"HOU.FTW.category.p0","prompt":"Name a type of footwear. Answer with one word."}
+{"question_id":"HOU.FTW.combo.e.p0","prompt":"Name a one-word type of footwear ending in E."}
+{"question_id":"HOU.FTW.combo.r.p0","prompt":"Name a one-word type of footwear ending in R."}
+{"question_id":"HOU.FTW.letter.s.p0","prompt":"Name a one-word type of footwear starting with S."}
+{"question_id":"HOU.FTW.property.footwear-made-of-rubber.p0","prompt":"Name a footwear made of rubber. Answer with one word."}
+{"question_id":"HOU.FUR.category.p0","prompt":"Name a piece of furniture. Answer with one word."}
+{"question_id":"HOU.FUR.category.piece-of-furniture-used-for-dining.p0","prompt":"Name a piece of furniture used for dining. Answer with one word."}
+{"question_id":"HOU.FUR.category.storage-piece-of-furniture.p0","prompt":"Name a storage piece of furniture. Answer with one word."}
+{"question_id":"HOU.FUR.combo.d.p0","prompt":"Name a one-word piece of furniture ending in D."}
+{"question_id":"HOU.FUR.combo.e.p0","prompt":"Name a one-word piece of furniture ending in E."}
+{"question_id":"HOU.FUR.combo.t.p0","prompt":"Name a one-word piece of furniture ending in T."}
+{"question_id":"HOU.FUR.letter.b.p0","prompt":"Name a one-word piece of furniture starting with B."}
+{"question_id":"HOU.FUR.letter.c.p0","prompt":"Name a one-word piece of furniture starting with C."}
+{"question_id":"HOU.FUR.letter.s.p0","prompt":"Name a one-word piece of furniture starting with S."}
+{"question_id":"HOU.FUR.letter.t.p0","prompt":"Name a one-word piece of furniture starting with T."}
+{"question_id":"HOU.FUR.property.piece-of-furniture-for-sitting.p0","prompt":"Name a piece of furniture for sitting. Answer with one word."}
+{"question_id":"HOU.FUR.property.piece-of-furniture-used-for-sleeping.p0","prompt":"Name a piece of furniture used for sleeping. Answer with one word."}
+{"question_id":"HOU.FUR.property.piece-of-furniture-with-a-hinged-lid.p0","prompt":"Name a piece of furniture with a hinged lid. Answer with one word."}
+{"question_id":"HOU.FUR.property.piece-of-furniture-with-drawers.p0","prompt":"Name a piece of furniture with drawers. Answer with one word."}
+{"question_id":"HOU.GAR.category.p0","prompt":"Name a garment. Answer with one word."}
+{"question_id":"HOU.GAR.category.undergarment.p0","prompt":"Name an undergarment. Answer with one word."}
+{"question_id":"HOU.GAR.combo.e.p0","prompt":"Name a one-word garment ending in E."}
+{"question_id":"HOU.GAR.letter.c.p0","prompt":"Name a one-word garment starting with C."}
+{"question_id":"HOU.GAR.letter.d.p0","prompt":"Name a one-word garment starting with D."}
+{"question_id":"HOU.GAR.letter.l.p0","prompt":"Name a one-word garment starting with L."}
+{"question_id":"HOU.GAR.letter.m.p0","prompt":"Name a one-word garment starting with M."}
+{"question_id":"HOU.GAR.letter.p.p0","prompt":"Name a one-word garment starting with P."}
+{"question_id":"HOU.GAR.letter.s.p0","prompt":"Name a one-word garment starting with S."}
+{"question_id":"HOU.GAR.letter.t.p0","prompt":"Name a one-word garment starting with T."}
+{"question_id":"HOU.GAR.letter.u.p0","prompt":"Name a one-word garment starting with U."}
+{"question_id":"HOU.GAR.letter.w.p0","prompt":"Name a one-word garment starting with W."}
+{"question_id":"HOU.GAR.property.fitted-bodice-top.p0","prompt":"Name a fitted bodice top. Answer with one word."}
+{"question_id":"HOU.GAR.property.one-piece-garment.p0","prompt":"Name a one-piece garment. Answer with one word."}
+{"question_id":"HOU.GAR.property.sleeveless-upper-garment.p0","prompt":"Name a sleeveless upper garment. Answer with one word."}
+{"question_id":"HOU.HED.category.p0","prompt":"Name a type of hat or headwear. Answer with one word."}
+{"question_id":"HOU.HED.category.religious-headwear.p0","prompt":"Name a religious headwear. Answer with one word."}
+{"question_id":"HOU.HED.combo.r.p0","prompt":"Name a one-word type of hat or headwear ending in R."}
+{"question_id":"HOU.HED.combo.t.p0","prompt":"Name a one-word type of hat or headwear ending in T."}
+{"question_id":"HOU.HED.letter.b.p0","prompt":"Name a one-word type of hat or headwear starting with B."}
+{"question_id":"HOU.HED.letter.c.p0","prompt":"Name a one-word type of hat or headwear starting with C."}
+{"question_id":"HOU.HED.letter.t.p0","prompt":"Name a one-word type of hat or headwear starting with T."}
+{"question_id":"HOU.HED.property.brimmed-hat.p0","prompt":"Name a brimmed hat. Answer with one word."}
+{"question_id":"HOU.HED.property.protective-helmet.p0","prompt":"Name a protective helmet. Answer with one word."}
+{"question_id":"HOU.JWL.category.p0","prompt":"Name a piece of jewelry. Answer with one word."}
+{"question_id":"HOU.JWL.category.piece-of-jewelry-worn-as-a-piercing.p0","prompt":"Name a piece of jewelry worn as a piercing. Answer with one word."}
+{"question_id":"HOU.JWL.letter.b.p0","prompt":"Name a one-word piece of jewelry starting with B."}
+{"question_id":"HOU.TAB.category.p0","prompt":"Name an item of tableware. Answer with one word."}
+{"question_id":"HOU.TAB.combo.e.p0","prompt":"Name a one-word item of tableware ending in E."}
+{"question_id":"HOU.TAB.combo.n.p0","prompt":"Name a one-word item of tableware ending in N."}
+{"question_id":"HOU.TAB.letter.c.p0","prompt":"Name a one-word item of tableware starting with C."}
+{"question_id":"HOU.TAB.property.drinking-vessel-with-a-handle.p0","prompt":"Name a drinking vessel with a handle. Answer with one word."}
+{"question_id":"HOU.TAB.property.stemmed-drinking-vessel.p0","prompt":"Name a stemmed drinking vessel. Answer with one word."}
+{"question_id":"HOU.TAB.property.vessel-for-holding-wine.p0","prompt":"Name a vessel for holding wine. Answer with one word."}
+{"question_id":"IDE.DOC.category.economic-doctrine.p0","prompt":"Name an economic doctrine. Answer with one word."}
+{"question_id":"IDE.DOC.category.p0","prompt":"Name a philosophical or political doctrine. Answer with one word."}
+{"question_id":"IDE.DOC.combo.m.p0","prompt":"Name a one-word philosophical or political doctrine ending in M."}
+{"question_id":"IDE.DOC.combo.y.p0","prompt":"Name a one-word philosophical or political doctrine ending in Y."}
+{"question_id":"IDE.DOC.letter.c.p0","prompt":"Name a one-word philosophical or political doctrine starting with C."}
+{"question_id":"IDE.DOC.letter.d.p0","prompt":"Name a one-word philosophical or political doctrine starting with D."}
+{"question_id":"IDE.DOC.letter.e.p0","prompt":"Name a one-word philosophical or political doctrine starting with E."}
+{"question_id":"IDE.DOC.letter.f.p0","prompt":"Name a one-word philosophical or political doctrine starting with F."}
+{"question_id":"IDE.DOC.letter.i.p0","prompt":"Name a one-word philosophical or political doctrine starting with I."}
+{"question_id":"IDE.DOC.letter.m.p0","prompt":"Name a one-word philosophical or political doctrine starting with M."}
+{"question_id":"IDE.DOC.letter.n.p0","prompt":"Name a one-word philosophical or political doctrine starting with N."}
+{"question_id":"IDE.DOC.letter.p.p0","prompt":"Name a one-word philosophical or political doctrine starting with P."}
+{"question_id":"IDE.DOC.letter.s.p0","prompt":"Name a one-word philosophical or political doctrine starting with S."}
+{"question_id":"IDE.DOC.letter.t.p0","prompt":"Name a one-word philosophical or political doctrine starting with T."}
+{"question_id":"IDE.DOC.property.political-doctrine-favoring-equality.p0","prompt":"Name a political doctrine favoring equality. Answer with one word."}
+{"question_id":"IDE.MYT.category.european-mythical-beast.p0","prompt":"Name a european mythical beast. Answer with one word."}
+{"question_id":"IDE.MYT.category.humanoid-mythical-creature.p0","prompt":"Name a humanoid mythical creature. Answer with one word."}
+{"question_id":"IDE.MYT.category.p0","prompt":"Name a mythical creature. Answer with one word."}
+{"question_id":"IDE.MYT.combo.n.p0","prompt":"Name a one-word mythical creature ending in N."}
+{"question_id":"IDE.MYT.property.aquatic-mythical-creature.p0","prompt":"Name an aquatic mythical creature. Answer with one word."}
+{"question_id":"IDE.MYT.property.serpentine-mythical-creature.p0","prompt":"Name a serpentine mythical creature. Answer with one word."}
+{"question_id":"IDE.MYT.property.shapeshifting-mythical-creature.p0","prompt":"Name a shapeshifting mythical creature. Answer with one word."}
+{"question_id":"IDE.MYT.property.winged-mythical-creature.p0","prompt":"Name a winged mythical creature. Answer with one word."}
+{"question_id":"IDE.OCC.category.occult-practice-involving-spirits.p0","prompt":"Name an occult practice involving spirits. Answer with one word."}
+{"question_id":"IDE.OCC.category.p0","prompt":"Name a form of divination or magic. Answer with one word."}
+{"question_id":"IDE.OCC.combo.y.p0","prompt":"Name a one-word form of divination or magic ending in Y."}
+{"question_id":"IDE.RIT.category.christian-sacrament.p0","prompt":"Name a christian sacrament. Answer with one word."}
+{"question_id":"IDE.RIT.category.hindu-religious-rite.p0","prompt":"Name a hindu religious rite. Answer with one word."}
+{"question_id":"IDE.RIT.category.jewish-religious-rite.p0","prompt":"Name a jewish religious rite. Answer with one word."}
+{"question_id":"IDE.RIT.category.p0","prompt":"Name a religious rite or ceremony. Answer with one word."}
+{"question_id":"IDE.RIT.combo.n.p0","prompt":"Name a one-word religious rite or ceremony ending in N."}
+{"question_id":"IDE.RIT.letter.c.p0","prompt":"Name a one-word religious rite or ceremony starting with C."}
+{"question_id":"IDE.SCI.category.branch-of-chemistry.p0","prompt":"Name a branch of chemistry. Answer with one word."}
+{"question_id":"IDE.SCI.category.branch-of-physics.p0","prompt":"Name a branch of physics. Answer with one word."}
+{"question_id":"IDE.SCI.category.medical-specialty.p0","prompt":"Name a medical specialty. Answer with one word."}
+{"question_id":"IDE.SCI.category.p0","prompt":"Name a branch of science or mathematics. Answer with one word."}
+{"question_id":"IDE.SCI.combo.p.l10.p0","prompt":"Name a one-word branch of science or mathematics with exactly ten letters, starting with P."}
+{"question_id":"IDE.SCI.letter.a.p0","prompt":"Name a one-word branch of science or mathematics starting with A."}
+{"question_id":"IDE.SCI.letter.e.p0","prompt":"Name a one-word branch of science or mathematics starting with E."}
+{"question_id":"IDE.SCI.letter.g.p0","prompt":"Name a one-word branch of science or mathematics starting with G."}
+{"question_id":"IDE.SCI.letter.h.p0","prompt":"Name a one-word branch of science or mathematics starting with H."}
+{"question_id":"IDE.SCI.letter.n.p0","prompt":"Name a one-word branch of science or mathematics starting with N."}
+{"question_id":"IDE.SCI.letter.o.p0","prompt":"Name a one-word branch of science or mathematics starting with O."}
+{"question_id":"IDE.SCI.letter.p.p0","prompt":"Name a one-word branch of science or mathematics starting with P."}
+{"question_id":"IDE.SCI.letter.s.p0","prompt":"Name a one-word branch of science or mathematics starting with S."}
+{"question_id":"IDE.SCI.letter.t.p0","prompt":"Name a one-word branch of science or mathematics starting with T."}
+{"question_id":"IDE.SCI.property.branch-of-science-that-studies-animals.p0","prompt":"Name a branch of science that studies animals. Answer with one word."}
+{"question_id":"IDE.SOS.category.p0","prompt":"Name a social science. Answer with one word."}
+{"question_id":"IDE.SOS.combo.s.p0","prompt":"Name a one-word social science ending in S."}
+{"question_id":"IDE.SOS.combo.y.p0","prompt":"Name a one-word social science ending in Y."}
+{"question_id":"IDE.SPR.category.guardian-spirit.p0","prompt":"Name a guardian spirit. Answer with one word."}
+{"question_id":"IDE.SPR.category.p0","prompt":"Name a spirit or supernatural being. Answer with one word."}
+{"question_id":"IDE.SPR.category.supernatural-being-from-islamic-mytholog.p0","prompt":"Name a supernatural being from Islamic mythology. Answer with one word."}
+{"question_id":"IDE.SPR.combo.y.p0","prompt":"Name a one-word spirit or supernatural being ending in Y."}
+{"question_id":"IDE.SPR.letter.d.p0","prompt":"Name a one-word spirit or supernatural being starting with D."}
+{"question_id":"IDE.SPR.letter.p.p0","prompt":"Name a one-word spirit or supernatural being starting with P."}
+{"question_id":"IDE.SPR.letter.s.p0","prompt":"Name a one-word spirit or supernatural being starting with S."}
+{"question_id":"IDE.SPR.property.malevolent-spirit.p0","prompt":"Name a malevolent spirit. Answer with one word."}
+{"question_id":"IDE.SPR.property.spirit-believed-to-cause-unexplained-noi.p0","prompt":"Name a spirit believed to cause unexplained noises and disturbances. Answer with one word."}
+{"question_id":"IDE.SPR.property.spirit-of-a-deceased-person.p0","prompt":"Name a spirit of a deceased person. Answer with one word."}
+{"question_id":"MAT.ALY.category.p0","prompt":"Name an alloy. Answer with one word."}
+{"question_id":"MAT.BLD.category.building-material-that-is-a-type-of-ston.p0","prompt":"Name a building material that is a type of stone. Answer with one word."}
+{"question_id":"MAT.BLD.category.building-material-that-is-a-type-of-wood.p0","prompt":"Name a building material that is a type of wood. Answer with one word."}
+{"question_id":"MAT.BLD.category.p0","prompt":"Name a building material. Answer with one word."}
+{"question_id":"MAT.BLD.combo.d.p0","prompt":"Name a one-word building material ending in D."}
+{"question_id":"MAT.BLD.combo.e.p0","prompt":"Name a one-word building material ending in E."}
+{"question_id":"MAT.BLD.combo.g.p0","prompt":"Name a one-word building material ending in G."}
+{"question_id":"MAT.BLD.letter.c.p0","prompt":"Name a one-word building material starting with C."}
+{"question_id":"MAT.BLD.letter.f.p0","prompt":"Name a one-word building material starting with F."}
+{"question_id":"MAT.BLD.letter.s.p0","prompt":"Name a one-word building material starting with S."}
+{"question_id":"MAT.BLD.property.building-material-made-of-clay.p0","prompt":"Name a building material made of clay. Answer with one word."}
+{"question_id":"MAT.FIB.category.natural-textile-fiber.p0","prompt":"Name a natural textile fiber. Answer with one word."}
+{"question_id":"MAT.FIB.category.p0","prompt":"Name a textile fiber. Answer with one word."}
+{"question_id":"MAT.FIB.category.plant-based-textile-fiber.p0","prompt":"Name a plant-based textile fiber. Answer with one word."}
+{"question_id":"MAT.FIB.category.synthetic-textile-fiber.p0","prompt":"Name a synthetic textile fiber. Answer with one word."}
+{"question_id":"MAT.FIB.property.fiber-made-from-cellulose.p0","prompt":"Name a fiber made from cellulose. Answer with one word."}
+{"question_id":"MAT.FIB.property.protein-based-textile-fiber.p0","prompt":"Name a protein-based textile fiber. Answer with one word."}
+{"question_id":"MAT.FIB.property.textile-fiber-used-for-clothing.p0","prompt":"Name a textile fiber used for clothing. Answer with one word."}
+{"question_id":"MAT.FIB.property.textile-fiber-used-for-paper.p0","prompt":"Name a textile fiber used for paper. Answer with one word."}
+{"question_id":"MAT.FIB.property.textile-fiber-used-for-rope.p0","prompt":"Name a textile fiber used for rope. Answer with one word."}
+{"question_id":"MAT.GEM.category.birthstone.p0","prompt":"Name a birthstone. Answer with one word."}
+{"question_id":"MAT.GEM.category.p0","prompt":"Name a gemstone. Answer with one word."}
+{"question_id":"MAT.GEM.combo.e.p0","prompt":"Name a one-word gemstone ending in E."}
+{"question_id":"MAT.GEM.letter.a.p0","prompt":"Name a one-word gemstone starting with A."}
+{"question_id":"MAT.GEM.property.blue-gemstone.p0","prompt":"Name a blue gemstone. Answer with one word."}
+{"question_id":"MAT.GEM.property.green-gemstone.p0","prompt":"Name a green gemstone. Answer with one word."}
+{"question_id":"MAT.GEM.property.hard-gemstone.p0","prompt":"Name a hard gemstone. Answer with one word."}
+{"question_id":"MAT.GEM.property.opaque-gemstone.p0","prompt":"Name an opaque gemstone. Answer with one word."}
+{"question_id":"MAT.MET.category.p0","prompt":"Name a metallic element. Answer with one word."}
+{"question_id":"MAT.MET.category.transition-metal.p0","prompt":"Name a transition metal. Answer with one word."}
+{"question_id":"MAT.MET.combo.m.p0","prompt":"Name a one-word metallic element ending in M."}
+{"question_id":"MAT.MET.letter.c.p0","prompt":"Name a one-word metallic element starting with C."}
+{"question_id":"MAT.MET.property.metal-used-in-coins.p0","prompt":"Name a metal used in coins. Answer with one word."}
+{"question_id":"MAT.MET.property.radioactive-metallic-element.p0","prompt":"Name a radioactive metallic element. Answer with one word."}
+{"question_id":"MAT.MIN.category.p0","prompt":"Name a mineral. Answer with one word."}
+{"question_id":"MAT.MIN.combo.e.p0","prompt":"Name a one-word mineral ending in E."}
+{"question_id":"MAT.MIN.combo.s.l8.p0","prompt":"Name a one-word mineral with exactly eight letters, starting with S."}
+{"question_id":"MAT.MIN.letter.a.p0","prompt":"Name a one-word mineral starting with A."}
+{"question_id":"MAT.MIN.letter.c.p0","prompt":"Name a one-word mineral starting with C."}
+{"question_id":"MAT.MIN.letter.o.p0","prompt":"Name a one-word mineral starting with O."}
+{"question_id":"MAT.MIN.letter.s.p0","prompt":"Name a one-word mineral starting with S."}
+{"question_id":"MAT.MIN.property.fluorescent-mineral.p0","prompt":"Name a fluorescent mineral. Answer with one word."}
+{"question_id":"MAT.MIN.property.metallic-ore.p0","prompt":"Name a metallic ore. Answer with one word."}
+{"question_id":"MAT.MIN.property.transparent-mineral.p0","prompt":"Name a transparent mineral. Answer with one word."}
+{"question_id":"MAT.PLY.category.p0","prompt":"Name a plastic or polymer. Answer with one word."}
+{"question_id":"MAT.PLY.combo.e.p0","prompt":"Name a one-word plastic or polymer ending in E."}
+{"question_id":"MAT.PLY.property.synthetic-polymer.p0","prompt":"Name a synthetic polymer. Answer with one word."}
+{"question_id":"MAT.ROC.category.igneous-rock.p0","prompt":"Name an igneous rock. Answer with one word."}
+{"question_id":"MAT.ROC.category.metamorphic-rock.p0","prompt":"Name a metamorphic rock. Answer with one word."}
+{"question_id":"MAT.ROC.category.p0","prompt":"Name a type of rock. Answer with one word."}
+{"question_id":"MAT.ROC.category.sedimentary-rock.p0","prompt":"Name a sedimentary rock. Answer with one word."}
+{"question_id":"MAT.ROC.combo.e.p0","prompt":"Name a one-word type of rock ending in E."}
+{"question_id":"MAT.ROC.letter.g.p0","prompt":"Name a one-word type of rock starting with G."}
+{"question_id":"MAT.ROC.letter.s.p0","prompt":"Name a one-word type of rock starting with S."}
+{"question_id":"MAT.ROC.property.rock-composed-primarily-of-calcium-carbo.p0","prompt":"Name a rock composed primarily of calcium carbonate. Answer with one word."}
+{"question_id":"MED.FLU.category.p0","prompt":"Name a bodily fluid. Answer with one word."}
+{"question_id":"MED.FLU.letter.s.p0","prompt":"Name a one-word bodily fluid starting with S."}
+{"question_id":"MED.FLU.property.bodily-fluid-produced-by-glands.p0","prompt":"Name a bodily fluid produced by glands. Answer with one word."}
+{"question_id":"MED.FLU.property.viscous-bodily-fluid.p0","prompt":"Name a viscous bodily fluid. Answer with one word."}
+{"question_id":"MED.HOR.category.p0","prompt":"Name a hormone. Answer with one word."}
+{"question_id":"MED.HOR.category.peptide-hormone.p0","prompt":"Name a peptide hormone. Answer with one word."}
+{"question_id":"MED.HOR.category.steroid-hormone.p0","prompt":"Name a steroid hormone. Answer with one word."}
+{"question_id":"MED.HOR.combo.e.p0","prompt":"Name a one-word hormone ending in E."}
+{"question_id":"MED.HOR.combo.l.p0","prompt":"Name a one-word hormone ending in L."}
+{"question_id":"MED.HOR.combo.n.p0","prompt":"Name a one-word hormone ending in N."}
+{"question_id":"MED.HOR.letter.c.p0","prompt":"Name a one-word hormone starting with C."}
+{"question_id":"MED.HOR.property.hormone-involved-in-growth.p0","prompt":"Name a hormone involved in growth. Answer with one word."}
+{"question_id":"MED.INJ.category.p0","prompt":"Name an injury. Answer with one word."}
+{"question_id":"MED.INJ.combo.e.p0","prompt":"Name a one-word injury ending in E."}
+{"question_id":"MED.INJ.combo.n.p0","prompt":"Name a one-word injury ending in N."}
+{"question_id":"MED.INJ.letter.s.p0","prompt":"Name a one-word injury starting with S."}
+{"question_id":"MED.INJ.property.injury-that-breaks-the-skin.p0","prompt":"Name an injury that breaks the skin. Answer with one word."}
+{"question_id":"MED.MDC.category.anti-inflammatory-medication.p0","prompt":"Name an anti-inflammatory medication. Answer with one word."}
+{"question_id":"MED.MDC.category.p0","prompt":"Name a medication. Answer with one word."}
+{"question_id":"MED.MDC.combo.a.p0","prompt":"Name a one-word medication ending in A."}
+{"question_id":"MED.MDC.combo.r.p0","prompt":"Name a one-word medication ending in R."}
+{"question_id":"MED.MDC.letter.c.p0","prompt":"Name a one-word medication starting with C."}
+{"question_id":"MED.MDC.letter.d.p0","prompt":"Name a one-word medication starting with D."}
+{"question_id":"MED.MDC.letter.h.p0","prompt":"Name a one-word medication starting with H."}
+{"question_id":"MED.MDC.letter.i.p0","prompt":"Name a one-word medication starting with I."}
+{"question_id":"MED.MDC.letter.l.p0","prompt":"Name a one-word medication starting with L."}
+{"question_id":"MED.MDC.letter.m.p0","prompt":"Name a one-word medication starting with M."}
+{"question_id":"MED.MDC.letter.p.p0","prompt":"Name a one-word medication starting with P."}
+{"question_id":"MED.MDC.letter.t.p0","prompt":"Name a one-word medication starting with T."}
+{"question_id":"MED.MDC.property.asthma-medication.p0","prompt":"Name an asthma medication. Answer with one word."}
+{"question_id":"MED.MDC.property.blood-thinning-medication.p0","prompt":"Name a blood-thinning medication. Answer with one word."}
+{"question_id":"MED.MDC.property.pain-relieving-medication.p0","prompt":"Name a pain-relieving medication. Answer with one word."}
+{"question_id":"MED.PRC.category.diagnostic-medical-procedure.p0","prompt":"Name a diagnostic medical procedure. Answer with one word."}
+{"question_id":"MED.PRC.category.p0","prompt":"Name a medical procedure. Answer with one word."}
+{"question_id":"MED.PRC.category.surgical-incision-procedure.p0","prompt":"Name a surgical incision procedure. Answer with one word."}
+{"question_id":"MED.PRC.combo.n.p0","prompt":"Name a one-word medical procedure ending in N."}
+{"question_id":"MED.PRC.combo.y.p0","prompt":"Name a one-word medical procedure ending in Y."}
+{"question_id":"MED.PRC.letter.a.p0","prompt":"Name a one-word medical procedure starting with A."}
+{"question_id":"MED.PRC.letter.l.p0","prompt":"Name a one-word medical procedure starting with L."}
+{"question_id":"MED.PRC.letter.s.p0","prompt":"Name a one-word medical procedure starting with S."}
+{"question_id":"MED.PRC.letter.t.p0","prompt":"Name a one-word medical procedure starting with T."}
+{"question_id":"MED.PRC.property.medical-procedure-performed-on-the-heart.p0","prompt":"Name a medical procedure performed on the heart. Answer with one word."}
+{"question_id":"MED.PRC.property.medical-procedure-performed-under-genera.p0","prompt":"Name a medical procedure performed under general anesthesia. Answer with one word."}
+{"question_id":"MED.PRC.property.medical-procedure-using-radiation.p0","prompt":"Name a medical procedure using radiation. Answer with one word."}
+{"question_id":"MED.PRC.property.surgical-procedure-to-remove-an-organ.p0","prompt":"Name a surgical procedure to remove an organ. Answer with one word."}
+{"question_id":"MED.SYM.category.p0","prompt":"Name a symptom. Answer with one word."}
+{"question_id":"MED.SYM.category.respiratory-symptom.p0","prompt":"Name a respiratory symptom. Answer with one word."}
+{"question_id":"MED.SYM.category.skin-symptom.p0","prompt":"Name a skin symptom. Answer with one word."}
+{"question_id":"MED.SYM.letter.b.p0","prompt":"Name a one-word symptom starting with B."}
+{"question_id":"MED.SYM.letter.d.p0","prompt":"Name a one-word symptom starting with D."}
+{"question_id":"MED.SYM.letter.e.p0","prompt":"Name a one-word symptom starting with E."}
+{"question_id":"MED.SYM.letter.f.p0","prompt":"Name a one-word symptom starting with F."}
+{"question_id":"MED.SYM.letter.h.p0","prompt":"Name a one-word symptom starting with H."}
+{"question_id":"MED.SYM.letter.m.p0","prompt":"Name a one-word symptom starting with M."}
+{"question_id":"MED.SYM.letter.n.p0","prompt":"Name a one-word symptom starting with N."}
+{"question_id":"MED.SYM.letter.r.p0","prompt":"Name a one-word symptom starting with R."}
+{"question_id":"MED.SYM.letter.s.p0","prompt":"Name a one-word symptom starting with S."}
+{"question_id":"MED.SYM.property.symptom-involving-pain.p0","prompt":"Name a symptom involving pain. Answer with one word."}
+{"question_id":"MED.SYM.property.symptom-involving-temperature.p0","prompt":"Name a symptom involving temperature. Answer with one word."}
+{"question_id":"MED.SYM.property.symptom-of-gastrointestinal-distress.p0","prompt":"Name a symptom of gastrointestinal distress. Answer with one word."}
+{"question_id":"MED.THR.category.p0","prompt":"Name a type of therapy. Answer with one word."}
+{"question_id":"MED.THR.category.physical-therapy.p0","prompt":"Name a physical therapy. Answer with one word."}
+{"question_id":"MED.THR.combo.y.p0","prompt":"Name a one-word type of therapy ending in Y."}
+{"question_id":"OCC.AGR.category.job-in-fishing.p0","prompt":"Name a job in fishing. Answer with one word."}
+{"question_id":"OCC.AGR.category.job-in-forestry.p0","prompt":"Name a job in forestry. Answer with one word."}
+{"question_id":"OCC.AGR.category.p0","prompt":"Name a job in farming, forestry or fishing. Answer with one word."}
+{"question_id":"OCC.AGR.combo.r.p0","prompt":"Name a one-word job in farming, forestry or fishing ending in R."}
+{"question_id":"OCC.CRE.category.p0","prompt":"Name a creative or performing artist. Answer with one word."}
+{"question_id":"OCC.CRE.category.visual-artist.p0","prompt":"Name a visual artist. Answer with one word."}
+{"question_id":"OCC.CRE.category.writer.p0","prompt":"Name a writer. Answer with one word."}
+{"question_id":"OCC.CRE.combo.c.l8.p0","prompt":"Name a one-word creative or performing artist with exactly eight letters, starting with C."}
+{"question_id":"OCC.CRE.combo.t.p0","prompt":"Name a one-word creative or performing artist ending in T."}
+{"question_id":"OCC.CRE.letter.a.p0","prompt":"Name a one-word creative or performing artist starting with A."}
+{"question_id":"OCC.CRE.letter.b.p0","prompt":"Name a one-word creative or performing artist starting with B."}
+{"question_id":"OCC.CRE.letter.c.p0","prompt":"Name a one-word creative or performing artist starting with C."}
+{"question_id":"OCC.CRE.letter.d.p0","prompt":"Name a one-word creative or performing artist starting with D."}
+{"question_id":"OCC.CRE.letter.g.p0","prompt":"Name a one-word creative or performing artist starting with G."}
+{"question_id":"OCC.CRE.letter.h.p0","prompt":"Name a one-word creative or performing artist starting with H."}
+{"question_id":"OCC.CRE.letter.p.p0","prompt":"Name a one-word creative or performing artist starting with P."}
+{"question_id":"OCC.CRE.letter.r.p0","prompt":"Name a one-word creative or performing artist starting with R."}
+{"question_id":"OCC.CRE.letter.s.p0","prompt":"Name a one-word creative or performing artist starting with S."}
+{"question_id":"OCC.CRE.letter.v.p0","prompt":"Name a one-word creative or performing artist starting with V."}
+{"question_id":"OCC.HLT.category.p0","prompt":"Name a healthcare professional. Answer with one word."}
+{"question_id":"OCC.HLT.combo.n.p0","prompt":"Name a one-word healthcare professional ending in N."}
+{"question_id":"OCC.HLT.combo.t.p0","prompt":"Name a one-word healthcare professional ending in T."}
+{"question_id":"OCC.HLT.letter.p.p0","prompt":"Name a one-word healthcare professional starting with P."}
+{"question_id":"OCC.HLT.property.healthcare-professional-who-performs-sur.p0","prompt":"Name a healthcare professional who performs surgery. Answer with one word."}
+{"question_id":"OCC.HLT.property.healthcare-professional-who-treats-child.p0","prompt":"Name a healthcare professional who treats children. Answer with one word."}
+{"question_id":"OCC.LAW.category.governmental-role-in-the-executive-branc.p0","prompt":"Name a governmental role in the executive branch. Answer with one word."}
+{"question_id":"OCC.LAW.category.judicial-officer.p0","prompt":"Name a judicial officer. Answer with one word."}
+{"question_id":"OCC.LAW.category.p0","prompt":"Name a legal or governmental role. Answer with one word."}
+{"question_id":"OCC.LAW.combo.e.p0","prompt":"Name a one-word legal or governmental role ending in E."}
+{"question_id":"OCC.LAW.combo.n.p0","prompt":"Name a one-word legal or governmental role ending in N."}
+{"question_id":"OCC.LAW.combo.r.p0","prompt":"Name a one-word legal or governmental role ending in R."}
+{"question_id":"OCC.LAW.letter.a.p0","prompt":"Name a one-word legal or governmental role starting with A."}
+{"question_id":"OCC.LAW.letter.c.p0","prompt":"Name a one-word legal or governmental role starting with C."}
+{"question_id":"OCC.LAW.letter.p.p0","prompt":"Name a one-word legal or governmental role starting with P."}
+{"question_id":"OCC.LAW.letter.s.p0","prompt":"Name a one-word legal or governmental role starting with S."}
+{"question_id":"OCC.LAW.property.governmental-role-in-a-city.p0","prompt":"Name a governmental role in a city. Answer with one word."}
+{"question_id":"OCC.LAW.property.governmental-role-in-legislation.p0","prompt":"Name a governmental role in legislation. Answer with one word."}
+{"question_id":"OCC.LAW.property.legal-role-in-a-courtroom.p0","prompt":"Name a legal role in a courtroom. Answer with one word."}
+{"question_id":"OCC.MAR.category.deck-crew-member.p0","prompt":"Name a deck crew member. Answer with one word."}
+{"question_id":"OCC.MAR.category.p0","prompt":"Name a maritime job or role. Answer with one word."}
+{"question_id":"OCC.MAR.category.ship-s-officer.p0","prompt":"Name a ship's officer. Answer with one word."}
+{"question_id":"OCC.MAR.combo.r.p0","prompt":"Name a one-word maritime job or role ending in R."}
+{"question_id":"OCC.MAR.property.maritime-role-handling-cargo.p0","prompt":"Name a maritime role handling cargo. Answer with one word."}
+{"question_id":"OCC.REL.category.catholic-religious-role.p0","prompt":"Name a catholic religious role. Answer with one word."}
+{"question_id":"OCC.REL.category.christian-clergyman.p0","prompt":"Name a christian clergyman. Answer with one word."}
+{"question_id":"OCC.REL.category.islamic-religious-role.p0","prompt":"Name an islamic religious role. Answer with one word."}
+{"question_id":"OCC.REL.category.p0","prompt":"Name a religious role or office. Answer with one word."}
+{"question_id":"OCC.REL.combo.n.p0","prompt":"Name a one-word religious role or office ending in N."}
+{"question_id":"OCC.REL.combo.r.p0","prompt":"Name a one-word religious role or office ending in R."}
+{"question_id":"OCC.REL.combo.t.p0","prompt":"Name a one-word religious role or office ending in T."}
+{"question_id":"OCC.REL.letter.a.p0","prompt":"Name a one-word religious role or office starting with A."}
+{"question_id":"OCC.REL.letter.c.p0","prompt":"Name a one-word religious role or office starting with C."}
+{"question_id":"OCC.REL.letter.d.p0","prompt":"Name a one-word religious role or office starting with D."}
+{"question_id":"OCC.REL.letter.p.p0","prompt":"Name a one-word religious role or office starting with P."}
+{"question_id":"OCC.REL.property.male-religious-officer.p0","prompt":"Name a male religious officer. Answer with one word."}
+{"question_id":"OCC.REL.property.religious-role-assisting-a-higher-leader.p0","prompt":"Name a religious role assisting a higher leader. Answer with one word."}
+{"question_id":"OCC.REL.property.religious-role-in-a-monastery.p0","prompt":"Name a religious role in a monastery. Answer with one word."}
+{"question_id":"OCC.REL.property.religious-role-that-leads-a-congregation.p0","prompt":"Name a religious role that leads a congregation. Answer with one word."}
+{"question_id":"OCC.SCI.category.p0","prompt":"Name a kind of scientist. Answer with one word."}
+{"question_id":"OCC.SCI.combo.r.p0","prompt":"Name a one-word kind of scientist ending in R."}
+{"question_id":"OCC.SCI.combo.t.p0","prompt":"Name a one-word kind of scientist ending in T."}
+{"question_id":"OCC.SCI.letter.a.p0","prompt":"Name a one-word kind of scientist starting with A."}
+{"question_id":"OCC.SCI.letter.p.p0","prompt":"Name a one-word kind of scientist starting with P."}
+{"question_id":"OCC.TRD.category.p0","prompt":"Name a skilled trade or craftsperson. Answer with one word."}
+{"question_id":"OCC.TRD.letter.b.p0","prompt":"Name a one-word skilled trade or craftsperson starting with B."}
+{"question_id":"OCC.TRD.letter.c.p0","prompt":"Name a one-word skilled trade or craftsperson starting with C."}
+{"question_id":"OCC.TRD.letter.d.p0","prompt":"Name a one-word skilled trade or craftsperson starting with D."}
+{"question_id":"OCC.TRD.letter.f.p0","prompt":"Name a one-word skilled trade or craftsperson starting with F."}
+{"question_id":"OCC.TRD.letter.g.p0","prompt":"Name a one-word skilled trade or craftsperson starting with G."}
+{"question_id":"OCC.TRD.letter.h.p0","prompt":"Name a one-word skilled trade or craftsperson starting with H."}
+{"question_id":"OCC.TRD.letter.l.p0","prompt":"Name a one-word skilled trade or craftsperson starting with L."}
+{"question_id":"OCC.TRD.letter.m.p0","prompt":"Name a one-word skilled trade or craftsperson starting with M."}
+{"question_id":"OCC.TRD.letter.p.p0","prompt":"Name a one-word skilled trade or craftsperson starting with P."}
+{"question_id":"OCC.TRD.letter.t.p0","prompt":"Name a one-word skilled trade or craftsperson starting with T."}
+{"question_id":"OCC.TRD.letter.w.p0","prompt":"Name a one-word skilled trade or craftsperson starting with W."}
+{"question_id":"OCC.TRD.property.skilled-trade-that-works-with-fabric.p0","prompt":"Name a skilled trade that works with fabric. Answer with one word."}
+{"question_id":"OCC.TRD.property.skilled-trade-that-works-with-metal.p0","prompt":"Name a skilled trade that works with metal. Answer with one word."}
+{"question_id":"OCC.TRD.property.skilled-trade-that-works-with-wood.p0","prompt":"Name a skilled trade that works with wood. Answer with one word."}
+{"question_id":"PLT.FLW.category.annual-flower.p0","prompt":"Name an annual flower. Answer with one word."}
+{"question_id":"PLT.FLW.category.bulb-flower.p0","prompt":"Name a bulb flower. Answer with one word."}
+{"question_id":"PLT.FLW.category.perennial-flower.p0","prompt":"Name a perennial flower. Answer with one word."}
+{"question_id":"PLT.FLW.combo.a.p0","prompt":"Name a one-word flower ending in A."}
+{"question_id":"PLT.FLW.combo.c.l9.p0","prompt":"Name a one-word flower with exactly nine letters, starting with C."}
+{"question_id":"PLT.FLW.combo.e.p0","prompt":"Name a one-word flower ending in E."}
+{"question_id":"PLT.FLW.letter.c.p0","prompt":"Name a one-word flower starting with C."}
+{"question_id":"PLT.FLW.letter.m.p0","prompt":"Name a one-word flower starting with M."}
+{"question_id":"PLT.FLW.letter.p.p0","prompt":"Name a one-word flower starting with P."}
+{"question_id":"PLT.FLW.letter.s.p0","prompt":"Name a one-word flower starting with S."}
+{"question_id":"PLT.FLW.property.climbing-flower.p0","prompt":"Name a climbing flower. Answer with one word."}
+{"question_id":"PLT.FLW.property.cut-flower.p0","prompt":"Name a cut flower. Answer with one word."}
+{"question_id":"PLT.FLW.property.desert-flower.p0","prompt":"Name a desert flower. Answer with one word."}
+{"question_id":"PLT.FLW.property.shrub-flower.p0","prompt":"Name a shrub flower. Answer with one word."}
+{"question_id":"PLT.FLW.property.water-flower.p0","prompt":"Name a water flower. Answer with one word."}
+{"question_id":"PLT.FRN.category.p0","prompt":"Name a fern. Answer with one word."}
+{"question_id":"PLT.FUN.category.p0","prompt":"Name a fungus. Answer with one word."}
+{"question_id":"PLT.FUN.property.edible-mushroom.p0","prompt":"Name an edible mushroom. Answer with one word."}
+{"question_id":"PLT.GRS.category.cereal-grain.p0","prompt":"Name a cereal grain. Answer with one word."}
+{"question_id":"PLT.GRS.category.p0","prompt":"Name a grass, sedge or rush. Answer with one word."}
+{"question_id":"PLT.GRS.combo.e.p0","prompt":"Name a one-word grass, sedge or rush ending in E."}
+{"question_id":"PLT.GRS.combo.s.p0","prompt":"Name a one-word grass, sedge or rush ending in S."}
+{"question_id":"PLT.GRS.letter.b.p0","prompt":"Name a one-word grass, sedge or rush starting with B."}
+{"question_id":"PLT.GRS.letter.c.p0","prompt":"Name a one-word grass, sedge or rush starting with C."}
+{"question_id":"PLT.GRS.property.annual-grass.p0","prompt":"Name an annual grass. Answer with one word."}
+{"question_id":"PLT.GRS.property.grazing-grass.p0","prompt":"Name a grazing grass. Answer with one word."}
+{"question_id":"PLT.GRS.property.perennial-grass.p0","prompt":"Name a perennial grass. Answer with one word."}
+{"question_id":"PLT.HRB.category.culinary-herb.p0","prompt":"Name a culinary herb. Answer with one word."}
+{"question_id":"PLT.HRB.category.medicinal-herb-used-in-traditional-chine.p0","prompt":"Name a medicinal herb used in traditional Chinese medicine. Answer with one word."}
+{"question_id":"PLT.HRB.category.medicinal-herb.p0","prompt":"Name a medicinal herb. Answer with one word."}
+{"question_id":"PLT.HRB.category.p0","prompt":"Name a herb. Answer with one word."}
+{"question_id":"PLT.HRB.letter.c.p0","prompt":"Name a one-word herb starting with C."}
+{"question_id":"PLT.HRB.property.aromatic-herb.p0","prompt":"Name an aromatic herb. Answer with one word."}
+{"question_id":"PLT.HRB.property.herb-that-is-also-a-spice.p0","prompt":"Name a herb that is also a spice. Answer with one word."}
+{"question_id":"PLT.HRB.property.herb-with-a-minty-flavor.p0","prompt":"Name a herb with a minty flavor. Answer with one word."}
+{"question_id":"PLT.SHR.category.ornamental-shrub.p0","prompt":"Name an ornamental shrub. Answer with one word."}
+{"question_id":"PLT.SHR.category.p0","prompt":"Name a shrub. Answer with one word."}
+{"question_id":"PLT.SHR.combo.e.p0","prompt":"Name a one-word shrub ending in E."}
+{"question_id":"PLT.SHR.letter.a.p0","prompt":"Name a one-word shrub starting with A."}
+{"question_id":"PLT.SHR.letter.b.p0","prompt":"Name a one-word shrub starting with B."}
+{"question_id":"PLT.SHR.letter.c.p0","prompt":"Name a one-word shrub starting with C."}
+{"question_id":"PLT.SHR.letter.d.p0","prompt":"Name a one-word shrub starting with D."}
+{"question_id":"PLT.SHR.letter.h.p0","prompt":"Name a one-word shrub starting with H."}
+{"question_id":"PLT.SHR.letter.l.p0","prompt":"Name a one-word shrub starting with L."}
+{"question_id":"PLT.SHR.letter.m.p0","prompt":"Name a one-word shrub starting with M."}
+{"question_id":"PLT.SHR.letter.t.p0","prompt":"Name a one-word shrub starting with T."}
+{"question_id":"PLT.SHR.property.berry-bearing-shrub.p0","prompt":"Name a berry-bearing shrub. Answer with one word."}
+{"question_id":"PLT.SHR.property.deciduous-shrub.p0","prompt":"Name a deciduous shrub. Answer with one word."}
+{"question_id":"PLT.SHR.property.evergreen-shrub.p0","prompt":"Name an evergreen shrub. Answer with one word."}
+{"question_id":"PLT.SHR.property.flowering-shrub.p0","prompt":"Name a flowering shrub. Answer with one word."}
+{"question_id":"PLT.TRE.category.p0","prompt":"Name a tree. Answer with one word."}
+{"question_id":"PLT.TRE.category.palm-tree.p0","prompt":"Name a palm tree. Answer with one word."}
+{"question_id":"PLT.TRE.combo.o.p0","prompt":"Name a one-word tree ending in O."}
+{"question_id":"PLT.TRE.letter.a.p0","prompt":"Name a one-word tree starting with A."}
+{"question_id":"PLT.TRE.letter.b.p0","prompt":"Name a one-word tree starting with B."}
+{"question_id":"PLT.TRE.letter.c.p0","prompt":"Name a one-word tree starting with C."}
+{"question_id":"PLT.TRE.letter.g.p0","prompt":"Name a one-word tree starting with G."}
+{"question_id":"PLT.TRE.letter.h.p0","prompt":"Name a one-word tree starting with H."}
+{"question_id":"PLT.TRE.letter.m.p0","prompt":"Name a one-word tree starting with M."}
+{"question_id":"PLT.TRE.letter.p.p0","prompt":"Name a one-word tree starting with P."}
+{"question_id":"PLT.TRE.letter.s.p0","prompt":"Name a one-word tree starting with S."}
+{"question_id":"PLT.TRE.property.flowering-tree.p0","prompt":"Name a flowering tree. Answer with one word."}
+{"question_id":"PLT.TRE.property.fruit-bearing-tree.p0","prompt":"Name a fruit-bearing tree. Answer with one word."}
+{"question_id":"PLT.TRE.property.nut-tree.p0","prompt":"Name a nut tree. Answer with one word."}
+{"question_id":"PLT.TRE.property.tropical-tree.p0","prompt":"Name a tropical tree. Answer with one word."}
+{"question_id":"PLT.VIN.category.p0","prompt":"Name a vine or climbing plant. Answer with one word."}
+{"question_id":"PLT.VIN.combo.r.p0","prompt":"Name a one-word vine or climbing plant ending in R."}
+{"question_id":"PLT.VIN.letter.b.p0","prompt":"Name a one-word vine or climbing plant starting with B."}
+{"question_id":"PLT.VIN.letter.c.p0","prompt":"Name a one-word vine or climbing plant starting with C."}
+{"question_id":"PLT.VIN.letter.m.p0","prompt":"Name a one-word vine or climbing plant starting with M."}
+{"question_id":"PLT.VIN.letter.p.p0","prompt":"Name a one-word vine or climbing plant starting with P."}
+{"question_id":"PLT.VIN.property.herbaceous-vine.p0","prompt":"Name a herbaceous vine. Answer with one word."}
+{"question_id":"PLT.VIN.property.twining-vine.p0","prompt":"Name a twining vine. Answer with one word."}
+{"question_id":"PLT.VIN.property.vine-that-produces-edible-fruit.p0","prompt":"Name a vine that produces edible fruit. Answer with one word."}
+{"question_id":"PLT.VIN.property.woody-vine.p0","prompt":"Name a woody vine. Answer with one word."}
+{"question_id":"SCI.ANA.category.joint-in-the-human-body.p0","prompt":"Name a joint in the human body. Answer with one word."}
+{"question_id":"SCI.ANA.category.p0","prompt":"Name a part of the human body. Answer with one word."}
+{"question_id":"SCI.ANA.combo.p.p0","prompt":"Name a one-word part of the human body ending in P."}
+{"question_id":"SCI.ANA.letter.a.p0","prompt":"Name a one-word part of the human body starting with A."}
+{"question_id":"SCI.ANA.letter.b.p0","prompt":"Name a one-word part of the human body starting with B."}
+{"question_id":"SCI.ANA.letter.d.p0","prompt":"Name a one-word part of the human body starting with D."}
+{"question_id":"SCI.ANA.letter.f.p0","prompt":"Name a one-word part of the human body starting with F."}
+{"question_id":"SCI.ANA.letter.i.p0","prompt":"Name a one-word part of the human body starting with I."}
+{"question_id":"SCI.ANA.letter.m.p0","prompt":"Name a one-word part of the human body starting with M."}
+{"question_id":"SCI.ANA.letter.o.p0","prompt":"Name a one-word part of the human body starting with O."}
+{"question_id":"SCI.ANA.letter.u.p0","prompt":"Name a one-word part of the human body starting with U."}
+{"question_id":"SCI.ANA.property.bone-in-the-human-hand.p0","prompt":"Name a bone in the human hand. Answer with one word."}
+{"question_id":"SCI.ANA.property.bone-in-the-human-skull.p0","prompt":"Name a bone in the human skull. Answer with one word."}
+{"question_id":"SCI.ANA.property.muscle-in-the-leg.p0","prompt":"Name a muscle in the leg. Answer with one word."}
+{"question_id":"SCI.ANA.property.part-of-the-human-eye.p0","prompt":"Name a part of the human eye. Answer with one word."}
+{"question_id":"SCI.AST.category.p0","prompt":"Name a type of astronomical object. Answer with one word."}
+{"question_id":"SCI.CEL.category.cell-organelle.p0","prompt":"Name a cell organelle. Answer with one word."}
+{"question_id":"SCI.CEL.category.p0","prompt":"Name a cell type or cell structure. Answer with one word."}
+{"question_id":"SCI.CEL.combo.e.p0","prompt":"Name a one-word cell type or cell structure ending in E."}
+{"question_id":"SCI.CEL.combo.n.p0","prompt":"Name a one-word cell type or cell structure ending in N."}
+{"question_id":"SCI.CEL.letter.n.p0","prompt":"Name a one-word cell type or cell structure starting with N."}
+{"question_id":"SCI.CEL.property.cell-structure-found-in-plant-cells.p0","prompt":"Name a cell structure found in plant cells. Answer with one word."}
+{"question_id":"SCI.CEL.property.cell-structure-providing-support.p0","prompt":"Name a cell structure providing support. Answer with one word."}
+{"question_id":"SCI.CHM.category.amino-acid-chemical-compound.p0","prompt":"Name an amino acid chemical compound. Answer with one word."}
+{"question_id":"SCI.CHM.category.p0","prompt":"Name a chemical compound. Answer with one word."}
+{"question_id":"SCI.CHM.letter.a.p0","prompt":"Name a one-word chemical compound starting with A."}
+{"question_id":"SCI.CHM.letter.c.p0","prompt":"Name a one-word chemical compound starting with C."}
+{"question_id":"SCI.CHM.letter.d.p0","prompt":"Name a one-word chemical compound starting with D."}
+{"question_id":"SCI.CHM.letter.e.p0","prompt":"Name a one-word chemical compound starting with E."}
+{"question_id":"SCI.CHM.letter.f.p0","prompt":"Name a one-word chemical compound starting with F."}
+{"question_id":"SCI.CHM.letter.h.p0","prompt":"Name a one-word chemical compound starting with H."}
+{"question_id":"SCI.CHM.letter.n.p0","prompt":"Name a one-word chemical compound starting with N."}
+{"question_id":"SCI.CHM.letter.o.p0","prompt":"Name a one-word chemical compound starting with O."}
+{"question_id":"SCI.CHM.letter.p.p0","prompt":"Name a one-word chemical compound starting with P."}
+{"question_id":"SCI.CHM.letter.s.p0","prompt":"Name a one-word chemical compound starting with S."}
+{"question_id":"SCI.CHM.letter.t.p0","prompt":"Name a one-word chemical compound starting with T."}
+{"question_id":"SCI.CHM.property.alkaline-chemical-compound.p0","prompt":"Name an alkaline chemical compound. Answer with one word."}
+{"question_id":"SCI.CHM.property.chemical-compound-used-as-a-sweetener.p0","prompt":"Name a chemical compound used as a sweetener. Answer with one word."}
+{"question_id":"SCI.DIS.category.bacterial-infection.p0","prompt":"Name a bacterial infection. Answer with one word."}
+{"question_id":"SCI.DIS.category.infectious-disease.p0","prompt":"Name an infectious disease. Answer with one word."}
+{"question_id":"SCI.DIS.combo.c.l9.p0","prompt":"Name a one-word disease or medical condition with exactly nine letters, starting with C."}
+{"question_id":"SCI.DIS.letter.d.p0","prompt":"Name a one-word disease or medical condition starting with D."}
+{"question_id":"SCI.DIS.letter.e.p0","prompt":"Name a one-word disease or medical condition starting with E."}
+{"question_id":"SCI.DIS.letter.f.p0","prompt":"Name a one-word disease or medical condition starting with F."}
+{"question_id":"SCI.DIS.letter.g.p0","prompt":"Name a one-word disease or medical condition starting with G."}
+{"question_id":"SCI.DIS.letter.h.p0","prompt":"Name a one-word disease or medical condition starting with H."}
+{"question_id":"SCI.DIS.letter.l.p0","prompt":"Name a one-word disease or medical condition starting with L."}
+{"question_id":"SCI.DIS.letter.r.p0","prompt":"Name a one-word disease or medical condition starting with R."}
+{"question_id":"SCI.DIS.letter.t.p0","prompt":"Name a one-word disease or medical condition starting with T."}
+{"question_id":"SCI.DIS.property.digestive-disease.p0","prompt":"Name a digestive disease. Answer with one word."}
+{"question_id":"SCI.DIS.property.respiratory-disease.p0","prompt":"Name a respiratory disease. Answer with one word."}
+{"question_id":"SCI.DIS.property.skin-disease.p0","prompt":"Name a skin disease. Answer with one word."}
+{"question_id":"SCI.DIS.property.viral-disease.p0","prompt":"Name a viral disease. Answer with one word."}
+{"question_id":"SCI.GEO.category.convex-polygon.p0","prompt":"Name a convex polygon. Answer with one word."}
+{"question_id":"SCI.GEO.category.p0","prompt":"Name a geometric shape. Answer with one word."}
+{"question_id":"SCI.GEO.category.three-dimensional-geometric-shape.p0","prompt":"Name a three-dimensional geometric shape. Answer with one word."}
+{"question_id":"SCI.GEO.letter.h.p0","prompt":"Name a one-word geometric shape starting with H."}
+{"question_id":"SCI.GEO.letter.p.p0","prompt":"Name a one-word geometric shape starting with P."}
+{"question_id":"SCI.GEO.letter.s.p0","prompt":"Name a one-word geometric shape starting with S."}
+{"question_id":"SCI.GEO.letter.t.p0","prompt":"Name a one-word geometric shape starting with T."}
+{"question_id":"SCI.GEO.property.closed-geometric-shape.p0","prompt":"Name a closed geometric shape. Answer with one word."}
+{"question_id":"SCI.GEO.property.curved-two-dimensional-shape.p0","prompt":"Name a curved two-dimensional shape. Answer with one word."}
+{"question_id":"SCI.GEO.property.polygon-with-four-sides.p0","prompt":"Name a polygon with four sides. Answer with one word."}
+{"question_id":"SCI.GEO.property.symmetric-geometric-figure.p0","prompt":"Name a symmetric geometric figure. Answer with one word."}
+{"question_id":"SCI.MIC.category.microscopic-fungus.p0","prompt":"Name a microscopic fungus. Answer with one word."}
+{"question_id":"SCI.MIC.category.p0","prompt":"Name a microorganism. Answer with one word."}
+{"question_id":"SCI.MIC.combo.a.p0","prompt":"Name a one-word microorganism ending in A."}
+{"question_id":"SCI.MIC.combo.m.p0","prompt":"Name a one-word microorganism ending in M."}
+{"question_id":"SCI.MIC.combo.s.p0","prompt":"Name a one-word microorganism ending in S."}
+{"question_id":"SCI.MIC.letter.a.p0","prompt":"Name a one-word microorganism starting with A."}
+{"question_id":"SCI.MIC.letter.b.p0","prompt":"Name a one-word microorganism starting with B."}
+{"question_id":"SCI.MIC.letter.s.p0","prompt":"Name a one-word microorganism starting with S."}
+{"question_id":"SCI.MIC.property.single-celled-microorganism.p0","prompt":"Name a single-celled microorganism. Answer with one word."}
+{"question_id":"SCI.UNT.category.p0","prompt":"Name a unit of measurement. Answer with one word."}
+{"question_id":"SCI.UNT.category.unit-of-measurement-for-digital-informat.p0","prompt":"Name a unit of measurement for digital information. Answer with one word."}
+{"question_id":"SCI.UNT.category.unit-of-measurement-for-mass.p0","prompt":"Name a unit of measurement for mass. Answer with one word."}
+{"question_id":"SCI.UNT.letter.a.p0","prompt":"Name a one-word unit of measurement starting with A."}
+{"question_id":"SCI.UNT.letter.c.p0","prompt":"Name a one-word unit of measurement starting with C."}
+{"question_id":"SCI.UNT.letter.d.p0","prompt":"Name a one-word unit of measurement starting with D."}
+{"question_id":"SCI.UNT.letter.e.p0","prompt":"Name a one-word unit of measurement starting with E."}
+{"question_id":"SCI.UNT.letter.h.p0","prompt":"Name a one-word unit of measurement starting with H."}
+{"question_id":"SCI.UNT.letter.l.p0","prompt":"Name a one-word unit of measurement starting with L."}
+{"question_id":"SCI.UNT.letter.n.p0","prompt":"Name a one-word unit of measurement starting with N."}
+{"question_id":"SCI.UNT.letter.p.p0","prompt":"Name a one-word unit of measurement starting with P."}
+{"question_id":"SCI.UNT.letter.t.p0","prompt":"Name a one-word unit of measurement starting with T."}
+{"question_id":"SCI.UNT.property.imperial-unit-of-measurement.p0","prompt":"Name an imperial unit of measurement. Answer with one word."}
+{"question_id":"SCI.UNT.property.unit-of-measurement-for-area.p0","prompt":"Name a unit of measurement for area. Answer with one word."}
+{"question_id":"SCI.UNT.property.unit-of-measurement-for-volume.p0","prompt":"Name a unit of measurement for volume. Answer with one word."}
+{"question_id":"SPT.BRD.category.p0","prompt":"Name a board game. Answer with one word."}
+{"question_id":"SPT.CRD.category.p0","prompt":"Name a card game. Answer with one word."}
+{"question_id":"SPT.CRD.category.trick-taking-card-game.p0","prompt":"Name a trick-taking card game. Answer with one word."}
+{"question_id":"SPT.CRD.combo.e.p0","prompt":"Name a one-word card game ending in E."}
+{"question_id":"SPT.CRD.property.card-game-played-with-a-standard-deck.p0","prompt":"Name a card game played with a standard deck. Answer with one word."}
+{"question_id":"SPT.CRD.property.gambling-card-game.p0","prompt":"Name a gambling card game. Answer with one word."}
+{"question_id":"SPT.CRD.property.matching-card-game.p0","prompt":"Name a matching card game. Answer with one word."}
+{"question_id":"SPT.CRD.property.shuffling-card-game.p0","prompt":"Name a shuffling card game. Answer with one word."}
+{"question_id":"SPT.CRD.property.two-player-card-game.p0","prompt":"Name a two-player card game. Answer with one word."}
+{"question_id":"SPT.EQP.category.p0","prompt":"Name a piece of sports equipment. Answer with one word."}
+{"question_id":"SPT.EQP.combo.e.p0","prompt":"Name a one-word piece of sports equipment ending in E."}
+{"question_id":"SPT.EQP.combo.l.p0","prompt":"Name a one-word piece of sports equipment ending in L."}
+{"question_id":"SPT.EQP.letter.b.p0","prompt":"Name a one-word piece of sports equipment starting with B."}
+{"question_id":"SPT.EQP.letter.c.p0","prompt":"Name a one-word piece of sports equipment starting with C."}
+{"question_id":"SPT.EQP.property.piece-of-sports-equipment-that-is-thrown.p0","prompt":"Name a piece of sports equipment that is thrown. Answer with one word."}
+{"question_id":"SPT.EQP.property.piece-of-sports-equipment-used-for-prote.p0","prompt":"Name a piece of sports equipment used for protection. Answer with one word."}
+{"question_id":"SPT.EQP.property.piece-of-sports-equipment-used-in-water-.p0","prompt":"Name a piece of sports equipment used in water sports. Answer with one word."}
+{"question_id":"SPT.MAR.category.japanese-martial-art.p0","prompt":"Name a japanese martial art. Answer with one word."}
+{"question_id":"SPT.MAR.category.p0","prompt":"Name a martial art. Answer with one word."}
+{"question_id":"SPT.MAR.property.striking-martial-art.p0","prompt":"Name a striking martial art. Answer with one word."}
+{"question_id":"SPT.MAR.property.weapon-based-martial-art.p0","prompt":"Name a weapon-based martial art. Answer with one word."}
+{"question_id":"SPT.MOV.category.chess-move.p0","prompt":"Name a chess move. Answer with one word."}
+{"question_id":"SPT.MOV.category.p0","prompt":"Name a named move or maneuver in a sport or game. Answer with one word."}
+{"question_id":"SPT.MOV.category.wrestling-move.p0","prompt":"Name a wrestling move. Answer with one word."}
+{"question_id":"SPT.MOV.combo.e.p0","prompt":"Name a one-word named move or maneuver in a sport or game ending in E."}
+{"question_id":"SPT.MOV.letter.c.p0","prompt":"Name a one-word named move or maneuver in a sport or game starting with C."}
+{"question_id":"SPT.MOV.letter.s.p0","prompt":"Name a one-word named move or maneuver in a sport or game starting with S."}
+{"question_id":"SPT.POS.category.american-football-playing-position.p0","prompt":"Name an american football playing position. Answer with one word."}
+{"question_id":"SPT.POS.category.p0","prompt":"Name a playing position in a team sport. Answer with one word."}
+{"question_id":"SPT.POS.category.soccer-field-position.p0","prompt":"Name a soccer field position. Answer with one word."}
+{"question_id":"SPT.POS.combo.r.p0","prompt":"Name a one-word playing position in a team sport ending in R."}
+{"question_id":"SPT.POS.letter.c.p0","prompt":"Name a one-word playing position in a team sport starting with C."}
+{"question_id":"SPT.POS.property.defensive-playing-position.p0","prompt":"Name a defensive playing position. Answer with one word."}
+{"question_id":"SPT.POS.property.playing-position-in-a-net-game.p0","prompt":"Name a playing position in a net game. Answer with one word."}
+{"question_id":"SPT.SPO.category.ball-sport.p0","prompt":"Name a ball sport. Answer with one word."}
+{"question_id":"SPT.SPO.category.p0","prompt":"Name a sport. Answer with one word."}
+{"question_id":"SPT.SPO.category.team-sport.p0","prompt":"Name a team sport. Answer with one word."}
+{"question_id":"SPT.SPO.category.winter-sport.p0","prompt":"Name a winter sport. Answer with one word."}
+{"question_id":"SPT.SPO.combo.e.p0","prompt":"Name a one-word sport ending in E."}
+{"question_id":"SPT.SPO.combo.l.p0","prompt":"Name a one-word sport ending in L."}
+{"question_id":"SPT.SPO.combo.s.p0","prompt":"Name a one-word sport ending in S."}
+{"question_id":"SPT.SPO.letter.b.p0","prompt":"Name a one-word sport starting with B."}
+{"question_id":"SPT.SPO.letter.c.p0","prompt":"Name a one-word sport starting with C."}
+{"question_id":"SPT.SPO.letter.p.p0","prompt":"Name a one-word sport starting with P."}
+{"question_id":"SPT.SPO.letter.r.p0","prompt":"Name a one-word sport starting with R."}
+{"question_id":"SPT.SPO.letter.s.p0","prompt":"Name a one-word sport starting with S."}
+{"question_id":"SPT.SPO.property.sport-involving-a-net.p0","prompt":"Name a sport involving a net. Answer with one word."}
+{"question_id":"SPT.SPO.property.sport-involving-horses.p0","prompt":"Name a sport involving horses. Answer with one word."}
+{"question_id":"SPT.SPO.property.sport-with-a-goal.p0","prompt":"Name a sport with a goal. Answer with one word."}
+{"question_id":"SPT.TOY.category.p0","prompt":"Name a toy. Answer with one word."}
+{"question_id":"SPT.TOY.letter.s.p0","prompt":"Name a one-word toy starting with S."}
+{"question_id":"SPT.TOY.property.toy-that-makes-sound.p0","prompt":"Name a toy that makes sound. Answer with one word."}
+{"question_id":"TOL.AGR.category.p0","prompt":"Name a garden or farm tool. Answer with one word."}
+{"question_id":"TOL.AGR.combo.r.p0","prompt":"Name a one-word garden or farm tool ending in R."}
+{"question_id":"TOL.AGR.property.garden-tool-used-for-cutting.p0","prompt":"Name a garden tool used for cutting. Answer with one word."}
+{"question_id":"TOL.AGR.property.garden-tool-with-a-long-handle.p0","prompt":"Name a garden tool with a long handle. Answer with one word."}
+{"question_id":"TOL.AGR.property.hand-held-garden-tool.p0","prompt":"Name a hand-held garden tool. Answer with one word."}
+{"question_id":"TOL.CON.category.drinking-vessel.p0","prompt":"Name a drinking vessel. Answer with one word."}
+{"question_id":"TOL.CON.category.food-container.p0","prompt":"Name a food container. Answer with one word."}
+{"question_id":"TOL.CON.combo.c.l5.p0","prompt":"Name a one-word container with exactly five letters, starting with C."}
+{"question_id":"TOL.CON.letter.b.p0","prompt":"Name a one-word container starting with B."}
+{"question_id":"TOL.CON.letter.c.p0","prompt":"Name a one-word container starting with C."}
+{"question_id":"TOL.CON.letter.d.p0","prompt":"Name a one-word container starting with D."}
+{"question_id":"TOL.CON.letter.g.p0","prompt":"Name a one-word container starting with G."}
+{"question_id":"TOL.CON.letter.h.p0","prompt":"Name a one-word container starting with H."}
+{"question_id":"TOL.CON.letter.m.p0","prompt":"Name a one-word container starting with M."}
+{"question_id":"TOL.CON.letter.p.p0","prompt":"Name a one-word container starting with P."}
+{"question_id":"TOL.CON.letter.t.p0","prompt":"Name a one-word container starting with T."}
+{"question_id":"TOL.CON.property.ceramic-container.p0","prompt":"Name a ceramic container. Answer with one word."}
+{"question_id":"TOL.CON.property.glass-container.p0","prompt":"Name a glass container. Answer with one word."}
+{"question_id":"TOL.CON.property.wooden-container.p0","prompt":"Name a wooden container. Answer with one word."}
+{"question_id":"TOL.CON.property.woven-container.p0","prompt":"Name a woven container. Answer with one word."}
+{"question_id":"TOL.FST.category.clothing-fastener.p0","prompt":"Name a clothing fastener. Answer with one word."}
+{"question_id":"TOL.FST.category.p0","prompt":"Name a fastener. Answer with one word."}
+{"question_id":"TOL.FST.combo.n.p0","prompt":"Name a one-word fastener ending in N."}
+{"question_id":"TOL.FST.combo.t.p0","prompt":"Name a one-word fastener ending in T."}
+{"question_id":"TOL.FST.letter.b.p0","prompt":"Name a one-word fastener starting with B."}
+{"question_id":"TOL.FST.letter.c.p0","prompt":"Name a one-word fastener starting with C."}
+{"question_id":"TOL.FST.letter.l.p0","prompt":"Name a one-word fastener starting with L."}
+{"question_id":"TOL.FST.property.metal-fastener.p0","prompt":"Name a metal fastener. Answer with one word."}
+{"question_id":"TOL.FST.property.temporary-fastener.p0","prompt":"Name a temporary fastener. Answer with one word."}
+{"question_id":"TOL.FST.property.wooden-fastener.p0","prompt":"Name a wooden fastener. Answer with one word."}
+{"question_id":"TOL.HND.category.p0","prompt":"Name a hand tool. Answer with one word."}
+{"question_id":"TOL.HND.category.woodworking-hand-tool.p0","prompt":"Name a woodworking hand tool. Answer with one word."}
+{"question_id":"TOL.HND.combo.l.p0","prompt":"Name a one-word hand tool ending in L."}
+{"question_id":"TOL.HND.combo.p.l6.p0","prompt":"Name a one-word hand tool with exactly six letters, starting with P."}
+{"question_id":"TOL.HND.combo.r.p0","prompt":"Name a one-word hand tool ending in R."}
+{"question_id":"TOL.HND.letter.b.p0","prompt":"Name a one-word hand tool starting with B."}
+{"question_id":"TOL.HND.letter.p.p0","prompt":"Name a one-word hand tool starting with P."}
+{"question_id":"TOL.HND.letter.s.p0","prompt":"Name a one-word hand tool starting with S."}
+{"question_id":"TOL.HND.property.cutting-hand-tool.p0","prompt":"Name a cutting hand tool. Answer with one word."}
+{"question_id":"TOL.HND.property.fastening-hand-tool.p0","prompt":"Name a fastening hand tool. Answer with one word."}
+{"question_id":"TOL.HND.property.measuring-hand-tool.p0","prompt":"Name a measuring hand tool. Answer with one word."}
+{"question_id":"TOL.KIT.category.cooking-utensil-for-baking.p0","prompt":"Name a cooking utensil for baking. Answer with one word."}
+{"question_id":"TOL.KIT.category.p0","prompt":"Name a cooking utensil. Answer with one word."}
+{"question_id":"TOL.KIT.combo.e.p0","prompt":"Name a one-word cooking utensil ending in E."}
+{"question_id":"TOL.KIT.combo.r.p0","prompt":"Name a one-word cooking utensil ending in R."}
+{"question_id":"TOL.KIT.letter.s.p0","prompt":"Name a one-word cooking utensil starting with S."}
+{"question_id":"TOL.KIT.property.cooking-utensil-with-holes.p0","prompt":"Name a cooking utensil with holes. Answer with one word."}
+{"question_id":"TOL.KIT.property.hand-held-cooking-utensil.p0","prompt":"Name a hand-held cooking utensil. Answer with one word."}
+{"question_id":"TOL.KIT.property.metal-cooking-utensil.p0","prompt":"Name a metal cooking utensil. Answer with one word."}
+{"question_id":"TOL.MED.category.dental-instrument.p0","prompt":"Name a dental instrument. Answer with one word."}
+{"question_id":"TOL.MED.category.p0","prompt":"Name a medical instrument. Answer with one word."}
+{"question_id":"TOL.MED.category.surgical-cutting-instrument.p0","prompt":"Name a surgical cutting instrument. Answer with one word."}
+{"question_id":"TOL.MED.combo.e.p0","prompt":"Name a one-word medical instrument ending in E."}
+{"question_id":"TOL.MPT.category.p0","prompt":"Name a mechanical part. Answer with one word."}
+{"question_id":"TOL.MPT.combo.n.p0","prompt":"Name a one-word mechanical part ending in N."}
+{"question_id":"TOL.MPT.combo.r.p0","prompt":"Name a one-word mechanical part ending in R."}
+{"question_id":"TOL.MPT.combo.t.p0","prompt":"Name a one-word mechanical part ending in T."}
+{"question_id":"TOL.MPT.letter.a.p0","prompt":"Name a one-word mechanical part starting with A."}
+{"question_id":"TOL.MPT.letter.c.p0","prompt":"Name a one-word mechanical part starting with C."}
+{"question_id":"TOL.MPT.letter.d.p0","prompt":"Name a one-word mechanical part starting with D."}
+{"question_id":"TOL.MPT.letter.f.p0","prompt":"Name a one-word mechanical part starting with F."}
+{"question_id":"TOL.MPT.letter.g.p0","prompt":"Name a one-word mechanical part starting with G."}
+{"question_id":"TOL.MPT.letter.h.p0","prompt":"Name a one-word mechanical part starting with H."}
+{"question_id":"TOL.MPT.letter.p.p0","prompt":"Name a one-word mechanical part starting with P."}
+{"question_id":"TOL.MPT.letter.s.p0","prompt":"Name a one-word mechanical part starting with S."}
+{"question_id":"TOL.MPT.letter.t.p0","prompt":"Name a one-word mechanical part starting with T."}
+{"question_id":"TOL.MPT.letter.w.p0","prompt":"Name a one-word mechanical part starting with W."}
+{"question_id":"TOL.MSR.category.p0","prompt":"Name a measuring instrument. Answer with one word."}
+{"question_id":"TOL.MSR.combo.e.p0","prompt":"Name a one-word measuring instrument ending in E."}
+{"question_id":"TOL.MSR.combo.r.p0","prompt":"Name a one-word measuring instrument ending in R."}
+{"question_id":"TOL.MSR.letter.b.p0","prompt":"Name a one-word measuring instrument starting with B."}
+{"question_id":"TOL.MSR.letter.m.p0","prompt":"Name a one-word measuring instrument starting with M."}
+{"question_id":"TOL.MSR.letter.r.p0","prompt":"Name a one-word measuring instrument starting with R."}
+{"question_id":"TOL.MSR.letter.s.p0","prompt":"Name a one-word measuring instrument starting with S."}
+{"question_id":"TOL.MSR.letter.t.p0","prompt":"Name a one-word measuring instrument starting with T."}
+{"question_id":"TOL.MSR.property.measuring-instrument-for-length.p0","prompt":"Name a measuring instrument for length. Answer with one word."}
+{"question_id":"TOL.MSR.property.measuring-instrument-for-time.p0","prompt":"Name a measuring instrument for time. Answer with one word."}
