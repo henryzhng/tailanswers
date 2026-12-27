@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "SPT.CRD.property.partnership-card-game.p0",
+"answer": "euchre"
+},
+{
+"n": 2,
+"question_id": "SPT.SPO.property.sport-involving-horses.p0",
+"answer": "derby"
+},
+{
+"n": 3,
+"question_id": "SPT.MOV.category.wrestling-move.p0",
+"answer": "heave"
+},
+{
+"n": 4,
+"question_id": "SPT.MOV.category.chess-move.p0",
+"answer": "greenmail"
+},
+{
+"n": 5,
+"question_id": "SPT.TOY.category.p0",
+"answer": "car"
+},
+{
+"n": 6,
+"question_id": "SPT.TOY.property.toy-made-of-interlocking-pieces.p0",
+"answer": "peg"
+},
+{
+"n": 7,
+"question_id": "SPT.EQP.combo.r.p0",
+"answer": "checker"
+},
+{
+"n": 8,
+"question_id": "SPT.EQP.property.piece-of-sports-equipment-used-in-water-.p0",
+"answer": "net"
+},
+{
+"n": 9,
+"question_id": "SPT.SPO.property.sport-with-a-goal.p0",
+"answer": "soccer"
+},
+{
+"n": 10,
+"question_id": "SPT.TOY.combo.e.p0",
+"answer": "size"
+},
+{
+"n": 11,
+"question_id": "SPT.EQP.letter.b.p0",
+"answer": "boots"
+},
+{
+"n": 12,
+"question_id": "SPT.MAR.property.chinese-martial-art.p0",
+"answer": "taijiquan"
+},
+{
+"n": 13,
+"question_id": "SPT.CRD.property.matching-card-game.p0",
+"answer": "crapette"
+},
+{
+"n": 14,
+"question_id": "SPT.EQP.letter.c.p0",
+"answer": "counter"
+},
+{
+"n": 15,
+"question_id": "SPT.POS.category.basketball-court-position.p0",
+"answer": "second"
+},
+{
+"n": 16,
+"question_id": "SPT.TOY.property.toy-that-makes-sound.p0",
+"answer": "teddy"
+},
+{
+"n": 17,
+"question_id": "SPT.TOY.category.electronic-handheld-game-device.p0",
+"answer": "switch"
+},
+{
+"n": 18,
+"question_id": "SPT.CRD.category.p0",
+"answer": "sixty"
+},
+{
+"n": 19,
+"question_id": "SPT.MOV.property.move-in-a-board-game.p0",
+"answer": "king"
+},
+{
+"n": 20,
+"question_id": "SPT.CRD.property.two-player-card-game.p0",
+"answer": "memory"
+},
+{
+"n": 21,
+"question_id": "SPT.CRD.category.memory-card-game.p0",
+"answer": "blackjack"
+},
+{
+"n": 22,
+"question_id": "SPT.SPO.combo.s.p0",
+"answer": "chess"
+},
+{
+"n": 23,
+"question_id": "SPT.CRD.property.card-game-played-with-a-standard-deck.p0",
+"answer": "sevens"
+},
+{
+"n": 24,
+"question_id": "SPT.CRD.property.partnership-card-game.p0",
+"answer": "pitch"
+},
+{
+"n": 25,
+"question_id": "SPT.TOY.property.toy-that-makes-sound.p0",
+"answer": "tuba"
+},
+{
+"n": 26,
+"question_id": "SPT.SPO.combo.l.p0",
+"answer": "hardball"
+},
+{
+"n": 27,
+"question_id": "SPT.TOY.category.p0",
+"answer": "ball"
+},
+{
+"n": 28,
+"question_id": "SPT.MOV.category.chess-move.p0",
+"answer": "break"
+},
+{
+"n": 29,
+"question_id": "SPT.EQP.letter.b.p0",
+"answer": "bridge"
+},
+{
+"n": 30,
+"question_id": "SPT.SPO.category.ball-sport.p0",
+"answer": "bowling"
+},
+{
+"n": 31,
+"question_id": "SPT.EQP.property.piece-of-sports-equipment-that-is-thrown.p0",
+"answer": "javelin"
+},
+{
+"n": 32,
+"question_id": "SPT.MOV.category.chess-opening.p0",
+"answer": "eight"
+},
+{
+"n": 33,
+"question_id": "SPT.SPO.category.p0",
+"answer": "volleyball"
+},
+{
+"n": 34,
+"question_id": "SPT.EQP.property.piece-of-sports-equipment-that-is-thrown.p0",
+"answer": "tomahawk"
+},
+{
+"n": 35,
+"question_id": "SPT.CRD.category.trick-taking-card-game.p0",
+"answer": "snap"
+},
+{
+"n": 36,
+"question_id": "SPT.EQP.property.piece-of-sports-equipment-that-is-thrown.p0",
+"answer": "ball"
+},
+{
+"n": 37,
+"question_id": "SPT.SPO.property.sport-involving-a-net.p0",
+"answer": "jackknife"
+},
+{
+"n": 38,
+"question_id": "SPT.EQP.category.cylindrical-piece-of-equipment-used-in-c.p0",
+"answer": "castle"
+},
+{
+"n": 39,
+"question_id": "SPT.TOY.combo.e.p0",
+"answer": "skate"
+},
+{
+"n": 40,
+"question_id": "SPT.EQP.property.piece-of-sports-equipment-used-in-water-.p0",
+"answer": "vest"
+},
+{
+"n": 41,
+"question_id": "SPT.SPO.category.team-sport.p0",
+"answer": "hockey"
+},
+{
+"n": 42,
+"question_id": "SPT.CRD.category.memory-card-game.p0",
+"answer": "patience"
+},
+{
+"n": 43,
+"question_id": "SPT.EQP.property.piece-of-sports-equipment-used-for-prote.p0",
+"answer": "ball"
+},
+{
+"n": 44,
+"question_id": "SPT.SPO.letter.p.p0",
+"answer": "polocrosse"
+},
+{
+"n": 45,
+"question_id": "SPT.SPO.category.winter-sport.p0",
+"answer": "skeleton"
+},
+{
+"n": 46,
+"question_id": "SPT.MAR.category.japanese-martial-art.p0",
+"answer": "taijutsu"
+},
+{
+"n": 47,
+"question_id": "SPT.POS.property.playing-position-in-a-net-game.p0",
+"answer": "spiker"
+},
+{
+"n": 48,
+"question_id": "SPT.POS.letter.s.p0",
+"answer": "seeder"
+},
+{
+"n": 49,
+"question_id": "SPT.POS.category.p0",
+"answer": "reliever"
+},
+{
+"n": 50,
+"question_id": "SPT.EQP.letter.c.p0",
+"answer": "cap"
+}
+]

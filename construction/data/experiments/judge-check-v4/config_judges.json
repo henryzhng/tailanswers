@@ -1,0 +1,41 @@
+{
+  "exp": "judge-check-v4",
+  "items_file": "data/experiments/judge-check-v4/items.jsonl",
+  "n_items": 2296,
+  "variants": [
+    "decomposed3_evidence",
+    "decomposed4_evidence"
+  ],
+  "cascades": [
+    {
+      "from": "decomposed3_evidence",
+      "variants": [
+        "decomposed3_evidence_think"
+      ],
+      "models": [
+        "qwen"
+      ]
+    },
+    {
+      "from": "decomposed4_evidence",
+      "variants": [
+        "decomposed4_evidence_think"
+      ],
+      "models": [
+        "qwen"
+      ]
+    }
+  ],
+  "models": {
+    "qwen": {
+      "hf_id": "Qwen/Qwen3.8-27B-FP8",
+      "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81"
+    },
+    "gemma": {
+      "hf_id": "google/gemma-4-31B-it-qat-w4a16-ct",
+      "revision": "52f3f65bc7a02d555763bc923bd1d9094898219d"
+    }
+  },
+  "started_at": "2026-12-09T16:13:31.217381+00:00",
+  "git_commit": null
+}

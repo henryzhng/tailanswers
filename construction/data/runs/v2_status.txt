@@ -1,0 +1,31 @@
+2026-12-09 17:19:09 driver started (pid 1858999) for domains: ANI FOD TOL PLT ERT MAT SCI BLT HOU ART SPT OCC
+2026-12-09 17:19:09 v2-ANI attempt 1 started
+2026-12-09 18:04:03 v2-ANI complete: 93 questions accepted
+2026-12-09 18:04:03 v2-FOD attempt 1 started
+2026-12-09 18:47:55 v2-FOD complete: 81 questions accepted
+2026-12-09 18:47:55 v2-TOL attempt 1 started
+2026-12-09 18:48:19 driver paused after v2-FOD (owner request: prompt rename); restart with: setsid nohup bash elicitation/scripts/run_v2.sh > .tmp/v2_driver.log 2>&1 < /dev/null &
+2026-12-09 18:48:58 driver started (pid 1892888) for domains: ANI FOD TOL PLT ERT MAT SCI BLT HOU ART SPT OCC
+2026-12-09 18:48:58 v2-ANI already complete, skipping
+2026-12-09 18:48:58 v2-FOD already complete, skipping
+2026-12-09 18:48:58 v2-TOL attempt 1 started
+2026-12-09 19:51:52 v2-TOL complete: 82 questions accepted
+2026-12-09 19:51:52 v2-PLT attempt 1 started
+2026-12-09 20:48:12 v2-PLT complete: 76 questions accepted
+2026-12-09 20:48:12 v2-ERT attempt 1 started
+2026-12-09 21:33:34 v2-ERT complete: 55 questions accepted
+2026-12-09 21:33:34 v2-MAT attempt 1 started
+2026-12-09 22:16:36 v2-MAT complete: 50 questions accepted
+2026-12-09 22:16:36 v2-SCI attempt 1 started
+2026-12-09 23:23:20 v2-SCI complete: 95 questions accepted
+2026-12-09 23:23:20 v2-BLT attempt 1 started
+2026-12-10 00:37:25 v2-BLT complete: 90 questions accepted
+2026-12-10 00:37:25 v2-HOU attempt 1 started
+2026-12-10 01:39:12 v2-HOU complete: 73 questions accepted
+2026-12-10 01:39:12 v2-ART attempt 1 started
+2026-12-10 02:30:42 v2-ART complete: 62 questions accepted
+2026-12-10 02:30:42 v2-SPT attempt 1 started
+2026-12-10 03:22:21 v2-SPT complete: 49 questions accepted
+2026-12-10 03:22:21 v2-OCC attempt 1 started
+2026-12-10 04:14:38 v2-OCC complete: 71 questions accepted
+2026-12-10 04:14:38 driver finished

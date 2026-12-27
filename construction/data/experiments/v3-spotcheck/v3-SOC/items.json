@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "SOC.CRI.property.criminal-who-forges-documents.p0",
+"answer": "collaborationist"
+},
+{
+"n": 2,
+"question_id": "SOC.SHP.property.shop-selling-clothing.p0",
+"answer": "attire"
+},
+{
+"n": 3,
+"question_id": "SOC.CRI.letter.p.p0",
+"answer": "pickpocket"
+},
+{
+"n": 4,
+"question_id": "SOC.PAY.property.fee-for-professional-services.p0",
+"answer": "remuneration"
+},
+{
+"n": 5,
+"question_id": "SOC.PAY.property.fee-for-legal-representation.p0",
+"answer": "provisional"
+},
+{
+"n": 6,
+"question_id": "SOC.CRM.combo.y.p0",
+"answer": "robbery"
+},
+{
+"n": 7,
+"question_id": "SOC.BIZ.property.multi-industry-business-organization.p0",
+"answer": "division"
+},
+{
+"n": 8,
+"question_id": "SOC.MER.combo.r.p0",
+"answer": "undertaker"
+},
+{
+"n": 9,
+"question_id": "SOC.DOC.combo.e.p0",
+"answer": "decree"
+},
+{
+"n": 10,
+"question_id": "SOC.CRI.letter.r.p0",
+"answer": "robbery"
+},
+{
+"n": 11,
+"question_id": "SOC.CRI.letter.c.p0",
+"answer": "coconspirator"
+},
+{
+"n": 12,
+"question_id": "SOC.MER.category.p0",
+"answer": "broker"
+},
+{
+"n": 13,
+"question_id": "SOC.CRM.category.cybercrime.p0",
+"answer": "raid"
+},
+{
+"n": 14,
+"question_id": "SOC.DOC.category.p0",
+"answer": "garnishment"
+},
+{
+"n": 15,
+"question_id": "SOC.SHP.property.shop-selling-books.p0",
+"answer": "bookshop"
+},
+{
+"n": 16,
+"question_id": "SOC.CRM.property.crime-involving-theft.p0",
+"answer": "infringement"
+},
+{
+"n": 17,
+"question_id": "SOC.MER.letter.c.p0",
+"answer": "cleaner"
+},
+{
+"n": 18,
+"question_id": "SOC.MER.property.book-seller.p0",
+"answer": "hatmaker"
+},
+{
+"n": 19,
+"question_id": "SOC.PUN.property.punishment-involving-isolation.p0",
+"answer": "gauntlet"
+},
+{
+"n": 20,
+"question_id": "SOC.BIZ.property.profit-seeking-business-organization.p0",
+"answer": "merchant"
+},
+{
+"n": 21,
+"question_id": "SOC.CRM.property.crime-involving-theft.p0",
+"answer": "job"
+},
+{
+"n": 22,
+"question_id": "SOC.BIZ.category.corporate-business-organization.p0",
+"answer": "trust"
+},
+{
+"n": 23,
+"question_id": "SOC.BIZ.category.p0",
+"answer": "entity"
+},
+{
+"n": 24,
+"question_id": "SOC.PUN.combo.g.p0",
+"answer": "punishing"
+},
+{
+"n": 25,
+"question_id": "SOC.SHP.property.shop-selling-books.p0",
+"answer": "patisserie"
+},
+{
+"n": 26,
+"question_id": "SOC.CRM.category.sex-crime.p0",
+"answer": "harassment"
+},
+{
+"n": 27,
+"question_id": "SOC.SHP.category.specialty-food-store.p0",
+"answer": "nut"
+},
+{
+"n": 28,
+"question_id": "SOC.PAY.combo.d.p0",
+"answer": "reward"
+},
+{
+"n": 29,
+"question_id": "SOC.PAY.property.payment-made-to-a-landlord.p0",
+"answer": "remittal"
+},
+{
+"n": 30,
+"question_id": "SOC.SHP.property.shop-selling-clothing.p0",
+"answer": "robing"
+},
+{
+"n": 31,
+"question_id": "SOC.DOC.property.binding-legal-document.p0",
+"answer": "writ"
+},
+{
+"n": 32,
+"question_id": "SOC.PUN.category.religious-punishment.p0",
+"answer": "gantlet"
+},
+{
+"n": 33,
+"question_id": "SOC.MER.category.antique-dealer.p0",
+"answer": "baker"
+},
+{
+"n": 34,
+"question_id": "SOC.PAY.combo.t.p0",
+"answer": "grant"
+},
+{
+"n": 35,
+"question_id": "SOC.CRM.combo.g.p0",
+"answer": "trespassing"
+},
+{
+"n": 36,
+"question_id": "SOC.PUN.category.corporal-punishment.p0",
+"answer": "striking"
+},
+{
+"n": 37,
+"question_id": "SOC.PAY.property.payment-for-the-use-of-intellectual-prop.p0",
+"answer": "cellarage"
+},
+{
+"n": 38,
+"question_id": "SOC.SHP.combo.y.p0",
+"answer": "commissary"
+},
+{
+"n": 39,
+"question_id": "SOC.CRI.combo.r.p0",
+"answer": "outsider"
+},
+{
+"n": 40,
+"question_id": "SOC.DOC.letter.d.p0",
+"answer": "duty"
+},
+{
+"n": 41,
+"question_id": "SOC.PAY.property.fee-for-legal-representation.p0",
+"answer": "clerk"
+},
+{
+"n": 42,
+"question_id": "SOC.PUN.property.punishment-involving-confinement.p0",
+"answer": "restraint"
+},
+{
+"n": 43,
+"question_id": "SOC.PAY.category.p0",
+"answer": "subscription"
+},
+{
+"n": 44,
+"question_id": "SOC.DOC.letter.p.p0",
+"answer": "patent"
+},
+{
+"n": 45,
+"question_id": "SOC.SHP.category.market-for-fresh-produce.p0",
+"answer": "corner"
+},
+{
+"n": 46,
+"question_id": "SOC.DOC.letter.d.p0",
+"answer": "disclosure"
+},
+{
+"n": 47,
+"question_id": "SOC.CRI.letter.t.p0",
+"answer": "trickster"
+},
+{
+"n": 48,
+"question_id": "SOC.PUN.category.p0",
+"answer": "scourging"
+},
+{
+"n": 49,
+"question_id": "SOC.CRI.letter.b.p0",
+"answer": "beggar"
+},
+{
+"n": 50,
+"question_id": "SOC.DOC.combo.e.p0",
+"answer": "charge"
+}
+]

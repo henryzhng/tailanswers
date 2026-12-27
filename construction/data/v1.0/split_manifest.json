@@ -1,0 +1,241 @@
+{
+  "version": "v1.0",
+  "taxonomy": "taxonomy_v0.4.json",
+  "inputs": {
+    "note": "Inputs to scripts/merge_v1.py. Accepted questions = status 'accepted' in each run's questions_file.",
+    "runs": [
+      "v2-ANI",
+      "v2-ART",
+      "v2-BLT",
+      "v2-ERT",
+      "v2-FOD",
+      "v2-HOU",
+      "v2-MAT",
+      "v2-OCC",
+      "v2-PLT",
+      "v2-SCI",
+      "v2-SPT",
+      "v2-TOL",
+      "v2-critic-recovery",
+      "v3-MED",
+      "v3-IDE",
+      "v3-COM"
+    ],
+    "questions_file": "questions_gates-v2_canonical-v2.jsonl",
+    "answers_file": "answers_canonical-v2.jsonl",
+    "dropped_questions": {
+      "COM.REF.category.encyclopedia-entry.p0": "degenerate: nearly any noun is an encyclopedia entry (109 accepted, incl. a control) (data/runs/v3_decisions.json)",
+      "MAT.MIN.category.gemstone.p0": "exact duplicate of MAT.GEM.category.p0 ('Name a gemstone.'); the gemstone leaf keeps its own (owner, 2026-12-10; data/experiments/v1.0-overlap)"
+    },
+    "path": "data/runs/v1_merge_inputs.json"
+  },
+  "gates_versions": [
+    "gates-v2"
+  ],
+  "variant_rules": [
+    "variant-v2"
+  ],
+  "canonical_rules": [
+    "canonical-v2"
+  ],
+  "frequency_rules": [
+    "freq-v3-max-over-wordnet-and-checked-wiktionary-base-forms-and-spelling-variants"
+  ],
+  "domains": [
+    "ANI",
+    "PLT",
+    "FOD",
+    "ERT",
+    "MAT",
+    "SCI",
+    "TOL",
+    "BLT",
+    "HOU",
+    "ART",
+    "SPT",
+    "OCC",
+    "MED",
+    "IDE",
+    "COM"
+  ],
+  "unseen_domains": [
+    "SCI",
+    "MED",
+    "IDE"
+  ],
+  "unseen_leaves": [
+    "ANI.INS",
+    "ANI.MAM",
+    "ART.TEC",
+    "BLT.RTE",
+    "COM.BKP",
+    "COM.PUN",
+    "ERT.ECO",
+    "ERT.HAZ",
+    "FOD.BEV",
+    "FOD.DSH",
+    "HOU.BED",
+    "HOU.FUR",
+    "MAT.BLD",
+    "MAT.PLY",
+    "OCC.LAW",
+    "OCC.MAR",
+    "PLT.FUN",
+    "PLT.VIN",
+    "SPT.POS",
+    "SPT.SPO",
+    "TOL.AGR",
+    "TOL.MSR"
+  ],
+  "split_seed": 20261208,
+  "questions_per_leaf_cap": 15,
+  "questions_by_split": {
+    "train": 475,
+    "dev": 80,
+    "test_seen": 75,
+    "test_unseen_leaves": 191,
+    "test_unseen_domains": 211
+  },
+  "family_by_split": {
+    "train": {
+      "category": 109,
+      "letter": 179,
+      "property": 116,
+      "combo": 71
+    },
+    "dev": {
+      "property": 19,
+      "category": 22,
+      "letter": 30,
+      "combo": 9
+    },
+    "test_seen": {
+      "combo": 10,
+      "property": 16,
+      "category": 14,
+      "letter": 35
+    },
+    "test_unseen_leaves": {
+      "letter": 59,
+      "property": 52,
+      "category": 51,
+      "combo": 29
+    },
+    "test_unseen_domains": {
+      "letter": 91,
+      "property": 43,
+      "category": 51,
+      "combo": 26
+    }
+  },
+  "reserve_questions": 75,
+  "leaves_below_cap": {
+    "ANI.AMP": 1,
+    "ANI.CRU": 6,
+    "ANI.MOL": 6,
+    "ANI.REP": 11,
+    "ART.DNC": 9,
+    "ART.LIT": 4,
+    "ART.MUS": 11,
+    "ART.POE": 3,
+    "ART.RHT": 1,
+    "ART.TEC": 7,
+    "BLT.AIR": 4,
+    "BLT.ARC": 13,
+    "BLT.DWL": 7,
+    "BLT.RMS": 8,
+    "BLT.RTE": 7,
+    "BLT.VEH": 14,
+    "COM.BKP": 6,
+    "COM.GES": 2,
+    "COM.MSG": 1,
+    "COM.PUB": 8,
+    "COM.PUN": 2,
+    "COM.REF": 1,
+    "COM.VOC": 8,
+    "ERT.CST": 3,
+    "ERT.ECO": 6,
+    "ERT.GLC": 2,
+    "ERT.HAZ": 5,
+    "ERT.SED": 2,
+    "ERT.WAT": 4,
+    "ERT.WTH": 12,
+    "FOD.BRD": 12,
+    "FOD.CHS": 4,
+    "FOD.CND": 7,
+    "FOD.DES": 11,
+    "FOD.VEG": 8,
+    "HOU.BED": 4,
+    "HOU.FTW": 6,
+    "HOU.FUR": 14,
+    "HOU.HED": 9,
+    "HOU.JWL": 3,
+    "HOU.TAB": 7,
+    "IDE.MYT": 8,
+    "IDE.OCC": 3,
+    "IDE.RIT": 6,
+    "IDE.SOS": 3,
+    "IDE.SPR": 10,
+    "MAT.ALY": 1,
+    "MAT.BLD": 10,
+    "MAT.FIB": 9,
+    "MAT.GEM": 8,
+    "MAT.MET": 6,
+    "MAT.MIN": 10,
+    "MAT.PLY": 3,
+    "MAT.ROC": 8,
+    "MED.FLU": 4,
+    "MED.HOR": 8,
+    "MED.INJ": 5,
+    "MED.PRC": 13,
+    "MED.THR": 3,
+    "OCC.AGR": 4,
+    "OCC.HLT": 6,
+    "OCC.LAW": 13,
+    "OCC.MAR": 5,
+    "OCC.SCI": 5,
+    "PLT.FRN": 1,
+    "PLT.FUN": 2,
+    "PLT.GRS": 9,
+    "PLT.HRB": 8,
+    "PLT.VIN": 10,
+    "SCI.AST": 1,
+    "SCI.CEL": 7,
+    "SCI.GEO": 11,
+    "SCI.MIC": 9,
+    "SPT.BRD": 1,
+    "SPT.CRD": 8,
+    "SPT.EQP": 8,
+    "SPT.MAR": 4,
+    "SPT.MOV": 6,
+    "SPT.POS": 7,
+    "SPT.TOY": 3,
+    "TOL.AGR": 5,
+    "TOL.FST": 10,
+    "TOL.HND": 11,
+    "TOL.KIT": 8,
+    "TOL.MED": 4,
+    "TOL.MPT": 14,
+    "TOL.MSR": 10
+  },
+  "seed_answers": 29118,
+  "answer_overlap_with_train": {
+    "dev": {
+      "distinct_seed_answers": 2343,
+      "shared_with_train": 1592
+    },
+    "test_seen": {
+      "distinct_seed_answers": 1921,
+      "shared_with_train": 1196
+    },
+    "test_unseen_leaves": {
+      "distinct_seed_answers": 2886,
+      "shared_with_train": 672
+    },
+    "test_unseen_domains": {
+      "distinct_seed_answers": 4289,
+      "shared_with_train": 239
+    }
+  },
+  "note": "Optimization and prompt selection may read only train and dev; test/ is for final evaluation."
+}

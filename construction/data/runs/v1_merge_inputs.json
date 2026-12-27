@@ -1,0 +1,27 @@
+{
+ "note": "Inputs to scripts/merge_v1.py. Accepted questions = status 'accepted' in each run's questions_file.",
+ "runs": [
+  "v2-ANI",
+  "v2-ART",
+  "v2-BLT",
+  "v2-ERT",
+  "v2-FOD",
+  "v2-HOU",
+  "v2-MAT",
+  "v2-OCC",
+  "v2-PLT",
+  "v2-SCI",
+  "v2-SPT",
+  "v2-TOL",
+  "v2-critic-recovery",
+  "v3-MED",
+  "v3-IDE",
+  "v3-COM"
+ ],
+ "questions_file": "questions_gates-v2_canonical-v2.jsonl",
+ "answers_file": "answers_canonical-v2.jsonl",
+ "dropped_questions": {
+  "COM.REF.category.encyclopedia-entry.p0": "degenerate: nearly any noun is an encyclopedia entry (109 accepted, incl. a control) (data/runs/v3_decisions.json)",
+  "MAT.MIN.category.gemstone.p0": "exact duplicate of MAT.GEM.category.p0 ('Name a gemstone.'); the gemstone leaf keeps its own (owner, 2026-12-10; data/experiments/v1.0-overlap)"
+ }
+}

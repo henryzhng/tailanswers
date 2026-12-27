@@ -1,0 +1,100 @@
+ 1. Name a respiratory symptom. Answer with one word.  ->  hemoptysis
+    senses: expectoration (coughing up) of blood from the respiratory system
+ 2. Name a surgical procedure to remove an organ. Answer with one word.  ->  amputation
+    senses: surgical removal of all or part of a limb, etc.; the loss of a limb, etc. through trauma
+ 3. Name a symptom. Answer with one word.  ->  headache
+    senses: A pain or ache in the head.; A nuisance or unpleasant problem.
+ 4. Name a one-word injury ending in E.  ->  cystocele
+    senses: Hernial intrusion of the bladder into the vagina, resulting from tearing of the pubocervic
+ 5. Name an injury. Answer with one word.  ->  wrench
+    senses: A movement that twists or pulls violently; a tug.; An injury caused by a violent twisting or pulling of a limb; strain, sprain.; A winch or windlass.; A distorting change from the original meaning.
+ 6. Name a one-word medication starting with P.  ->  pimecrolimus
+    senses: An immunomodulating agent used in the treatment of atopic dermatitis.
+ 7. Name a pain-relieving medication. Answer with one word.  ->  specific
+    senses: A distinguishing attribute or quality.; A remedy for a specific disease or condition.; Specification.; The details; particulars.
+ 8. Name a one-word medication starting with A.  ->  amoxapine
+    senses: An antidepressant drug of the tricyclic class.
+ 9. Name a one-word symptom starting with S.  ->  sinuosity
+    senses: The property of being sinuous.; That which is sinuous.
+10. Name a symptom. Answer with one word.  ->  migraine
+    senses: A severe, disabling headache, usually affecting only one side of the head, and often accom; A neurological condition characterised by such headaches.
+11. Name a one-word medication starting with T.  ->  thiabendazole
+    senses: A synthetic compound with anthelmintic properties, derived from thiazole and used chiefly 
+12. Name a type of therapy. Answer with one word.  ->  hydrotherapy
+    senses: Any of various techniques that use water, either externally or internally, for the treatme
+13. Name a skin symptom. Answer with one word.  ->  acne
+    senses: A skin condition, usually of the face, that is common in adolescents. It is characterised ; A pattern of blemishes in an area of skin resulting from the skin condition.; Any of several other skin conditions that resemble acne vulgaris.
+14. Name a one-word symptom starting with E.  ->  epiglottitis
+    senses: Inflammation of the epiglottis.
+15. Name a one-word hormone ending in N.  ->  melatonin
+    senses: A hormone, related to serotonin, that is secreted by the pineal gland, and stimulates colo; Any material similar in its chemistry and effect to the natural hormone.
+16. Name an antibiotic medication. Answer with one word.  ->  erythromycin
+    senses: An antibiotic similar to penicillin, used for the treatment of a number of bacterial infec; A broad-spectrum macrolide antibiotic C₃₇H₆₇NO₁₃ produced by an actinomycete Saccharopolys
+17. Name a medication. Answer with one word.  ->  lidocaine
+    senses: A crystalline compound, C₁₄H₂₂N₂O, that is used in the form of its hydrochloride as a loca
+18. Name a diagnostic medical procedure. Answer with one word.  ->  cytology
+    senses: The study of cells.; Cytopathology.
+19. Name a hormone produced by the pancreas. Answer with one word.  ->  somatostatin
+    senses: A cyclopeptide hormone, secreted by the pancreas, that inhibits the production of certain 
+20. Name a physical therapy. Answer with one word.  ->  massage
+    senses: The action of rubbing, kneading or hitting someone's body, to help the person relax, prepa; The action of rubbing or kneading anything.
+21. Name an antibiotic medication. Answer with one word.  ->  clindamycin
+    senses: A lincosamide antibiotic drug C₁₈H₃₃ClN₂O₅S, mostly used to treat infections with anaerobi
+22. Name a blood-pressure medication. Answer with one word.  ->  powder
+    senses: The fine particles which are the result of reducing a dry substance by pounding, grinding,; Cocaine in powder form (as opposed to crack).; A mixture of fine dry, sweet-smelling particles applied to the face or other body parts, t; An explosive mixture used in gunnery, blasting, etc.; gunpowder.
+23. Name a one-word medication starting with B.  ->  bolus
+    senses: A round mass of something, especially of chewed food in the mouth or alimentary canal.; A single, large dose of a drug, especially one in that form.
+24. Name a one-word symptom with exactly eight letters, starting with C.  ->  cramping
+    senses: The action of something that cramps.
+25. Name a one-word hormone ending in N.  ->  irisin
+    senses: A hormone that can replicate some of the positive effects of exercise.; Synonym of iridin.
+26. Name a symptom involving pain. Answer with one word.  ->  cramp
+    senses: A painful contraction of a muscle which cannot be controlled; (sometimes) a similar pain e; That which confines or contracts.; A clamp for carpentry or masonry.; A piece of wood having a curve corresponding to that of the upper part of the instep, on w
+27. Name a medical procedure performed on the heart. Answer with one word.  ->  transplant
+    senses: An act of uprooting and moving (something), especially and archetypically a plant.; Anything that is transplanted, especially and archetypically a plant.; An operation (procedure) in which tissue or an organ is transplanted: an instance of trans; A transplanted organ or tissue: a graft.
+28. Name a one-word medical procedure with exactly 13 letters, starting with S.  ->  sterilisation
+    senses: Non-Oxford British English standard spelling of sterilization.
+29. Name a one-word bodily fluid starting with P.  ->  perilymph
+    senses: An extracellular fluid found in the scala tympani and scala vestibuli of the cochlea.
+30. Name a surgical procedure to remove an organ. Answer with one word.  ->  duodenectomy
+    senses: resection of the duodenum
+31. Name an injury that breaks the skin. Answer with one word.  ->  trauma
+    senses: Any injury to the body of a living thing.; Serious injury, resulting from predation, violence, an accident such as a fall, a vehicle ; An emotional wound leading to psychological injury.; An event that causes great distress.
+32. Name a steroid hormone. Answer with one word.  ->  androsterone
+    senses: An androgenic hormone, excreted in the urine, somewhat less active than testosterone.
+33. Name an alternative therapy using herbs. Answer with one word.  ->  aromatherapy
+    senses: The use of selected fragrances in lotions and inhalants in an effort to affect mood and pr
+34. Name a one-word medical procedure ending in N.  ->  fusion
+    senses: The act of merging separate things, or the result thereof.; A nuclear reaction in which nuclei combine to form more massive nuclei with the concomitan; A style of music that blends disparate genres; especially different types of jazz and regg; A style of cooking that combines ingredients and techniques from different countries or cu
+35. Name a one-word medication starting with P.  ->  progestin
+    senses: A synthetic progestagen intended to mimic the effects of progesterone, often for contracep
+36. Name a hormone that regulates blood sugar. Answer with one word.  ->  ghrelin
+    senses: A peptide hormone, secreted in the stomach when empty, that increases appetite and secreti
+37. Name an injury. Answer with one word.  ->  head
+    senses: The part of the body of an animal or human which contains the brain, mouth, and main sense; Mental or emotional aptitude or skill.; Mind; one's own thoughts.; A headache; especially one resulting from intoxication.
+38. Name a type of therapy. Answer with one word.  ->  solution
+    senses: A homogeneous mixture, which may be liquid, gas or solid, formed by dissolving one or more; An act, plan or other means, used or proposed, to solve a problem.; An answer to a problem.; A product, service or suite thereof, especially software.
+39. Name a one-word symptom starting with B.  ->  bradycardia
+    senses: The condition of having a slow heartbeat, defined as under 60 beats per minute for an adul
+40. Name a one-word symptom starting with M.  ->  migraine
+    senses: A severe, disabling headache, usually affecting only one side of the head, and often accom; A neurological condition characterised by such headaches.
+41. Name a one-word injury starting with S.  ->  swelling
+    senses: The state of being swollen.; Anything swollen, especially any abnormally swollen part of the body.; A rising, as of passion or anger.
+42. Name a severe burn injury. Answer with one word.  ->  sting
+    senses: A bump left on the skin after having been stung.; A puncture made by an insect or arachnid in an attack, usually including the injection of ; A pointed portion of an insect or arachnid used for attack.; A sharp, localized pain primarily on the epidermis.
+43. Name a medical procedure. Answer with one word.  ->  perfusion
+    senses: The act of perfusing, the passage of fluid through the circulatory system.; The introduction of a drug or nutrients through the bloodstream in order to reach an inter
+44. Name a one-word symptom starting with M.  ->  menorrhagia
+    senses: Excessive menstrual flow but regularly timed.; The normal flow of the menses.
+45. Name a medical procedure using radiation. Answer with one word.  ->  debridement
+    senses: The removal of dead, damaged, or infected tissue to improve the healing potential of the r; The removal of the dental tartar that has accumulated over teeth, typically done using han
+46. Name a one-word symptom starting with M.  ->  melena
+    senses: The passage of dark, tarry stools containing blood, a result of upper gastrointestinal ble
+47. Name a one-word symptom starting with A.  ->  awakening
+    senses: The act of awaking, or ceasing to sleep.; A revival of religion, or more general attention to religious matters than usual.; Being roused into action or activity.; The act of becoming aware of something.
+48. Name a one-word symptom starting with T.  ->  tumefaction
+    senses: The process or result of tumefying, swelling, or rising into a tumour.
+49. Name a one-word medication starting with T.  ->  teprotumumab
+    senses: A human monoclonal antibody designed for the treatment of solid and hematologic tumours.
+50. Name a one-word symptom starting with S.  ->  sensitivity
+    senses: The quality or state of being sensitive; sensitiveness.; The ability of an organism or organ to respond to external stimuli.; Vulnerability to medical treatment: Synonym of susceptibility.; The probability, in a binary classification test, of a true positive being correctly ident

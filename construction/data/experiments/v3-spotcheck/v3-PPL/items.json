@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "PPL.PRT.property.male-romantic-partner.p0",
+"answer": "associate"
+},
+{
+"n": 2,
+"question_id": "PPL.RES.combo.k.p0",
+"answer": "wetback"
+},
+{
+"n": 3,
+"question_id": "PPL.FOL.combo.r.p0",
+"answer": "defender"
+},
+{
+"n": 4,
+"question_id": "PPL.FOL.letter.s.p0",
+"answer": "sympathizer"
+},
+{
+"n": 5,
+"question_id": "PPL.RES.letter.s.p0",
+"answer": "scavenger"
+},
+{
+"n": 6,
+"question_id": "PPL.RES.property.resident-of-a-village.p0",
+"answer": "farmer"
+},
+{
+"n": 7,
+"question_id": "PPL.YNG.category.p0",
+"answer": "toddler"
+},
+{
+"n": 8,
+"question_id": "PPL.CMP.letter.c.p0",
+"answer": "confidante"
+},
+{
+"n": 9,
+"question_id": "PPL.TRV.category.p0",
+"answer": "tramp"
+},
+{
+"n": 10,
+"question_id": "PPL.RES.combo.r.p0",
+"answer": "settler"
+},
+{
+"n": 11,
+"question_id": "PPL.PRT.combo.t.p0",
+"answer": "let"
+},
+{
+"n": 12,
+"question_id": "PPL.CMP.property.criminal-associate.p0",
+"answer": "informer"
+},
+{
+"n": 13,
+"question_id": "PPL.TRV.letter.r.p0",
+"answer": "ranger"
+},
+{
+"n": 14,
+"question_id": "PPL.FAM.category.extended-family-member.p0",
+"answer": "stepson"
+},
+{
+"n": 15,
+"question_id": "PPL.RES.property.resident-of-an-island.p0",
+"answer": "denizen"
+},
+{
+"n": 16,
+"question_id": "PPL.NOB.category.p0",
+"answer": "princeling"
+},
+{
+"n": 17,
+"question_id": "PPL.NOB.category.british-royal-or-noble-title.p0",
+"answer": "dean"
+},
+{
+"n": 18,
+"question_id": "PPL.YNG.category.child-between-the-ages-of-one-and-three.p0",
+"answer": "young"
+},
+{
+"n": 19,
+"question_id": "PPL.RES.property.resident-of-an-island.p0",
+"answer": "sojourner"
+},
+{
+"n": 20,
+"question_id": "PPL.RES.property.resident-of-a-village.p0",
+"answer": "lodger"
+},
+{
+"n": 21,
+"question_id": "PPL.YNG.letter.p.p0",
+"answer": "protege"
+},
+{
+"n": 22,
+"question_id": "PPL.FOL.category.p0",
+"answer": "acolyte"
+},
+{
+"n": 23,
+"question_id": "PPL.FAM.category.sibling-of-your-parent.p0",
+"answer": "honeymooner"
+},
+{
+"n": 24,
+"question_id": "PPL.TRV.property.nomadic-traveler.p0",
+"answer": "peripatetic"
+},
+{
+"n": 25,
+"question_id": "PPL.PRT.category.romantic-partner-who-is-legally-married.p0",
+"answer": "honey"
+},
+{
+"n": 26,
+"question_id": "PPL.FAM.combo.t.p0",
+"answer": "grandaunt"
+},
+{
+"n": 27,
+"question_id": "PPL.FAM.property.maternal-family-member.p0",
+"answer": "cousin"
+},
+{
+"n": 28,
+"question_id": "PPL.PRT.property.male-romantic-partner.p0",
+"answer": "betrothed"
+},
+{
+"n": 29,
+"question_id": "PPL.YNG.category.adolescent-male.p0",
+"answer": "sprite"
+},
+{
+"n": 30,
+"question_id": "PPL.FAM.combo.d.p0",
+"answer": "godchild"
+},
+{
+"n": 31,
+"question_id": "PPL.RES.letter.s.p0",
+"answer": "survivor"
+},
+{
+"n": 32,
+"question_id": "PPL.FOL.letter.f.p0",
+"answer": "faddist"
+},
+{
+"n": 33,
+"question_id": "PPL.PRT.combo.t.p0",
+"answer": "cat"
+},
+{
+"n": 34,
+"question_id": "PPL.TRV.letter.b.p0",
+"answer": "booby"
+},
+{
+"n": 35,
+"question_id": "PPL.TRV.combo.n.p0",
+"answer": "alien"
+},
+{
+"n": 36,
+"question_id": "PPL.FOL.letter.s.p0",
+"answer": "stanchion"
+},
+{
+"n": 37,
+"question_id": "PPL.FAM.category.p0",
+"answer": "paternal"
+},
+{
+"n": 38,
+"question_id": "PPL.TRV.combo.n.p0",
+"answer": "musician"
+},
+{
+"n": 39,
+"question_id": "PPL.PRT.property.female-romantic-partner.p0",
+"answer": "necker"
+},
+{
+"n": 40,
+"question_id": "PPL.TRV.combo.n.p0",
+"answer": "courtesan"
+},
+{
+"n": 41,
+"question_id": "PPL.TRV.letter.a.p0",
+"answer": "amphibian"
+},
+{
+"n": 42,
+"question_id": "PPL.CMP.combo.n.p0",
+"answer": "guardian"
+},
+{
+"n": 43,
+"question_id": "PPL.RES.combo.r.p0",
+"answer": "sailor"
+},
+{
+"n": 44,
+"question_id": "PPL.CMP.letter.c.p0",
+"answer": "cousin"
+},
+{
+"n": 45,
+"question_id": "PPL.TRV.letter.a.p0",
+"answer": "amateur"
+},
+{
+"n": 46,
+"question_id": "PPL.PRT.category.romantic-partner-in-a-formal-arrangement.p0",
+"answer": "consort"
+},
+{
+"n": 47,
+"question_id": "PPL.CMP.category.p0",
+"answer": "substitute"
+},
+{
+"n": 48,
+"question_id": "PPL.FAM.letter.h.p0",
+"answer": "helpmate"
+},
+{
+"n": 49,
+"question_id": "PPL.TRV.letter.i.p0",
+"answer": "infiltrator"
+},
+{
+"n": 50,
+"question_id": "PPL.CMP.property.criminal-associate.p0",
+"answer": "buddy"
+}
+]

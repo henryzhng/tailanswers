@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "COM.BKP.property.blank-page-in-a-book.p0",
+"answer": "errata"
+},
+{
+"n": 2,
+"question_id": "COM.NOI.letter.r.p0",
+"answer": "ratchet"
+},
+{
+"n": 3,
+"question_id": "COM.REF.category.encyclopedia-entry.p0",
+"answer": "painting"
+},
+{
+"n": 4,
+"question_id": "COM.REF.category.encyclopedia-entry.p0",
+"answer": "article"
+},
+{
+"n": 5,
+"question_id": "COM.NOI.category.p0",
+"answer": "pop"
+},
+{
+"n": 6,
+"question_id": "COM.NOI.property.metallic-noise.p0",
+"answer": "rumble"
+},
+{
+"n": 7,
+"question_id": "COM.GES.combo.e.p0",
+"answer": "wince"
+},
+{
+"n": 8,
+"question_id": "COM.PUB.property.quarterly-journal.p0",
+"answer": "volume"
+},
+{
+"n": 9,
+"question_id": "COM.NOI.letter.s.p0",
+"answer": "snap"
+},
+{
+"n": 10,
+"question_id": "COM.NOI.letter.g.p0",
+"answer": "grinding"
+},
+{
+"n": 11,
+"question_id": "COM.BKP.category.p0",
+"answer": "byline"
+},
+{
+"n": 12,
+"question_id": "COM.NOI.combo.s.l6.p0",
+"answer": "squish"
+},
+{
+"n": 13,
+"question_id": "COM.BKP.property.book-part-related-to-authorship.p0",
+"answer": "revisor"
+},
+{
+"n": 14,
+"question_id": "COM.NOI.property.sound-of-rain-falling.p0",
+"answer": "drum"
+},
+{
+"n": 15,
+"question_id": "COM.GES.category.p0",
+"answer": "wink"
+},
+{
+"n": 16,
+"question_id": "COM.GES.category.facial-expression-of-anger.p0",
+"answer": "spite"
+},
+{
+"n": 17,
+"question_id": "COM.VOC.property.sound-made-with-the-voice-that-expresses.p0",
+"answer": "weep"
+},
+{
+"n": 18,
+"question_id": "COM.NOI.property.sound-of-rain-falling.p0",
+"answer": "fall"
+},
+{
+"n": 19,
+"question_id": "COM.NOI.property.noise-made-by-a-creaking-door.p0",
+"answer": "grate"
+},
+{
+"n": 20,
+"question_id": "COM.VOC.category.p0",
+"answer": "titter"
+},
+{
+"n": 21,
+"question_id": "COM.REF.property.reference-book-listing-place-names.p0",
+"answer": "compendium"
+},
+{
+"n": 22,
+"question_id": "COM.BKP.property.book-part-related-to-authorship.p0",
+"answer": "acknowledgments"
+},
+{
+"n": 23,
+"question_id": "COM.MSG.property.short-business-note.p0",
+"answer": "docket"
+},
+{
+"n": 24,
+"question_id": "COM.PUB.letter.g.p0",
+"answer": "gazetteer"
+},
+{
+"n": 25,
+"question_id": "COM.REF.category.encyclopedia-entry.p0",
+"answer": "quantum"
+},
+{
+"n": 26,
+"question_id": "COM.BKP.property.blank-page-in-a-book.p0",
+"answer": "quire"
+},
+{
+"n": 27,
+"question_id": "COM.VOC.property.vocal-sound-expressing-pain.p0",
+"answer": "ouch"
+},
+{
+"n": 28,
+"question_id": "COM.PUB.letter.p.p0",
+"answer": "poetry"
+},
+{
+"n": 29,
+"question_id": "COM.NOI.category.p0",
+"answer": "growl"
+},
+{
+"n": 30,
+"question_id": "COM.REF.property.comprehensive-knowledge-reference-book.p0",
+"answer": "annual"
+},
+{
+"n": 31,
+"question_id": "COM.BKP.category.p0",
+"answer": "gutter"
+},
+{
+"n": 32,
+"question_id": "COM.NOI.letter.w.p0",
+"answer": "wallop"
+},
+{
+"n": 33,
+"question_id": "COM.PUN.property.punctuation-mark-used-to-enclose-text.p0",
+"answer": "balkline"
+},
+{
+"n": 34,
+"question_id": "COM.REF.category.encyclopedia-entry.p0",
+"answer": "ledger"
+},
+{
+"n": 35,
+"question_id": "COM.PUN.category.p0",
+"answer": "tilde"
+},
+{
+"n": 36,
+"question_id": "COM.PUN.category.subgroup-of-punctuation-marks-ending-sen.p0",
+"answer": "thalweg"
+},
+{
+"n": 37,
+"question_id": "COM.BKP.category.textual-division-of-a-book.p0",
+"answer": "plate"
+},
+{
+"n": 38,
+"question_id": "COM.PUN.category.subgroup-of-punctuation-marks-ending-sen.p0",
+"answer": "period"
+},
+{
+"n": 39,
+"question_id": "COM.NOI.letter.t.p0",
+"answer": "toot"
+},
+{
+"n": 40,
+"question_id": "COM.PUB.category.periodic-publication.p0",
+"answer": "communique"
+},
+{
+"n": 41,
+"question_id": "COM.NOI.letter.c.p0",
+"answer": "clash"
+},
+{
+"n": 42,
+"question_id": "COM.PUB.property.quarterly-journal.p0",
+"answer": "gazette"
+},
+{
+"n": 43,
+"question_id": "COM.NOI.letter.t.p0",
+"answer": "tremor"
+},
+{
+"n": 44,
+"question_id": "COM.MSG.property.short-business-note.p0",
+"answer": "abstract"
+},
+{
+"n": 45,
+"question_id": "COM.PUB.property.weekly-newspaper.p0",
+"answer": "gazette"
+},
+{
+"n": 46,
+"question_id": "COM.PUB.category.p0",
+"answer": "tabloid"
+},
+{
+"n": 47,
+"question_id": "COM.NOI.combo.t.p0",
+"answer": "tot"
+},
+{
+"n": 48,
+"question_id": "COM.PUN.property.symbol-representing-the-word-and.p0",
+"answer": "underline"
+},
+{
+"n": 49,
+"question_id": "COM.GES.property.gesture-of-agreement.p0",
+"answer": "approval"
+},
+{
+"n": 50,
+"question_id": "COM.VOC.combo.s.l7.p0",
+"answer": "syncope"
+}
+]

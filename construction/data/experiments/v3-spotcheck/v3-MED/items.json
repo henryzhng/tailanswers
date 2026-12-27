@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "MED.SYM.category.respiratory-symptom.p0",
+"answer": "hemoptysis"
+},
+{
+"n": 2,
+"question_id": "MED.PRC.property.surgical-procedure-to-remove-an-organ.p0",
+"answer": "amputation"
+},
+{
+"n": 3,
+"question_id": "MED.SYM.category.p0",
+"answer": "headache"
+},
+{
+"n": 4,
+"question_id": "MED.INJ.combo.e.p0",
+"answer": "cystocele"
+},
+{
+"n": 5,
+"question_id": "MED.INJ.category.p0",
+"answer": "wrench"
+},
+{
+"n": 6,
+"question_id": "MED.MDC.letter.p.p0",
+"answer": "pimecrolimus"
+},
+{
+"n": 7,
+"question_id": "MED.MDC.property.pain-relieving-medication.p0",
+"answer": "specific"
+},
+{
+"n": 8,
+"question_id": "MED.MDC.letter.a.p0",
+"answer": "amoxapine"
+},
+{
+"n": 9,
+"question_id": "MED.SYM.letter.s.p0",
+"answer": "sinuosity"
+},
+{
+"n": 10,
+"question_id": "MED.SYM.category.p0",
+"answer": "migraine"
+},
+{
+"n": 11,
+"question_id": "MED.MDC.letter.t.p0",
+"answer": "thiabendazole"
+},
+{
+"n": 12,
+"question_id": "MED.THR.category.p0",
+"answer": "hydrotherapy"
+},
+{
+"n": 13,
+"question_id": "MED.SYM.category.skin-symptom.p0",
+"answer": "acne"
+},
+{
+"n": 14,
+"question_id": "MED.SYM.letter.e.p0",
+"answer": "epiglottitis"
+},
+{
+"n": 15,
+"question_id": "MED.HOR.combo.n.p0",
+"answer": "melatonin"
+},
+{
+"n": 16,
+"question_id": "MED.MDC.category.antibiotic-medication.p0",
+"answer": "erythromycin"
+},
+{
+"n": 17,
+"question_id": "MED.MDC.category.p0",
+"answer": "lidocaine"
+},
+{
+"n": 18,
+"question_id": "MED.PRC.category.diagnostic-medical-procedure.p0",
+"answer": "cytology"
+},
+{
+"n": 19,
+"question_id": "MED.HOR.property.hormone-produced-by-the-pancreas.p0",
+"answer": "somatostatin"
+},
+{
+"n": 20,
+"question_id": "MED.THR.category.physical-therapy.p0",
+"answer": "massage"
+},
+{
+"n": 21,
+"question_id": "MED.MDC.category.antibiotic-medication.p0",
+"answer": "clindamycin"
+},
+{
+"n": 22,
+"question_id": "MED.MDC.property.blood-pressure-medication.p0",
+"answer": "powder"
+},
+{
+"n": 23,
+"question_id": "MED.MDC.letter.b.p0",
+"answer": "bolus"
+},
+{
+"n": 24,
+"question_id": "MED.SYM.combo.c.l8.p0",
+"answer": "cramping"
+},
+{
+"n": 25,
+"question_id": "MED.HOR.combo.n.p0",
+"answer": "irisin"
+},
+{
+"n": 26,
+"question_id": "MED.SYM.property.symptom-involving-pain.p0",
+"answer": "cramp"
+},
+{
+"n": 27,
+"question_id": "MED.PRC.property.medical-procedure-performed-on-the-heart.p0",
+"answer": "transplant"
+},
+{
+"n": 28,
+"question_id": "MED.PRC.combo.s.l13.p0",
+"answer": "sterilisation"
+},
+{
+"n": 29,
+"question_id": "MED.FLU.letter.p.p0",
+"answer": "perilymph"
+},
+{
+"n": 30,
+"question_id": "MED.PRC.property.surgical-procedure-to-remove-an-organ.p0",
+"answer": "duodenectomy"
+},
+{
+"n": 31,
+"question_id": "MED.INJ.property.injury-that-breaks-the-skin.p0",
+"answer": "trauma"
+},
+{
+"n": 32,
+"question_id": "MED.HOR.category.steroid-hormone.p0",
+"answer": "androsterone"
+},
+{
+"n": 33,
+"question_id": "MED.THR.property.alternative-therapy-using-herbs.p0",
+"answer": "aromatherapy"
+},
+{
+"n": 34,
+"question_id": "MED.PRC.combo.n.p0",
+"answer": "fusion"
+},
+{
+"n": 35,
+"question_id": "MED.MDC.letter.p.p0",
+"answer": "progestin"
+},
+{
+"n": 36,
+"question_id": "MED.HOR.property.hormone-that-regulates-blood-sugar.p0",
+"answer": "ghrelin"
+},
+{
+"n": 37,
+"question_id": "MED.INJ.category.p0",
+"answer": "head"
+},
+{
+"n": 38,
+"question_id": "MED.THR.category.p0",
+"answer": "solution"
+},
+{
+"n": 39,
+"question_id": "MED.SYM.letter.b.p0",
+"answer": "bradycardia"
+},
+{
+"n": 40,
+"question_id": "MED.SYM.letter.m.p0",
+"answer": "migraine"
+},
+{
+"n": 41,
+"question_id": "MED.INJ.letter.s.p0",
+"answer": "swelling"
+},
+{
+"n": 42,
+"question_id": "MED.INJ.category.severe-burn-injury.p0",
+"answer": "sting"
+},
+{
+"n": 43,
+"question_id": "MED.PRC.category.p0",
+"answer": "perfusion"
+},
+{
+"n": 44,
+"question_id": "MED.SYM.letter.m.p0",
+"answer": "menorrhagia"
+},
+{
+"n": 45,
+"question_id": "MED.PRC.property.medical-procedure-using-radiation.p0",
+"answer": "debridement"
+},
+{
+"n": 46,
+"question_id": "MED.SYM.letter.m.p0",
+"answer": "melena"
+},
+{
+"n": 47,
+"question_id": "MED.SYM.letter.a.p0",
+"answer": "awakening"
+},
+{
+"n": 48,
+"question_id": "MED.SYM.letter.t.p0",
+"answer": "tumefaction"
+},
+{
+"n": 49,
+"question_id": "MED.MDC.letter.t.p0",
+"answer": "teprotumumab"
+},
+{
+"n": 50,
+"question_id": "MED.SYM.letter.s.p0",
+"answer": "sensitivity"
+}
+]

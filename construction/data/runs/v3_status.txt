@@ -1,0 +1,14 @@
+2026-12-10 07:15:21 driver started (pid 2014222): taxonomy/taxonomy_v0.4.json, domains PPL MED SOC IDE COM TIM
+2026-12-10 07:15:21 v3-PPL attempt 1 started
+2026-12-10 08:17:24 v3-PPL complete: 57 questions accepted
+2026-12-10 08:17:24 v3-MED attempt 1 started
+2026-12-10 09:14:55 v3-MED complete: 69 questions accepted
+2026-12-10 09:14:55 v3-SOC attempt 1 started
+2026-12-10 10:19:00 v3-SOC complete: 58 questions accepted
+2026-12-10 10:19:00 v3-IDE attempt 1 started
+2026-12-10 11:08:17 v3-IDE complete: 63 questions accepted
+2026-12-10 11:08:17 v3-COM attempt 1 started
+2026-12-10 12:03:00 v3-COM complete: 45 questions accepted
+2026-12-10 12:03:00 v3-TIM attempt 1 started
+2026-12-10 12:44:54 v3-TIM complete: 24 questions accepted
+2026-12-10 12:44:54 driver finished

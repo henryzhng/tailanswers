@@ -1,0 +1,796 @@
+{
+  "per_domain": {
+    "ANI": {
+      "candidates": 143,
+      "accepted": 93,
+      "rejected_gates": 30,
+      "rejected_critic": 20,
+      "accepted_by_family": {
+        "category": 14,
+        "letter": 44,
+        "combo": 5,
+        "property": 30
+      },
+      "unresolved": 30,
+      "judge_parse_failures": 0,
+      "round1_agreement": 0.953,
+      "controls_total": 490,
+      "controls_accepted": 1,
+      "llm_minutes": 45,
+      "llm_tokens": 4290538
+    },
+    "FOD": {
+      "candidates": 133,
+      "accepted": 81,
+      "rejected_gates": 30,
+      "rejected_critic": 22,
+      "accepted_by_family": {
+        "category": 17,
+        "letter": 31,
+        "combo": 8,
+        "property": 25
+      },
+      "unresolved": 39,
+      "judge_parse_failures": 0,
+      "round1_agreement": 0.922,
+      "controls_total": 444,
+      "controls_accepted": 2,
+      "llm_minutes": 44,
+      "llm_tokens": 3910114
+    },
+    "TOL": {
+      "candidates": 132,
+      "accepted": 82,
+      "rejected_gates": 33,
+      "rejected_critic": 17,
+      "accepted_by_family": {
+        "category": 15,
+        "letter": 33,
+        "combo": 13,
+        "property": 21
+      },
+      "unresolved": 63,
+      "judge_parse_failures": 1,
+      "round1_agreement": 0.885,
+      "controls_total": 458,
+      "controls_accepted": 3,
+      "llm_minutes": 63,
+      "llm_tokens": 5862594
+    },
+    "PLT": {
+      "candidates": 124,
+      "accepted": 76,
+      "rejected_gates": 25,
+      "rejected_critic": 23,
+      "accepted_by_family": {
+        "category": 18,
+        "letter": 27,
+        "combo": 7,
+        "property": 24
+      },
+      "unresolved": 64,
+      "judge_parse_failures": 0,
+      "round1_agreement": 0.912,
+      "controls_total": 402,
+      "controls_accepted": 0,
+      "llm_minutes": 56,
+      "llm_tokens": 4589234
+    },
+    "ERT": {
+      "candidates": 108,
+      "accepted": 55,
+      "rejected_gates": 41,
+      "rejected_critic": 12,
+      "accepted_by_family": {
+        "category": 20,
+        "letter": 16,
+        "combo": 7,
+        "property": 12
+      },
+      "unresolved": 21,
+      "judge_parse_failures": 1,
+      "round1_agreement": 0.867,
+      "controls_total": 383,
+      "controls_accepted": 2,
+      "llm_minutes": 45,
+      "llm_tokens": 3837471
+    },
+    "MAT": {
+      "candidates": 101,
+      "accepted": 50,
+      "rejected_gates": 30,
+      "rejected_critic": 21,
+      "accepted_by_family": {
+        "letter": 9,
+        "combo": 8,
+        "category": 18,
+        "property": 15
+      },
+      "unresolved": 16,
+      "judge_parse_failures": 0,
+      "round1_agreement": 0.91,
+      "controls_total": 320,
+      "controls_accepted": 1,
+      "llm_minutes": 43,
+      "llm_tokens": 3140496
+    },
+    "SCI": {
+      "candidates": 157,
+      "accepted": 95,
+      "rejected_gates": 47,
+      "rejected_critic": 15,
+      "accepted_by_family": {
+        "category": 17,
+        "letter": 51,
+        "combo": 7,
+        "property": 20
+      },
+      "unresolved": 32,
+      "judge_parse_failures": 0,
+      "round1_agreement": 0.933,
+      "controls_total": 568,
+      "controls_accepted": 4,
+      "llm_minutes": 67,
+      "llm_tokens": 6016703
+    },
+    "BLT": {
+      "candidates": 151,
+      "accepted": 90,
+      "rejected_gates": 45,
+      "rejected_critic": 16,
+      "accepted_by_family": {
+        "category": 17,
+        "letter": 43,
+        "combo": 14,
+        "property": 16
+      },
+      "unresolved": 36,
+      "judge_parse_failures": 0,
+      "round1_agreement": 0.888,
+      "controls_total": 540,
+      "controls_accepted": 1,
+      "llm_minutes": 74,
+      "llm_tokens": 6469114
+    },
+    "HOU": {
+      "candidates": 127,
+      "accepted": 73,
+      "rejected_gates": 41,
+      "rejected_critic": 13,
+      "accepted_by_family": {
+        "category": 16,
+        "letter": 29,
+        "combo": 9,
+        "property": 19
+      },
+      "unresolved": 33,
+      "judge_parse_failures": 1,
+      "round1_agreement": 0.897,
+      "controls_total": 455,
+      "controls_accepted": 0,
+      "llm_minutes": 62,
+      "llm_tokens": 5182166
+    },
+    "ART": {
+      "candidates": 111,
+      "accepted": 62,
+      "rejected_gates": 27,
+      "rejected_critic": 22,
+      "accepted_by_family": {
+        "category": 18,
+        "letter": 20,
+        "combo": 11,
+        "property": 13
+      },
+      "unresolved": 20,
+      "judge_parse_failures": 2,
+      "round1_agreement": 0.903,
+      "controls_total": 356,
+      "controls_accepted": 0,
+      "llm_minutes": 51,
+      "llm_tokens": 3903311
+    },
+    "SPT": {
+      "candidates": 102,
+      "accepted": 49,
+      "rejected_gates": 32,
+      "rejected_critic": 21,
+      "accepted_by_family": {
+        "category": 17,
+        "letter": 9,
+        "combo": 8,
+        "property": 15
+      },
+      "unresolved": 16,
+      "judge_parse_failures": 0,
+      "round1_agreement": 0.896,
+      "controls_total": 324,
+      "controls_accepted": 2,
+      "llm_minutes": 52,
+      "llm_tokens": 3967621
+    },
+    "OCC": {
+      "candidates": 128,
+      "accepted": 71,
+      "rejected_gates": 34,
+      "rejected_critic": 23,
+      "accepted_by_family": {
+        "letter": 27,
+        "category": 18,
+        "combo": 13,
+        "property": 13
+      },
+      "unresolved": 26,
+      "judge_parse_failures": 2,
+      "round1_agreement": 0.886,
+      "controls_total": 420,
+      "controls_accepted": 2,
+      "llm_minutes": 52,
+      "llm_tokens": 3975916
+    }
+  },
+  "totals": {
+    "candidates": 1517,
+    "accepted": 877,
+    "rejected_gates": 415,
+    "rejected_critic": 225,
+    "unresolved": 396,
+    "judge_parse_failures": 7,
+    "controls_total": 5160,
+    "controls_accepted": 18,
+    "llm_minutes": 654,
+    "llm_tokens": 55145278
+  },
+  "critic_blame": {
+    "both/narrow": 16,
+    "empty/broad": 4,
+    "empty/narrow": 5,
+    "gemma/broad": 45,
+    "gemma/narrow": 101,
+    "qwen/narrow": 54
+  },
+  "critic_blame_examples": {
+    "gemma/broad": [
+      "Name a fish. Answer with one word.",
+      "Name a one-word fish starting with C.",
+      "Name a one-word fish starting with S.",
+      "Name a one-word fish starting with W.",
+      "Name a one-word fish with exactly eight letters, starting with S.",
+      "Name an insect. Answer with one word.",
+      "Name a one-word insect starting with S.",
+      "Name a vegetable. Answer with one word.",
+      "Name a one-word dessert or sweet starting with P.",
+      "Name a one-word dessert or sweet ending in Y.",
+      "Name a savory dish. Answer with one word.",
+      "Name a one-word savory dish starting with B.",
+      "Name a one-word savory dish starting with C.",
+      "Name a one-word savory dish starting with L.",
+      "Name a one-word savory dish ending in N.",
+      "Name a cooking utensil. Answer with one word.",
+      "Name a one-word mechanical part ending in R.",
+      "Name a one-word shrub starting with J.",
+      "Name a one-word shrub starting with L.",
+      "Name a one-word shrub ending in E.",
+      "Name a fungus. Answer with one word.",
+      "Name a mineral. Answer with one word.",
+      "Name a one-word mineral starting with S.",
+      "Name an art technique or medium. Answer with one word.",
+      "Name a one-word art technique or medium ending in E.",
+      "Name a type of musical composition. Answer with one word.",
+      "Name a one-word type of musical composition starting with B.",
+      "Name a one-word type of musical composition starting with C.",
+      "Name a one-word type of musical composition starting with D.",
+      "Name a one-word type of musical composition starting with S.",
+      "Name a named move or maneuver in a sport or game. Answer with one word.",
+      "Name a one-word named move or maneuver in a sport or game starting with C.",
+      "Name a one-word named move or maneuver in a sport or game starting with S.",
+      "Name a one-word named move or maneuver in a sport or game ending in E.",
+      "Name a one-word named move or maneuver in a sport or game ending in K.",
+      "Name a one-word named move or maneuver in a sport or game with exactly six letters, starting with S.",
+      "Name a skilled trade or craftsperson. Answer with one word.",
+      "Name a one-word skilled trade or craftsperson starting with A.",
+      "Name a one-word skilled trade or craftsperson starting with B.",
+      "Name a one-word skilled trade or craftsperson starting with C.",
+      "Name a one-word skilled trade or craftsperson starting with D.",
+      "Name a one-word skilled trade or craftsperson starting with L.",
+      "Name a one-word skilled trade or craftsperson starting with P.",
+      "Name a one-word skilled trade or craftsperson starting with T.",
+      "Name a one-word skilled trade or craftsperson ending in Y."
+    ],
+    "gemma/narrow": [
+      "Name an ungulate. Answer with one word.",
+      "Name a cetacean. Answer with one word.",
+      "Name a psittacine bird. Answer with one word.",
+      "Name a saltwater fish. Answer with one word.",
+      "Name a cartilaginous fish. Answer with one word.",
+      "Name a livebearer fish. Answer with one word.",
+      "Name a lizard with a rattle. Answer with one word.",
+      "Name a wingless insect. Answer with one word.",
+      "Name a gastropod mollusk. Answer with one word.",
+      "Name a sessile crustacean. Answer with one word.",
+      "Name a decapod crustacean. Answer with one word.",
+      "Name a malacostracan crustacean. Answer with one word.",
+      "Name a berry that grows on a bush. Answer with one word.",
+      "Name a vegetable that grows underwater. Answer with one word.",
+      "Name a leafy green vegetable. Answer with one word.",
+      "Name a cruciferous vegetable. Answer with one word.",
+      "Name a semi-hard cheese. Answer with one word.",
+      "Name a syrupy dessert. Answer with one word.",
+      "Name a savory dish served cold. Answer with one word.",
+      "Name a spicy sauce. Answer with one word.",
+      "Name a sweet sauce. Answer with one word.",
+      "Name a driving hand tool. Answer with one word.",
+      "Name a blind fastener. Answer with one word.",
+      "Name a linear motion mechanical part. Answer with one word.",
+      "Name an engine valve component. Answer with one word.",
+      "Name a dental handpiece. Answer with one word.",
+      "Name a small container. Answer with one word.",
+      "Name a fast-growing tree. Answer with one word.",
+      "Name an ornamental tree. Answer with one word.",
+      "Name a fruit-bearing shrub. Answer with one word.",
+      "Name a citrus shrub. Answer with one word.",
+      "Name an aquatic grass. Answer with one word.",
+      "Name a sedge with triangular stem. Answer with one word.",
+      "Name an aquatic rush. Answer with one word.",
+      "Name an ancient emmer wheat relative. Answer with one word.",
+      "Name a fern with a woody trunk. Answer with one word.",
+      "Name a fern with unisexual fronds. Answer with one word.",
+      "Name an epiphytic fern. Answer with one word.",
+      "Name a giant fern. Answer with one word.",
+      "Name a horsetail fern. Answer with one word.",
+      "Name a climbing plant with fragrant flowers. Answer with one word.",
+      "Name a fragrant flower. Answer with one word.",
+      "Name a microscopic mold. Answer with one word.",
+      "Name a bracket fungus. Answer with one word.",
+      "Name a glacial depositional feature. Answer with one word.",
+      "Name a small body of water. Answer with one word.",
+      "Name a named wind. Answer with one word.",
+      "Name a calcareous soil. Answer with one word.",
+      "Name an alluvial deposit. Answer with one word.",
+      "Name a hydrological natural disaster. Answer with one word.",
+      "Name a soft mineral. Answer with one word.",
+      "Name a silicate mineral. Answer with one word.",
+      "Name a precious mineral. Answer with one word.",
+      "Name a precious gemstone. Answer with one word.",
+      "Name a semi-precious gemstone. Answer with one word.",
+      "Name a coarse-grained igneous rock. Answer with one word.",
+      "Name a lanthanide metallic element. Answer with one word.",
+      "Name a high-temperature superconductor alloy. Answer with one word.",
+      "Name a shape-memory alloy. Answer with one word.",
+      "Name a filler aggregate. Answer with one word.",
+      "Name a natural polymer. Answer with one word.",
+      "Name a fluorinated polymer. Answer with one word.",
+      "Name a thermoplastic polymer. Answer with one word.",
+      "Name a thermosetting resin. Answer with one word.",
+      "Name a membrane-bound organelle. Answer with one word.",
+      "Name a filamentous microorganism. Answer with one word.",
+      "Name a volatile organic compound. Answer with one word.",
+      "Name a noble gas compound. Answer with one word.",
+      "Name an organic solvent. Answer with one word.",
+      "Name a dense stellar remnant. Answer with one word.",
+      "Name an external supporting wall projection. Answer with one word.",
+      "Name a triangular upper section of a gable end. Answer with one word.",
+      "Name a traditional dwelling. Answer with one word.",
+      "Name a one-way street. Answer with one word.",
+      "Name a rotary-wing aircraft. Answer with one word.",
+      "Name a knitted outerwear. Answer with one word.",
+      "Name a headwear worn by royalty. Answer with one word.",
+      "Name a headwear with a wide brim. Answer with one word.",
+      "Name a soft felt hat. Answer with one word.",
+      "Name a formal headwear. Answer with one word.",
+      "Name an indoor footwear. Answer with one word.",
+      "Name a table-sized piece of furniture. Answer with one word.",
+      "Name a decorative piece of bedding. Answer with one word.",
+      "Name a luxury fabric. Answer with one word.",
+      "Name a membranophone drum. Answer with one word.",
+      "Name a fast dance. Answer with one word.",
+      "Name a classical dance. Answer with one word.",
+      "Name a short poetic form. Answer with one word.",
+      "Name a grammatical category of a noun. Answer with one word.",
+      "Name a grammatical marker. Answer with one word.",
+      "Name a type of clause. Answer with one word.",
+      "Name a contrapuntal musical form. Answer with one word.",
+      "Name a martial art focused on meditation. Answer with one word.",
+      "Name an olympic martial art. Answer with one word.",
+      "Name an equipment used to measure distance in archery. Answer with one word.",
+      "Name a maneuver in a race. Answer with one word.",
+      "Name an abstract board game. Answer with one word.",
+      "Name an offensive playing position. Answer with one word.",
+      "Name an educational toy. Answer with one word.",
+      "Name an allied health professional. Answer with one word.",
+      "Name a job in viticulture. Answer with one word."
+    ],
+    "both/narrow": [
+      "Name a blood-sucking insect. Answer with one word.",
+      "Name a vegetable with a spicy taste. Answer with one word.",
+      "Name a primitive fern ally. Answer with one word.",
+      "Name a sculpted rock. Answer with one word.",
+      "Name an ice feature. Answer with one word.",
+      "Name a refractory material. Answer with one word.",
+      "Name a natural aggregate. Answer with one word.",
+      "Name an additive-free polymer. Answer with one word.",
+      "Name an extremophilic microorganism. Answer with one word.",
+      "Name a metal band. Answer with one word.",
+      "Name a fictional story set in the future. Answer with one word.",
+      "Name a dance-based musical piece. Answer with one word.",
+      "Name a short lyrical composition. Answer with one word.",
+      "Name a card-based board game. Answer with one word.",
+      "Name a strategy board game. Answer with one word.",
+      "Name a musical instrument artist. Answer with one word."
+    ],
+    "empty/broad": [
+      "Name a one-word savory dish starting with P.",
+      "Name a one-word drink ending in A.",
+      "Name a one-word disease or medical condition with exactly six letters, starting with C.",
+      "Name a figure of speech. Answer with one word."
+    ],
+    "qwen/narrow": [
+      "Name a savory dish containing cheese. Answer with one word.",
+      "Name a carbonated soft drink. Answer with one word.",
+      "Name an optical instrument for magnification. Answer with one word.",
+      "Name a rotating mechanical part. Answer with one word.",
+      "Name a mechanical part that supports weight. Answer with one word.",
+      "Name a mechanical part that controls flow. Answer with one word.",
+      "Name a toothed mechanical part. Answer with one word.",
+      "Name a mechanical part that compresses. Answer with one word.",
+      "Name a fastening mechanical part. Answer with one word.",
+      "Name a tool for cutting grass. Answer with one word.",
+      "Name a farm tool for harvesting grain. Answer with one word.",
+      "Name a landform created by glacial erosion. Answer with one word.",
+      "Name a natural coastal water body. Answer with one word.",
+      "Name a saltwater body of water. Answer with one word.",
+      "Name a tidal waterway. Answer with one word.",
+      "Name a glass coating. Answer with one word.",
+      "Name a building material used for flooring. Answer with one word.",
+      "Name a pathogenic bacterium. Answer with one word.",
+      "Name a liquid metal. Answer with one word.",
+      "Name a common preservative. Answer with one word.",
+      "Name a star that has exploded. Answer with one word.",
+      "Name an astronomical object that emits radio waves. Answer with one word.",
+      "Name a gas giant planet. Answer with one word.",
+      "Name a red dwarf star. Answer with one word.",
+      "Name a vertical support element. Answer with one word.",
+      "Name an architectural element that allows passage. Answer with one word.",
+      "Name a structure built to hold water. Answer with one word.",
+      "Name a structure spanning a gap or obstacle. Answer with one word.",
+      "Name a structure supporting electrical transmission lines. Answer with one word.",
+      "Name an unfurnished storage space under the roof. Answer with one word.",
+      "Name a room dedicated to prayer or religious worship. Answer with one word.",
+      "Name a waterfront walkway. Answer with one word.",
+      "Name a civilian aircraft. Answer with one word.",
+      "Name a winter garment. Answer with one word.",
+      "Name a gemstone setting. Answer with one word.",
+      "Name a piece of furniture for storing clothes. Answer with one word.",
+      "Name a musical composition for orchestra. Answer with one word.",
+      "Name a net used to catch fish or crabs. Answer with one word.",
+      "Name a board game played with dice. Answer with one word.",
+      "Name a board game originating in Asia. Answer with one word.",
+      "Name a two-player board game. Answer with one word.",
+      "Name a racing board game. Answer with one word.",
+      "Name a hockey penalty box position. Answer with one word.",
+      "Name a scientist who studies space. Answer with one word.",
+      "Name a scientist who studies insects. Answer with one word.",
+      "Name a scientist who studies the earth. Answer with one word.",
+      "Name a scientist who studies earthquakes. Answer with one word.",
+      "Name a scientist who studies animals. Answer with one word.",
+      "Name a performing artist in a play. Answer with one word.",
+      "Name a performing artist who sings. Answer with one word.",
+      "Name a performing artist who tells stories. Answer with one word.",
+      "Name a person who hunts game for a living. Answer with one word.",
+      "Name a public official responsible for maintaining order. Answer with one word.",
+      "Name a religious teacher. Answer with one word."
+    ],
+    "empty/narrow": [
+      "Name a herb that is also a spice. Answer with one word.",
+      "Name an aircraft with a propeller. Answer with one word.",
+      "Name a passenger aircraft. Answer with one word.",
+      "Name a linguistic unit of meaning. Answer with one word.",
+      "Name a short musical composition. Answer with one word."
+    ]
+  },
+  "category_question_rejected_by_critic": [
+    [
+      "ANI.FSH",
+      "Name a fish. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "ANI.INS",
+      "Name an insect. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "FOD.DSH",
+      "Name a savory dish. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "FOD.VEG",
+      "Name a vegetable. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "TOL.KIT",
+      "Name a cooking utensil. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "PLT.FUN",
+      "Name a fungus. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "MAT.MIN",
+      "Name a mineral. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "ART.MUS",
+      "Name a type of musical composition. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "ART.RHT",
+      "Name a figure of speech. Answer with one word.",
+      "empty"
+    ],
+    [
+      "ART.TEC",
+      "Name an art technique or medium. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "SPT.MOV",
+      "Name a named move or maneuver in a sport or game. Answer with one word.",
+      "gemma"
+    ],
+    [
+      "OCC.TRD",
+      "Name a skilled trade or craftsperson. Answer with one word.",
+      "gemma"
+    ]
+  ],
+  "thin_leaves": [
+    [
+      "ANI.AMP",
+      1,
+      10
+    ],
+    [
+      "FOD.CHS",
+      4,
+      9
+    ],
+    [
+      "TOL.MED",
+      4,
+      11
+    ],
+    [
+      "PLT.FRN",
+      0,
+      10
+    ],
+    [
+      "PLT.FUN",
+      1,
+      10
+    ],
+    [
+      "ERT.CST",
+      3,
+      10
+    ],
+    [
+      "ERT.GLC",
+      2,
+      10
+    ],
+    [
+      "ERT.SED",
+      2,
+      10
+    ],
+    [
+      "MAT.ALY",
+      1,
+      10
+    ],
+    [
+      "MAT.PLY",
+      4,
+      13
+    ],
+    [
+      "SCI.AST",
+      1,
+      7
+    ],
+    [
+      "BLT.AIR",
+      4,
+      13
+    ],
+    [
+      "HOU.BED",
+      4,
+      10
+    ],
+    [
+      "HOU.FTW",
+      4,
+      14
+    ],
+    [
+      "HOU.JWL",
+      4,
+      10
+    ],
+    [
+      "ART.POE",
+      3,
+      10
+    ],
+    [
+      "ART.RHT",
+      1,
+      7
+    ],
+    [
+      "SPT.BRD",
+      1,
+      10
+    ],
+    [
+      "SPT.MAR",
+      4,
+      10
+    ],
+    [
+      "SPT.MOV",
+      2,
+      11
+    ],
+    [
+      "SPT.TOY",
+      4,
+      12
+    ],
+    [
+      "OCC.AGR",
+      4,
+      11
+    ],
+    [
+      "OCC.SCI",
+      4,
+      12
+    ]
+  ],
+  "controls_accepted": [
+    [
+      "ANI",
+      "Name a one-word fish starting with L.",
+      "lutfisk",
+      "round1_unanimous_accept"
+    ],
+    [
+      "FOD",
+      "Name a one-word dessert or sweet starting with C.",
+      "cuckoo",
+      "round1_unanimous_accept"
+    ],
+    [
+      "FOD",
+      "Name a one-word savory dish with exactly six letters, starting with B.",
+      "barbel",
+      "round2_tiebreak_accept"
+    ],
+    [
+      "TOL",
+      "Name a one-word hand tool starting with P.",
+      "pen",
+      "round1_unanimous_accept"
+    ],
+    [
+      "TOL",
+      "Name a one-word fastener ending in T.",
+      "ferret",
+      "round1_unanimous_accept"
+    ],
+    [
+      "TOL",
+      "Name a one-word mechanical part starting with P.",
+      "principal",
+      "round1_unanimous_accept"
+    ],
+    [
+      "ERT",
+      "Name a one-word landform starting with M.",
+      "mons",
+      "round1_unanimous_accept"
+    ],
+    [
+      "ERT",
+      "Name a one-word weather phenomenon starting with A.",
+      "anvil",
+      "round1_unanimous_accept"
+    ],
+    [
+      "MAT",
+      "Name a one-word building material ending in G.",
+      "coating",
+      "round1_unanimous_accept"
+    ],
+    [
+      "SCI",
+      "Name a one-word part of the human body starting with F.",
+      "fandango",
+      "round1_unanimous_accept"
+    ],
+    [
+      "SCI",
+      "Name a one-word chemical compound starting with F.",
+      "frost",
+      "round2_tiebreak_accept"
+    ],
+    [
+      "SCI",
+      "Name a one-word chemical compound starting with N.",
+      "nepheline",
+      "round1_unanimous_accept"
+    ],
+    [
+      "SCI",
+      "Name a cell structure found in plant cells. Answer with one word.",
+      "wall",
+      "round1_unanimous_accept"
+    ],
+    [
+      "BLT",
+      "Name a one-word room ending in M.",
+      "chum",
+      "round1_unanimous_accept"
+    ],
+    [
+      "SPT",
+      "Name a one-word sport ending in L.",
+      "scull",
+      "round1_unanimous_accept"
+    ],
+    [
+      "SPT",
+      "Name a toy that makes sound. Answer with one word.",
+      "poi",
+      "round1_unanimous_accept"
+    ],
+    [
+      "OCC",
+      "Name a creative or performing artist. Answer with one word.",
+      "counter",
+      "round2_tiebreak_accept"
+    ],
+    [
+      "OCC",
+      "Name a one-word job in farming, forestry or fishing ending in R.",
+      "clipper",
+      "round2_tiebreak_accept"
+    ]
+  ],
+  "empty_critic_reviews": [
+    "Name a one-word savory dish starting with P.",
+    "Name a one-word drink ending in A.",
+    "Name a herb that is also a spice. Answer with one word.",
+    "Name a one-word disease or medical condition with exactly six letters, starting with C.",
+    "Name an aircraft with a propeller. Answer with one word.",
+    "Name a passenger aircraft. Answer with one word.",
+    "Name a figure of speech. Answer with one word.",
+    "Name a linguistic unit of meaning. Answer with one word.",
+    "Name a short musical composition. Answer with one word."
+  ],
+  "mass_noun_wording_accepted": [
+    "Name a religious headwear. Answer with one word.",
+    "Name a footwear made of rubber. Answer with one word.",
+    "Name a bed linen made of cotton. Answer with one word."
+  ]
+}

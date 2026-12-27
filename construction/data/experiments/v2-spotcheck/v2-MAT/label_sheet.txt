@@ -1,0 +1,100 @@
+ 1. Name a building material that is a type of stone. Answer with one word.  ->  grindstone
+    senses: An abrasive wheel for sharpening, polishing, or grinding.; Synonym of starry flounder.
+ 2. Name a metallic ore. Answer with one word.  ->  wolframite
+    senses: A mineral that consists of a tungstate of iron and manganese; (Fe,Mn)WO₄; it is one of the
+ 3. Name a transition metal. Answer with one word.  ->  zinc
+    senses: A chemical element (symbol Zn) with an atomic number of 30, a blue-silvery metal that is s; An atom of this element.; A corrugated iron roof.; A zinc countertop.
+ 4. Name a radioactive metallic element. Answer with one word.  ->  roentgenium
+    senses: A transuranic chemical element (symbol Rg) with atomic number 111.; An atom of this element.
+ 5. Name a one-word building material ending in D.  ->  mud
+    senses: A mixture of water and soil or fine grained sediment.; A plaster-like mixture used to texture or smooth drywall.; Wet concrete as it is being mixed, delivered and poured.; Willfully abusive, even slanderous remarks or claims, notably between political opponents.
+ 6. Name a one-word metallic element ending in M.  ->  indium
+    senses: A chemical element (symbol In) with an atomic number of 49: a soft silvery-white metal.; A single atom of this element.
+ 7. Name a hard gemstone. Answer with one word.  ->  moissanite
+    senses: Crystalline silicon carbide with various crystalline polymorphs, either naturally-occurrin
+ 8. Name a metallic ore. Answer with one word.  ->  pyroxene
+    senses: Any of a group of crystalline minerals containing silicates of iron, magnesium and calcium
+ 9. Name a textile fiber. Answer with one word.  ->  angora
+    senses: A Turkish Angora cat.; A goat of a domesticated breed that produces mohair.; A rabbit belonging to the Angora rabbit breed, one of the oldest domestic breeds of rabbit; The hair of angora rabbits or angora goats, used to make textiles.
+10. Name a one-word type of rock ending in E.  ->  sandstone
+    senses: A sedimentary rock produced by the consolidation and compaction of sand, cemented with cla
+11. Name a gemstone. Answer with one word.  ->  coral
+    senses: Any of many species of marine invertebrates in the class Anthozoa, most of which build har; A hard substance made of the skeletons of these organisms.; A somewhat yellowish orange-pink color; the color of red coral (Corallium rubrum) of the M; The ovaries of a cooked lobster; so called from their color.
+12. Name a building material made of metal. Answer with one word.  ->  linoleum
+    senses: An inexpensive waterproof covering used especially for floors, made from solidified linsee
+13. Name a metallic element. Answer with one word.  ->  holmium
+    senses: A chemical element (symbol Ho) with atomic number 67: a soft and malleable silvery-white m; A single atom of this element.
+14. Name a protein-based textile fiber. Answer with one word.  ->  strand
+    senses: The shore or beach of the sea or ocean.; The shore or beach of a lake or river.; A small brook or rivulet.; A passage for water; gutter.
+15. Name a plant-based textile fiber. Answer with one word.  ->  qiviut
+    senses: The underwool of the Arctic muskox, used as a fibre.
+16. Name an alloy. Answer with one word.  ->  silver
+    senses: A lustrous, white, metallic element, atomic number 47, atomic weight 107.87, symbol Ag.; Coins made from silver or any similar white metal.; Cutlery and other eating utensils, whether silver or made from some other white metal.; Any items made from silver or any other white metal.
+17. Name a sedimentary rock. Answer with one word.  ->  chert
+    senses: Massive, usually dull-colored and opaque, quartzite, hornstone, impure chalcedony, or othe; A flint-like tool made from chert.
+18. Name a building material that is a type of stone. Answer with one word.  ->  shale
+    senses: A shell, scale or husk; a cod or pod.; A fine-grained sedimentary rock of a thin, laminated, and often friable, structure.; The shale oil and shale gas segment of the oil and gas industry.
+19. Name a recyclable plastic. Answer with one word.  ->  lid
+    senses: The top or cover of a container.; A cap or hat.; One ounce of cannabis.; A bodyboard or bodyboarder.
+20. Name a gemstone. Answer with one word.  ->  tourmaline
+    senses: A complex black or dark-coloured borosilicate mineral, compounded with various chemical el; A transparent gemstone cut from it.
+21. Name a magnetic alloy. Answer with one word.  ->  pinchbeck
+    senses: An alloy of copper and zinc once used as imitation gold for cheap jewelry.
+22. Name a building material that is a type of wood. Answer with one word.  ->  oak
+    senses: A deciduous tree with distinctive deeply lobed leaves, acorns, and notably strong wood, ty; The wood of the oak.; A rich brown color, like that of oak wood.; The flavor of oak.
+23. Name a synthetic textile fiber. Answer with one word.  ->  twill
+    senses: A pattern, characterised by diagonal ridges, created by the regular interlacing of threads; A cloth or portion of cloth woven in such a pattern.
+24. Name a gemstone. Answer with one word.  ->  carnelian
+    senses: A hard, reddish brown chalcedony used in jewelry.
+25. Name a one-word building material ending in G.  ->  coping
+    senses: The top layer of a brick wall, especially one that slopes in order to throw off water.; The process of managing taxing circumstances, expending effort to solve personal and inter; The process of clipping the beak or talons of a bird.
+26. Name a radioactive metallic element. Answer with one word.  ->  berkelium
+    senses: A transuranic chemical element (symbol Bk) with an atomic number of 97.; An atom of this element.
+27. Name a one-word type of rock starting with S.  ->  shingle
+    senses: A small, thin piece of building material, often with one end thicker than the other, for l; A rectangular piece of steel obtained by means of a shingling process involving hammering ; A small signboard designating a professional office; this may be both a physical signboard; A word-based n-gram.
+28. Name a fluorescent mineral. Answer with one word.  ->  barite
+    senses: A mineral, barium sulphate, with the chemical formula BaSO₄.
+29. Name a blue gemstone. Answer with one word.  ->  corundum
+    senses: An extremely hard mineral, a form of aluminum oxide with the chemical formula Al₂O₃, that 
+30. Name a metal used in coins. Answer with one word.  ->  aluminum
+    senses: American, Canadian, and Philippines standard spelling of aluminium.
+31. Name a one-word mineral starting with A.  ->  antimonite
+    senses: A grey mineral, antimony sulfide (Sb₂S₃) that is the main source of antimony; stibnite; Any of several oxyanions of antimony such as H₂SbO₃⁻; any salt containing this ion
+32. Name a blue gemstone. Answer with one word.  ->  benitoite
+    senses: A rare hard blue silicate mineral found in hydrothermally altered serpentinite.
+33. Name a building material that is a type of wood. Answer with one word.  ->  spillikin
+    senses: One of the straws (or small pieces of wood, ivory, etc.) used in the game of jackstraws or
+34. Name a blue gemstone. Answer with one word.  ->  tourmaline
+    senses: A complex black or dark-coloured borosilicate mineral, compounded with various chemical el; A transparent gemstone cut from it.
+35. Name a transparent mineral. Answer with one word.  ->  sphene
+    senses: titanite
+36. Name an igneous rock. Answer with one word.  ->  granite
+    senses: A group of igneous and plutonic rocks composed primarily of feldspar and quartz. Usually c; Toughness; the quality of having a thick skin or being rough.
+37. Name a one-word plastic or polymer ending in N.  ->  boron
+    senses: The chemical element (symbol B) with an atomic number of 5, which is a metalloid found in ; An atom of this element.
+38. Name a hard gemstone. Answer with one word.  ->  garnet
+    senses: A hard transparent mineral that is often used as gemstones and abrasives.; A dark red color, like that of the gemstone.; A tackle for hoisting cargo in or out of a vessel.
+39. Name a transparent mineral. Answer with one word.  ->  gadolinite
+    senses: A dark, vitreous mineral that is a complex mixture of silicates of cerium, lanthanum, neod
+40. Name a recyclable plastic. Answer with one word.  ->  thermoplastic
+    senses: A plastic with this property.
+41. Name a green gemstone. Answer with one word.  ->  chrysoprase
+    senses: A variety of light-green translucent quartz.
+42. Name a one-word mineral ending in E.  ->  chlorite
+    senses: A dark green mineral resembling serpentine, being a mixed silicate of magnesium, iron and ; Any salt of chlorous acid.
+43. Name a fluorescent mineral. Answer with one word.  ->  carnelian
+    senses: A hard, reddish brown chalcedony used in jewelry.
+44. Name an organic gemstone. Answer with one word.  ->  amber
+    senses: A hard, generally yellow to brown translucent or transparent fossil resin from extinct con; A yellow-orange colour.; The intermediate light in a set of three traffic lights, which when illuminated indicates ; The stop codon (nucleotide triplet) "UAG", or a mutant which has this stop codon at a prem
+45. Name an acrylic polymer. Answer with one word.  ->  acrylate
+    senses: Any salt or ester of acrylic acid.
+46. Name a one-word building material starting with S.  ->  staff
+    senses: A long, straight, thick wooden rod or stick, especially one used to assist in walking.; A series of horizontal lines on which musical notes are written; a stave.; People employed by a business or other organisation.; A mixture of plaster and fibre used as a temporary exterior wall covering.
+47. Name a building material. Answer with one word.  ->  coign
+    senses: A projecting corner or angle; a cornerstone.; The keystone of an arch.; A wedge used in typesetting.; A a corner of a crystal formed by the intersection of three or more faces at a point (in c
+48. Name a one-word type of rock ending in E.  ->  caliche
+    senses: A crude form of sodium nitrate from South America; used as a fertilizer.; A layer of hard clay subsoil or sedimentary rock; hardpan.
+49. Name a radioactive metallic element. Answer with one word.  ->  nihonium
+    senses: The synthetic transactinide chemical element with atomic number 113.; An atom of this element.
+50. Name a one-word plastic or polymer starting with A.  ->  azide
+    senses: the univalent N₃ radical or functional group or any ester containing this group; the N₃⁻ anion or any salt containing this anion (^-N=\overset{+}N=N^-)

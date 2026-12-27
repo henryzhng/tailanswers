@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "HOU.TAB.property.small-dish-for-serving-sauces-or-dips.p0",
+"answer": "cruet"
+},
+{
+"n": 2,
+"question_id": "HOU.HED.property.protective-helmet.p0",
+"answer": "casque"
+},
+{
+"n": 3,
+"question_id": "HOU.FUR.combo.t.p0",
+"answer": "closet"
+},
+{
+"n": 4,
+"question_id": "HOU.GAR.property.sleeveless-upper-garment.p0",
+"answer": "cape"
+},
+{
+"n": 5,
+"question_id": "HOU.FAB.combo.g.p0",
+"answer": "rag"
+},
+{
+"n": 6,
+"question_id": "HOU.JWL.letter.s.p0",
+"answer": "strand"
+},
+{
+"n": 7,
+"question_id": "HOU.FUR.property.piece-of-furniture-with-a-hinged-lid.p0",
+"answer": "credenza"
+},
+{
+"n": 8,
+"question_id": "HOU.HED.category.p0",
+"answer": "pileus"
+},
+{
+"n": 9,
+"question_id": "HOU.FAB.letter.h.p0",
+"answer": "hammock"
+},
+{
+"n": 10,
+"question_id": "HOU.FUR.combo.d.p0",
+"answer": "daybed"
+},
+{
+"n": 11,
+"question_id": "HOU.FUR.letter.s.p0",
+"answer": "stool"
+},
+{
+"n": 12,
+"question_id": "HOU.GAR.letter.u.p0",
+"answer": "underpants"
+},
+{
+"n": 13,
+"question_id": "HOU.BED.category.household-linen-used-for-drying.p0",
+"answer": "bundle"
+},
+{
+"n": 14,
+"question_id": "HOU.TAB.letter.c.p0",
+"answer": "coffeebean"
+},
+{
+"n": 15,
+"question_id": "HOU.HED.property.brimmed-hat.p0",
+"answer": "wool"
+},
+{
+"n": 16,
+"question_id": "HOU.FUR.property.piece-of-furniture-with-drawers.p0",
+"answer": "table"
+},
+{
+"n": 17,
+"question_id": "HOU.GAR.combo.e.p0",
+"answer": "tube"
+},
+{
+"n": 18,
+"question_id": "HOU.FTW.property.shoe-for-water.p0",
+"answer": "oxford"
+},
+{
+"n": 19,
+"question_id": "HOU.FAB.property.woven-cotton-fabric.p0",
+"answer": "drill"
+},
+{
+"n": 20,
+"question_id": "HOU.JWL.category.piece-of-jewelry-worn-as-a-piercing.p0",
+"answer": "bracelet"
+},
+{
+"n": 21,
+"question_id": "HOU.FUR.property.piece-of-furniture-with-drawers.p0",
+"answer": "rack"
+},
+{
+"n": 22,
+"question_id": "HOU.FUR.property.piece-of-furniture-for-sitting.p0",
+"answer": "perch"
+},
+{
+"n": 23,
+"question_id": "HOU.HED.letter.c.p0",
+"answer": "circlet"
+},
+{
+"n": 24,
+"question_id": "HOU.FAB.letter.s.p0",
+"answer": "sarcenet"
+},
+{
+"n": 25,
+"question_id": "HOU.HED.property.brimmed-hat.p0",
+"answer": "flatcap"
+},
+{
+"n": 26,
+"question_id": "HOU.BED.property.piece-of-bedding-used-for-warmth.p0",
+"answer": "doily"
+},
+{
+"n": 27,
+"question_id": "HOU.HED.category.religious-headwear.p0",
+"answer": "kufi"
+},
+{
+"n": 28,
+"question_id": "HOU.GAR.letter.l.p0",
+"answer": "lycra"
+},
+{
+"n": 29,
+"question_id": "HOU.GAR.property.one-piece-garment.p0",
+"answer": "aba"
+},
+{
+"n": 30,
+"question_id": "HOU.HED.property.protective-helmet.p0",
+"answer": "climb"
+},
+{
+"n": 31,
+"question_id": "HOU.TAB.property.stemmed-drinking-vessel.p0",
+"answer": "skyphos"
+},
+{
+"n": 32,
+"question_id": "HOU.FAB.category.natural-fiber-fabric.p0",
+"answer": "alpaca"
+},
+{
+"n": 33,
+"question_id": "HOU.JWL.category.piece-of-jewelry-worn-as-a-piercing.p0",
+"answer": "belly"
+},
+{
+"n": 34,
+"question_id": "HOU.GAR.letter.m.p0",
+"answer": "mitt"
+},
+{
+"n": 35,
+"question_id": "HOU.JWL.letter.s.p0",
+"answer": "surplice"
+},
+{
+"n": 36,
+"question_id": "HOU.FAB.property.wool-fabric.p0",
+"answer": "grosgrain"
+},
+{
+"n": 37,
+"question_id": "HOU.FAB.combo.g.p0",
+"answer": "broguing"
+},
+{
+"n": 38,
+"question_id": "HOU.GAR.letter.t.p0",
+"answer": "trews"
+},
+{
+"n": 39,
+"question_id": "HOU.BED.category.p0",
+"answer": "bedroll"
+},
+{
+"n": 40,
+"question_id": "HOU.FAB.category.p0",
+"answer": "gazar"
+},
+{
+"n": 41,
+"question_id": "HOU.GAR.property.sleeveless-upper-garment.p0",
+"answer": "tube"
+},
+{
+"n": 42,
+"question_id": "HOU.TAB.category.glassware-for-spirits.p0",
+"answer": "whiskey"
+},
+{
+"n": 43,
+"question_id": "HOU.GAR.category.p0",
+"answer": "sandals"
+},
+{
+"n": 44,
+"question_id": "HOU.FAB.category.p0",
+"answer": "voile"
+},
+{
+"n": 45,
+"question_id": "HOU.HED.category.religious-headwear.p0",
+"answer": "maniple"
+},
+{
+"n": 46,
+"question_id": "HOU.FAB.category.p0",
+"answer": "lampas"
+},
+{
+"n": 47,
+"question_id": "HOU.BED.category.p0",
+"answer": "hammock"
+},
+{
+"n": 48,
+"question_id": "HOU.FAB.letter.m.p0",
+"answer": "meshwork"
+},
+{
+"n": 49,
+"question_id": "HOU.FUR.letter.c.p0",
+"answer": "couch"
+},
+{
+"n": 50,
+"question_id": "HOU.FAB.letter.f.p0",
+"answer": "faille"
+}
+]

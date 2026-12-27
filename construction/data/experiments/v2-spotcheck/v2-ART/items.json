@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "ART.TEC.category.painting-medium.p0",
+"answer": "acrylic"
+},
+{
+"n": 2,
+"question_id": "ART.LNG.letter.s.p0",
+"answer": "singular"
+},
+{
+"n": 3,
+"question_id": "ART.DNC.property.american-dance.p0",
+"answer": "waltz"
+},
+{
+"n": 4,
+"question_id": "ART.DNC.property.partner-dance.p0",
+"answer": "chacha"
+},
+{
+"n": 5,
+"question_id": "ART.LNG.letter.l.p0",
+"answer": "label"
+},
+{
+"n": 6,
+"question_id": "ART.POE.property.poetic-form-with-a-refrain.p0",
+"answer": "elegy"
+},
+{
+"n": 7,
+"question_id": "ART.POE.category.p0",
+"answer": "odes"
+},
+{
+"n": 8,
+"question_id": "ART.INS.property.musical-instrument-from-asia.p0",
+"answer": "suona"
+},
+{
+"n": 9,
+"question_id": "ART.LNG.letter.t.p0",
+"answer": "teleology"
+},
+{
+"n": 10,
+"question_id": "ART.LNG.letter.r.p0",
+"answer": "rounding"
+},
+{
+"n": 11,
+"question_id": "ART.DNC.combo.e.p0",
+"answer": "prance"
+},
+{
+"n": 12,
+"question_id": "ART.MUS.combo.e.p0",
+"answer": "recitative"
+},
+{
+"n": 13,
+"question_id": "ART.TEC.property.art-technique-involving-layering.p0",
+"answer": "mezzotint"
+},
+{
+"n": 14,
+"question_id": "ART.LNG.property.linguistic-term-for-a-vowel-sound.p0",
+"answer": "open"
+},
+{
+"n": 15,
+"question_id": "ART.LIT.category.p0",
+"answer": "fabliau"
+},
+{
+"n": 16,
+"question_id": "ART.LIT.category.non-fiction-literary-genre.p0",
+"answer": "diary"
+},
+{
+"n": 17,
+"question_id": "ART.POE.property.poetic-form-consisting-of-three-lines.p0",
+"answer": "epithalamium"
+},
+{
+"n": 18,
+"question_id": "ART.LNG.property.linguistic-term-for-a-vowel-sound.p0",
+"answer": "back"
+},
+{
+"n": 19,
+"question_id": "ART.POE.category.narrative-poetic-form.p0",
+"answer": "clerihew"
+},
+{
+"n": 20,
+"question_id": "ART.LNG.category.p0",
+"answer": "uvular"
+},
+{
+"n": 21,
+"question_id": "ART.INS.category.woodwind-instrument-with-reeds.p0",
+"answer": "heckelphone"
+},
+{
+"n": 22,
+"question_id": "ART.TEC.property.art-technique-involving-layering.p0",
+"answer": "gouache"
+},
+{
+"n": 23,
+"question_id": "ART.MUS.category.multi-movement-orchestral-work.p0",
+"answer": "divertimento"
+},
+{
+"n": 24,
+"question_id": "ART.TEC.category.printing-technique.p0",
+"answer": "photogravure"
+},
+{
+"n": 25,
+"question_id": "ART.INS.letter.t.p0",
+"answer": "theremin"
+},
+{
+"n": 26,
+"question_id": "ART.DNC.category.latin-dance.p0",
+"answer": "bolero"
+},
+{
+"n": 27,
+"question_id": "ART.TEC.category.painting-medium.p0",
+"answer": "casein"
+},
+{
+"n": 28,
+"question_id": "ART.LIT.category.literary-genre-of-imaginative-fiction.p0",
+"answer": "fables"
+},
+{
+"n": 29,
+"question_id": "ART.INS.letter.t.p0",
+"answer": "tympan"
+},
+{
+"n": 30,
+"question_id": "ART.LNG.letter.l.p0",
+"answer": "loss"
+},
+{
+"n": 31,
+"question_id": "ART.DNC.property.dance-from-spain.p0",
+"answer": "twist"
+},
+{
+"n": 32,
+"question_id": "ART.DNC.combo.a.p0",
+"answer": "rhumba"
+},
+{
+"n": 33,
+"question_id": "ART.LNG.combo.r.p0",
+"answer": "jawbreaker"
+},
+{
+"n": 34,
+"question_id": "ART.INS.property.string-instrument-played-with-a-bow.p0",
+"answer": "gamba"
+},
+{
+"n": 35,
+"question_id": "ART.DNC.property.american-dance.p0",
+"answer": "tango"
+},
+{
+"n": 36,
+"question_id": "ART.INS.category.p0",
+"answer": "lute"
+},
+{
+"n": 37,
+"question_id": "ART.INS.property.string-instrument-played-with-a-bow.p0",
+"answer": "membranophone"
+},
+{
+"n": 38,
+"question_id": "ART.TEC.category.painting-medium.p0",
+"answer": "fingerpaint"
+},
+{
+"n": 39,
+"question_id": "ART.INS.property.string-instrument-played-with-a-bow.p0",
+"answer": "nyckelharpa"
+},
+{
+"n": 40,
+"question_id": "ART.LNG.combo.m.p0",
+"answer": "paronym"
+},
+{
+"n": 41,
+"question_id": "ART.INS.property.string-instrument-plucked-with-fingers.p0",
+"answer": "lute"
+},
+{
+"n": 42,
+"question_id": "ART.LNG.letter.r.p0",
+"answer": "rhythm"
+},
+{
+"n": 43,
+"question_id": "ART.INS.property.musical-instrument-from-asia.p0",
+"answer": "guzheng"
+},
+{
+"n": 44,
+"question_id": "ART.LNG.combo.m.p0",
+"answer": "metonym"
+},
+{
+"n": 45,
+"question_id": "ART.TEC.category.printing-technique.p0",
+"answer": "xylography"
+},
+{
+"n": 46,
+"question_id": "ART.INS.property.percussion-instrument-made-of-metal.p0",
+"answer": "zill"
+},
+{
+"n": 47,
+"question_id": "ART.INS.letter.c.p0",
+"answer": "concertina"
+},
+{
+"n": 48,
+"question_id": "ART.MUS.letter.p.p0",
+"answer": "plainsong"
+},
+{
+"n": 49,
+"question_id": "ART.RHT.category.figure-of-speech-involving-the-repetitio.p0",
+"answer": "reduplication"
+},
+{
+"n": 50,
+"question_id": "ART.INS.property.string-instrument-played-with-a-bow.p0",
+"answer": "violin"
+}
+]

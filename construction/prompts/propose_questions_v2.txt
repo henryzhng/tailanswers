@@ -1,0 +1,24 @@
+You are helping build a set of English quiz questions whose answers are single common nouns.
+
+Category: $leaf_name
+Category noun: $question_noun
+Definition: $definition
+Not included: $exclusions
+
+Propose $n noun phrases that narrow this category, each usable in the question "Name a/an <noun phrase>. Answer with one word." Use two kinds:
+- "property": the category noun plus one property, e.g. "nocturnal mammal", "venomous snake", "fruit that grows on a vine".
+- "subgroup": a well-defined subgroup of the category, e.g. "bird of prey", "citrus fruit".
+
+Players see only the question. They never see the category, definition or notes above, and their answers are judged against the question as written. So every noun phrase must meet all of these:
+- Self-contained: every answer a knowledgeable person would accept for the question as written belongs to the category and is not ruled out by "Not included". Keep the category noun, or use a subgroup that is a kind of it; never swap it for a broader word (for the category noun "musical instrument", write "musical instrument played with a bow", not "instrument played with a bow").
+- No notes: the question needs no explanation, parenthesis or rule about what counts. If people could reasonably disagree about whether common answers count, choose a different phrase.
+- A defining property: it holds for an answer by definition or typically, not just for some individual items or versions ("wooden toy" or "leather shoe" fail: most kinds of toy or shoe come in several materials).
+- Narrowing: the property rules out a substantial part of the category; avoid properties that nearly every member has ("animal with a head").
+- At least 15 different correct one-word answers exist, including both familiar and less familiar ones.
+- Whether a word qualifies is a matter of fact an expert could check, not opinion or degree ("large", "beautiful", "popular" are not allowed).
+- It does not ask for rare, unusual, obscure or uncommon things, and does not mention letters or spelling.
+- It differs in substance from the other phrases, not just in wording.
+- It is natural, plain English: a singular noun phrase without "a" or "an".
+
+Respond with a JSON object:
+{"questions": [{"noun_phrase": "...", "kind": "property" or "subgroup", "example_answers": ["...", "...", "..."]}]}

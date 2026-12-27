@@ -1,0 +1,7 @@
+Question: $question
+
+List distinct correct answers to this question. Every answer must be a single English word with no spaces or hyphens, and an established common noun: not a proper name, brand or abbreviation. Every answer must satisfy every requirement in the question, including any letter or length requirement.
+
+$strategy
+
+Give at most $max_answers answers, with no repeats. Respond with a JSON object: {"answers": ["...", "..."]}

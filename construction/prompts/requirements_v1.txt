@@ -1,0 +1,8 @@
+A quiz asks for one English word naming a kind of $noun_phrase.
+
+List the separate requirements a thing must meet to count as $article $noun_phrase.
+- Give one requirement for the kind of thing (the head noun) and one for each modifier or qualifying phrase.
+- Write each as a short, checkable statement starting with "It", spelling out in plain words what the modifier means.
+- Do not add requirements the wording does not state, and do not narrow the meaning beyond ordinary usage.
+
+Respond with a JSON object: {"requirements": ["It ...", "It ..."]}

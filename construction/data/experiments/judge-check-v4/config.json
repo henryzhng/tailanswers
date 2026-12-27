@@ -1,0 +1,31 @@
+{
+  "exp": "judge-check-v4",
+  "seed": 20261212,
+  "source_run": "dryq-v0.3",
+  "taxonomy": "taxonomy_v0.3.1.json",
+  "per_domain": {
+    "broad": 6,
+    "narrow": 6
+  },
+  "domains": [
+    "ANI",
+    "FOD",
+    "TOL",
+    "ERT",
+    "OCC"
+  ],
+  "n_questions": 60,
+  "n_items": 2296,
+  "n_controls": 116,
+  "preregistered": {
+    "labelling_sample": {
+      "disagree": 80,
+      "agree_accept": 35,
+      "agree_reject": 35,
+      "seed": 20261212
+    },
+    "labels": "blind to verdicts; question text, word, senses; contract rules R1-R3 (R2 either common reading)",
+    "adoption_rule": "adopt F2-v4 if weighted FA <= FA(F2-v3) + 3 pp and weighted recall >= recall(F2-v3) - 3 pp",
+    "fallback": "v3-style requirements: leaf definition as clarifier for broad questions, no partition notes"
+  }
+}

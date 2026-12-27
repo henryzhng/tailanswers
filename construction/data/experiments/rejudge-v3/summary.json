@@ -1,0 +1,62 @@
+{
+  "policy": "decomposed3_evidence pair; disagreements -> decomposed3_evidence_think (qwen vote)",
+  "answers": 13994,
+  "controls": 668,
+  "transitions_answers": {
+    "accept->accept": 7325,
+    "accept->reject": 669,
+    "accept->unresolved": 98,
+    "reject->accept": 341,
+    "reject->reject": 4408,
+    "reject->unresolved": 26,
+    "unresolved->accept": 196,
+    "unresolved->reject": 248,
+    "unresolved->unresolved": 15
+  },
+  "transitions_controls": {
+    "accept->accept": 3,
+    "reject->accept": 2,
+    "reject->reject": 663
+  },
+  "controls_accepted_v3": 5,
+  "controls_accepted_production": 3,
+  "per_domain": {
+    "v1-ANI": {
+      "answers": 4020,
+      "accepted_production": 2841,
+      "accepted_v3": 2729,
+      "unresolved_production": 59,
+      "unresolved_v3": 27,
+      "escalated_v3": 215,
+      "questions_passing_production": 89,
+      "questions_passing_v3": 88,
+      "questions_lost": 1,
+      "questions_gained": 0
+    },
+    "v1-FOD": {
+      "answers": 4065,
+      "accepted_production": 2432,
+      "accepted_v3": 2296,
+      "unresolved_production": 115,
+      "unresolved_v3": 38,
+      "escalated_v3": 384,
+      "questions_passing_production": 86,
+      "questions_passing_v3": 81,
+      "questions_lost": 5,
+      "questions_gained": 0
+    },
+    "v1-TOL": {
+      "answers": 5241,
+      "accepted_production": 2819,
+      "accepted_v3": 2837,
+      "unresolved_production": 285,
+      "unresolved_v3": 74,
+      "escalated_v3": 792,
+      "questions_passing_production": 94,
+      "questions_passing_v3": 91,
+      "questions_lost": 6,
+      "questions_gained": 3
+    }
+  },
+  "missing_round1": 0
+}

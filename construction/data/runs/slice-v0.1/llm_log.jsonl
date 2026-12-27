@@ -1,0 +1,4 @@
+{"time": "2026-12-08T19:17:43", "stage": "critic", "model": "Qwen/Qwen3.8-27B-FP8", "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81", "requests": 149, "prompt_tokens": 41147, "completion_tokens": 7901, "wall_seconds": 103.6}
+{"time": "2026-12-08T19:19:26", "stage": "critic", "model": "google/gemma-4-31B-it-qat-w4a16-ct", "revision": "52f3f65bc7a02d555763bc923bd1d9094898219d", "requests": 149, "prompt_tokens": 41863, "completion_tokens": 8319, "wall_seconds": 103.9}
+{"time": "2026-12-08T19:21:57", "stage": "explore_answers", "model": "Qwen/Qwen3.8-27B-FP8", "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81", "requests": 327, "prompt_tokens": 42783, "completion_tokens": 44955, "wall_seconds": 150.6}
+{"time": "2026-12-08T19:23:48", "stage": "explore_answers", "model": "google/gemma-4-31B-it-qat-w4a16-ct", "revision": "52f3f65bc7a02d555763bc923bd1d9094898219d", "requests": 327, "prompt_tokens": 42492, "completion_tokens": 21386, "wall_seconds": 110.9}

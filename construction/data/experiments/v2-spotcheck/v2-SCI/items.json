@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "SCI.GEO.property.closed-geometric-shape.p0",
+"answer": "spheroid"
+},
+{
+"n": 2,
+"question_id": "SCI.UNT.letter.d.p0",
+"answer": "decalitres"
+},
+{
+"n": 3,
+"question_id": "SCI.CEL.property.cell-structure-found-in-the-nucleus.p0",
+"answer": "nit"
+},
+{
+"n": 4,
+"question_id": "SCI.CEL.property.cell-structure-found-in-plant-cells.p0",
+"answer": "cytoplasm"
+},
+{
+"n": 5,
+"question_id": "SCI.GEO.category.p0",
+"answer": "salient"
+},
+{
+"n": 6,
+"question_id": "SCI.CHM.category.p0",
+"answer": "cholinesterase"
+},
+{
+"n": 7,
+"question_id": "SCI.DIS.letter.r.p0",
+"answer": "ruptures"
+},
+{
+"n": 8,
+"question_id": "SCI.UNT.letter.g.p0",
+"answer": "gigaliter"
+},
+{
+"n": 9,
+"question_id": "SCI.UNT.category.p0",
+"answer": "standard"
+},
+{
+"n": 10,
+"question_id": "SCI.MIC.category.p0",
+"answer": "tardigrade"
+},
+{
+"n": 11,
+"question_id": "SCI.DIS.letter.d.p0",
+"answer": "dyscalcemia"
+},
+{
+"n": 12,
+"question_id": "SCI.GEO.property.curved-two-dimensional-shape.p0",
+"answer": "cycloid"
+},
+{
+"n": 13,
+"question_id": "SCI.MIC.combo.m.p0",
+"answer": "piroplasm"
+},
+{
+"n": 14,
+"question_id": "SCI.DIS.property.digestive-disease.p0",
+"answer": "dyspepsia"
+},
+{
+"n": 15,
+"question_id": "SCI.DIS.category.genetic-disease.p0",
+"answer": "hepatocarcinoma"
+},
+{
+"n": 16,
+"question_id": "SCI.CHM.letter.d.p0",
+"answer": "deuterium"
+},
+{
+"n": 17,
+"question_id": "SCI.ANA.property.part-of-the-human-eye.p0",
+"answer": "sclera"
+},
+{
+"n": 18,
+"question_id": "SCI.GEO.property.curved-two-dimensional-shape.p0",
+"answer": "annulus"
+},
+{
+"n": 19,
+"question_id": "SCI.GEO.category.convex-polygon.p0",
+"answer": "icosagon"
+},
+{
+"n": 20,
+"question_id": "SCI.ANA.letter.t.p0",
+"answer": "thumb"
+},
+{
+"n": 21,
+"question_id": "SCI.MIC.property.photosynthetic-microorganism.p0",
+"answer": "diatom"
+},
+{
+"n": 22,
+"question_id": "SCI.GEO.property.polygon-with-five-sides.p0",
+"answer": "pentagon"
+},
+{
+"n": 23,
+"question_id": "SCI.DIS.category.bacterial-infection.p0",
+"answer": "rickettsiosis"
+},
+{
+"n": 24,
+"question_id": "SCI.ANA.letter.t.p0",
+"answer": "twat"
+},
+{
+"n": 25,
+"question_id": "SCI.GEO.category.p0",
+"answer": "decagon"
+},
+{
+"n": 26,
+"question_id": "SCI.ANA.category.bone-of-the-foot.p0",
+"answer": "cuboid"
+},
+{
+"n": 27,
+"question_id": "SCI.MIC.category.p0",
+"answer": "campylobacter"
+},
+{
+"n": 28,
+"question_id": "SCI.UNT.letter.t.p0",
+"answer": "tughrik"
+},
+{
+"n": 29,
+"question_id": "SCI.DIS.letter.h.p0",
+"answer": "hypokalemia"
+},
+{
+"n": 30,
+"question_id": "SCI.CEL.property.cell-structure-found-in-plant-cells.p0",
+"answer": "nucleolus"
+},
+{
+"n": 31,
+"question_id": "SCI.ANA.category.p0",
+"answer": "thorax"
+},
+{
+"n": 32,
+"question_id": "SCI.DIS.letter.h.p0",
+"answer": "hypermetabolism"
+},
+{
+"n": 33,
+"question_id": "SCI.GEO.category.three-dimensional-geometric-shape.p0",
+"answer": "pentagon"
+},
+{
+"n": 34,
+"question_id": "SCI.DIS.letter.h.p0",
+"answer": "hoarseness"
+},
+{
+"n": 35,
+"question_id": "SCI.UNT.letter.n.p0",
+"answer": "nephelometer"
+},
+{
+"n": 36,
+"question_id": "SCI.DIS.letter.t.p0",
+"answer": "toxoplasmosis"
+},
+{
+"n": 37,
+"question_id": "SCI.UNT.category.p0",
+"answer": "nautical"
+},
+{
+"n": 38,
+"question_id": "SCI.DIS.letter.r.p0",
+"answer": "rehabilitation"
+},
+{
+"n": 39,
+"question_id": "SCI.UNT.letter.n.p0",
+"answer": "nybble"
+},
+{
+"n": 40,
+"question_id": "SCI.GEO.category.convex-polygon.p0",
+"answer": "tetracontagon"
+},
+{
+"n": 41,
+"question_id": "SCI.DIS.letter.p.p0",
+"answer": "psoriasis"
+},
+{
+"n": 42,
+"question_id": "SCI.ANA.letter.d.p0",
+"answer": "dermatome"
+},
+{
+"n": 43,
+"question_id": "SCI.DIS.category.p0",
+"answer": "dysphagia"
+},
+{
+"n": 44,
+"question_id": "SCI.DIS.letter.g.p0",
+"answer": "galactorrhea"
+},
+{
+"n": 45,
+"question_id": "SCI.UNT.property.unit-of-measurement-for-electric-current.p0",
+"answer": "vara"
+},
+{
+"n": 46,
+"question_id": "SCI.CHM.letter.t.p0",
+"answer": "tantalum"
+},
+{
+"n": 47,
+"question_id": "SCI.CHM.letter.n.p0",
+"answer": "neodymium"
+},
+{
+"n": 48,
+"question_id": "SCI.MIC.letter.b.p0",
+"answer": "borrelia"
+},
+{
+"n": 49,
+"question_id": "SCI.CEL.property.cell-structure-found-in-plant-cells.p0",
+"answer": "lysosome"
+},
+{
+"n": 50,
+"question_id": "SCI.GEO.letter.t.p0",
+"answer": "trigon"
+}
+]

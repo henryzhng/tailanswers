@@ -1,0 +1,10 @@
+{
+ "broad_r1_accept": 4594,
+ "broad_r1_reject": 1354,
+ "r2_unresolved": 423,
+ "r2_accept": 195,
+ "control": 523,
+ "r2_reject": 639,
+ "narrow_r1_accept": 2766,
+ "narrow_r1_reject": 1794
+}

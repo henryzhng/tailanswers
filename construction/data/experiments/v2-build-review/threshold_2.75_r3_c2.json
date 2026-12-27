@@ -1,0 +1,455 @@
+{
+  "tail_old": 3.0,
+  "new_gates": {
+    "tail_zipf": 2.75,
+    "min_rare": 3,
+    "min_common": 2
+  },
+  "new_accepted_with_exactly_min_rare": 54,
+  "accepted_old": 877,
+  "accepted_new": 864,
+  "gained": 13,
+  "lost": 26,
+  "lost_reasons": {
+    "too_few_rare": 26
+  },
+  "by_domain": {
+    "ANI": [
+      93,
+      92
+    ],
+    "FOD": [
+      81,
+      82
+    ],
+    "TOL": [
+      82,
+      79
+    ],
+    "PLT": [
+      76,
+      78
+    ],
+    "ERT": [
+      55,
+      50
+    ],
+    "MAT": [
+      50,
+      52
+    ],
+    "SCI": [
+      95,
+      101
+    ],
+    "BLT": [
+      90,
+      85
+    ],
+    "HOU": [
+      73,
+      70
+    ],
+    "ART": [
+      62,
+      61
+    ],
+    "SPT": [
+      49,
+      43
+    ],
+    "OCC": [
+      71,
+      71
+    ]
+  },
+  "by_family_lost": {
+    "letter": 6,
+    "property": 9,
+    "category": 7,
+    "combo": 4
+  },
+  "by_family_gained": {
+    "property": 2,
+    "category": 3,
+    "combo": 4,
+    "letter": 4
+  },
+  "leaves_old": {
+    "at_quota": 21,
+    "zero": 1,
+    "median": 8.0
+  },
+  "leaves_new": {
+    "at_quota": 22,
+    "zero": 0,
+    "median": 8.0
+  },
+  "default_rare_share_median_old": 0.45993589743589747,
+  "default_rare_share_median_new": 0.36363636363636365,
+  "gained_examples": [
+    "Name a deep sea fish. Answer with one word.",
+    "Name a frozen dessert. Answer with one word.",
+    "Name a fern. Answer with one word.",
+    "Name a one-word flower with exactly nine letters, starting with C.",
+    "Name a one-word mineral starting with O.",
+    "Name a one-word mineral with exactly eight letters, starting with S.",
+    "Name a one-word part of the human body starting with U.",
+    "Name a one-word microorganism ending in A.",
+    "Name a one-word chemical compound starting with K.",
+    "Name a one-word chemical compound starting with T.",
+    "Name a bone in the human hand. Answer with one word.",
+    "Name an amino acid chemical compound. Answer with one word.",
+    "Name a one-word kind of scientist ending in R."
+  ],
+  "lost_examples": [
+    "Name a one-word insect starting with M.",
+    "Name a one-word crustacean starting with C.",
+    "Name a striking hand tool. Answer with one word.",
+    "Name a cooking utensil for baking. Answer with one word.",
+    "Name a garden tool for watering. Answer with one word.",
+    "Name a one-word landform starting with A.",
+    "Name a one-word natural disaster ending in E.",
+    "Name a landform that is an island. Answer with one word.",
+    "Name a coastal inlet. Answer with one word.",
+    "Name a subterranean habitat. Answer with one word.",
+    "Name a one-word type of dwelling starting with H.",
+    "Name a one-word room starting with B.",
+    "Name a one-word road, route or path ending in E.",
+    "Name a pedestrian path. Answer with one word.",
+    "Name a four-wheeled passenger car. Answer with one word.",
+    "Name a necklace. Answer with one word.",
+    "Name a piece of furniture for holding books. Answer with one word.",
+    "Name a drinking vessel with a handle. Answer with one word.",
+    "Name a literary genre of imaginative fiction. Answer with one word.",
+    "Name a one-word piece of sports equipment ending in R.",
+    "Name a one-word playing position in a team sport starting with S.",
+    "Name a one-word toy ending in E.",
+    "Name a piece of sports equipment used in gymnastics. Answer with one word.",
+    "Name a playing position in a net game. Answer with one word.",
+    "Name an american football playing position. Answer with one word.",
+    "Name a governmental role in legislation. Answer with one word."
+  ],
+  "band_words_top": [
+    [
+      "fjord",
+      14
+    ],
+    [
+      "alpaca",
+      8
+    ],
+    [
+      "spatula",
+      8
+    ],
+    [
+      "apricot",
+      7
+    ],
+    [
+      "oregano",
+      7
+    ],
+    [
+      "coriander",
+      7
+    ],
+    [
+      "fennel",
+      7
+    ],
+    [
+      "chisel",
+      7
+    ],
+    [
+      "tumbler",
+      7
+    ],
+    [
+      "jute",
+      7
+    ],
+    [
+      "nautilus",
+      6
+    ],
+    [
+      "crayfish",
+      6
+    ],
+    [
+      "cilantro",
+      6
+    ],
+    [
+      "sieve",
+      6
+    ],
+    [
+      "beaker",
+      6
+    ],
+    [
+      "goblet",
+      6
+    ],
+    [
+      "atoll",
+      6
+    ],
+    [
+      "obsidian",
+      6
+    ],
+    [
+      "spandex",
+      6
+    ],
+    [
+      "sloop",
+      6
+    ],
+    [
+      "stork",
+      5
+    ],
+    [
+      "osprey",
+      5
+    ],
+    [
+      "gull",
+      5
+    ],
+    [
+      "papaya",
+      5
+    ],
+    [
+      "croissant",
+      5
+    ],
+    [
+      "baguette",
+      5
+    ],
+    [
+      "pita",
+      5
+    ],
+    [
+      "turmeric",
+      5
+    ],
+    [
+      "trimmer",
+      5
+    ],
+    [
+      "chalice",
+      5
+    ],
+    [
+      "mangrove",
+      5
+    ],
+    [
+      "hibiscus",
+      5
+    ],
+    [
+      "sleet",
+      5
+    ],
+    [
+      "agate",
+      5
+    ],
+    [
+      "onyx",
+      5
+    ],
+    [
+      "topaz",
+      5
+    ],
+    [
+      "beryl",
+      5
+    ],
+    [
+      "rayon",
+      5
+    ],
+    [
+      "hexagon",
+      5
+    ],
+    [
+      "octagon",
+      5
+    ],
+    [
+      "tricycle",
+      5
+    ],
+    [
+      "dinghy",
+      5
+    ],
+    [
+      "beret",
+      5
+    ],
+    [
+      "beanie",
+      5
+    ],
+    [
+      "bookcase",
+      5
+    ],
+    [
+      "calico",
+      5
+    ],
+    [
+      "sonnet",
+      5
+    ],
+    [
+      "sweeper",
+      5
+    ],
+    [
+      "pontiff",
+      5
+    ],
+    [
+      "walrus",
+      4
+    ],
+    [
+      "albatross",
+      4
+    ],
+    [
+      "buzzard",
+      4
+    ],
+    [
+      "discus",
+      4
+    ],
+    [
+      "anaconda",
+      4
+    ],
+    [
+      "conch",
+      4
+    ],
+    [
+      "prawn",
+      4
+    ],
+    [
+      "pretzel",
+      4
+    ],
+    [
+      "crepe",
+      4
+    ],
+    [
+      "cayenne",
+      4
+    ],
+    [
+      "mallet",
+      4
+    ],
+    [
+      "scraper",
+      4
+    ],
+    [
+      "scalpel",
+      4
+    ],
+    [
+      "cask",
+      4
+    ],
+    [
+      "sycamore",
+      4
+    ],
+    [
+      "sorghum",
+      4
+    ],
+    [
+      "millet",
+      4
+    ],
+    [
+      "savory",
+      4
+    ],
+    [
+      "dahlia",
+      4
+    ],
+    [
+      "pansy",
+      4
+    ],
+    [
+      "cadmium",
+      4
+    ],
+    [
+      "shingle",
+      4
+    ],
+    [
+      "polyethylene",
+      4
+    ],
+    [
+      "tetanus",
+      4
+    ],
+    [
+      "leprosy",
+      4
+    ],
+    [
+      "rickshaw",
+      4
+    ],
+    [
+      "turban",
+      4
+    ],
+    [
+      "tiara",
+      4
+    ],
+    [
+      "sideboard",
+      4
+    ],
+    [
+      "duvet",
+      4
+    ],
+    [
+      "chiffon",
+      4
+    ]
+  ]
+}

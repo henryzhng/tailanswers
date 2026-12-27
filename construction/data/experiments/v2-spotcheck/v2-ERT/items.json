@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "ERT.WAT.category.coastal-inlet.p0",
+"answer": "port"
+},
+{
+"n": 2,
+"question_id": "ERT.HAZ.category.p0",
+"answer": "scorch"
+},
+{
+"n": 3,
+"question_id": "ERT.GLC.property.glacial-feature-involving-polished-or-sc.p0",
+"answer": "boulder"
+},
+{
+"n": 4,
+"question_id": "ERT.GLC.property.glacial-feature-shaped-like-a-hill.p0",
+"answer": "till"
+},
+{
+"n": 5,
+"question_id": "ERT.WTH.combo.t.p0",
+"answer": "blast"
+},
+{
+"n": 6,
+"question_id": "ERT.ECO.category.aquatic-ecosystem.p0",
+"answer": "pond"
+},
+{
+"n": 7,
+"question_id": "ERT.GLC.category.p0",
+"answer": "arete"
+},
+{
+"n": 8,
+"question_id": "ERT.CST.property.shallow-natural-coastal-feature-protecte.p0",
+"answer": "strait"
+},
+{
+"n": 9,
+"question_id": "ERT.HAZ.combo.e.p0",
+"answer": "debacle"
+},
+{
+"n": 10,
+"question_id": "ERT.SED.category.p0",
+"answer": "chalk"
+},
+{
+"n": 11,
+"question_id": "ERT.LND.combo.e.p0",
+"answer": "moraine"
+},
+{
+"n": 12,
+"question_id": "ERT.LND.category.coastal-landform.p0",
+"answer": "lagoon"
+},
+{
+"n": 13,
+"question_id": "ERT.WAT.category.river-tributary.p0",
+"answer": "outflow"
+},
+{
+"n": 14,
+"question_id": "ERT.SED.property.organic-soil.p0",
+"answer": "delta"
+},
+{
+"n": 15,
+"question_id": "ERT.CST.category.p0",
+"answer": "canyon"
+},
+{
+"n": 16,
+"question_id": "ERT.ECO.property.ecosystem-found-in-a-desert.p0",
+"answer": "cliff"
+},
+{
+"n": 17,
+"question_id": "ERT.ECO.property.subterranean-habitat.p0",
+"answer": "tunnel"
+},
+{
+"n": 18,
+"question_id": "ERT.SED.property.organic-soil.p0",
+"answer": "loess"
+},
+{
+"n": 19,
+"question_id": "ERT.ECO.category.aquatic-ecosystem.p0",
+"answer": "morass"
+},
+{
+"n": 20,
+"question_id": "ERT.WAT.letter.b.p0",
+"answer": "bloom"
+},
+{
+"n": 21,
+"question_id": "ERT.CST.category.island-coastal-feature.p0",
+"answer": "skerry"
+},
+{
+"n": 22,
+"question_id": "ERT.WAT.category.river-tributary.p0",
+"answer": "levee"
+},
+{
+"n": 23,
+"question_id": "ERT.HAZ.category.geological-natural-disaster.p0",
+"answer": "tremor"
+},
+{
+"n": 24,
+"question_id": "ERT.WTH.property.atmospheric-phenomenon-involving-electri.p0",
+"answer": "corona"
+},
+{
+"n": 25,
+"question_id": "ERT.LND.letter.m.p0",
+"answer": "mound"
+},
+{
+"n": 26,
+"question_id": "ERT.GLC.category.glacial-landform.p0",
+"answer": "grotto"
+},
+{
+"n": 27,
+"question_id": "ERT.WAT.category.coastal-inlet.p0",
+"answer": "stream"
+},
+{
+"n": 28,
+"question_id": "ERT.ECO.property.high-altitude-habitat.p0",
+"answer": "slack"
+},
+{
+"n": 29,
+"question_id": "ERT.LND.letter.m.p0",
+"answer": "monocline"
+},
+{
+"n": 30,
+"question_id": "ERT.WTH.combo.n.p0",
+"answer": "simoon"
+},
+{
+"n": 31,
+"question_id": "ERT.GLC.property.glacial-feature-shaped-like-a-hill.p0",
+"answer": "knoll"
+},
+{
+"n": 32,
+"question_id": "ERT.LND.combo.e.p0",
+"answer": "grade"
+},
+{
+"n": 33,
+"question_id": "ERT.LND.property.landform-with-steep-sides.p0",
+"answer": "mesa"
+},
+{
+"n": 34,
+"question_id": "ERT.LND.category.volcanic-landform.p0",
+"answer": "neck"
+},
+{
+"n": 35,
+"question_id": "ERT.GLC.property.glacial-feature-formed-by-meltwater.p0",
+"answer": "till"
+},
+{
+"n": 36,
+"question_id": "ERT.LND.category.p0",
+"answer": "fjord"
+},
+{
+"n": 37,
+"question_id": "ERT.LND.category.rocky-outcrop.p0",
+"answer": "cliff"
+},
+{
+"n": 38,
+"question_id": "ERT.WTH.property.destructive-weather-phenomenon.p0",
+"answer": "monsoon"
+},
+{
+"n": 39,
+"question_id": "ERT.LND.category.volcanic-landform.p0",
+"answer": "headland"
+},
+{
+"n": 40,
+"question_id": "ERT.LND.property.landform-created-by-erosion.p0",
+"answer": "cape"
+},
+{
+"n": 41,
+"question_id": "ERT.CST.property.coastal-feature-consisting-of-sand-or-gr.p0",
+"answer": "bank"
+},
+{
+"n": 42,
+"question_id": "ERT.SED.category.p0",
+"answer": "topsoil"
+},
+{
+"n": 43,
+"question_id": "ERT.CST.property.coastal-feature-where-freshwater-and-sal.p0",
+"answer": "rias"
+},
+{
+"n": 44,
+"question_id": "ERT.LND.property.landform-created-by-erosion.p0",
+"answer": "fjord"
+},
+{
+"n": 45,
+"question_id": "ERT.WTH.property.atmospheric-phenomenon-involving-electri.p0",
+"answer": "ionization"
+},
+{
+"n": 46,
+"question_id": "ERT.CST.property.coastal-feature-formed-by-coral.p0",
+"answer": "reef"
+},
+{
+"n": 47,
+"question_id": "ERT.LND.letter.d.p0",
+"answer": "dip"
+},
+{
+"n": 48,
+"question_id": "ERT.LND.property.landform-that-is-an-island.p0",
+"answer": "skerry"
+},
+{
+"n": 49,
+"question_id": "ERT.LND.category.volcanic-landform.p0",
+"answer": "pumice"
+},
+{
+"n": 50,
+"question_id": "ERT.WTH.property.atmospheric-phenomenon-involving-light.p0",
+"answer": "rainbow"
+}
+]

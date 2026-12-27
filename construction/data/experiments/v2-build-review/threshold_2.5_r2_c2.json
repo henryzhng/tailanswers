@@ -1,0 +1,465 @@
+{
+  "tail_old": 3.0,
+  "new_gates": {
+    "tail_zipf": 2.5,
+    "min_rare": 2,
+    "min_common": 2
+  },
+  "new_accepted_with_exactly_min_rare": 60,
+  "accepted_old": 877,
+  "accepted_new": 880,
+  "gained": 26,
+  "lost": 23,
+  "lost_reasons": {
+    "too_few_rare": 23
+  },
+  "by_domain": {
+    "ANI": [
+      93,
+      94
+    ],
+    "FOD": [
+      81,
+      81
+    ],
+    "TOL": [
+      82,
+      79
+    ],
+    "PLT": [
+      76,
+      79
+    ],
+    "ERT": [
+      55,
+      51
+    ],
+    "MAT": [
+      50,
+      54
+    ],
+    "SCI": [
+      95,
+      104
+    ],
+    "BLT": [
+      90,
+      86
+    ],
+    "HOU": [
+      73,
+      74
+    ],
+    "ART": [
+      62,
+      59
+    ],
+    "SPT": [
+      49,
+      47
+    ],
+    "OCC": [
+      71,
+      72
+    ]
+  },
+  "by_family_lost": {
+    "combo": 6,
+    "letter": 6,
+    "property": 7,
+    "category": 4
+  },
+  "by_family_gained": {
+    "property": 7,
+    "category": 6,
+    "letter": 8,
+    "combo": 5
+  },
+  "leaves_old": {
+    "at_quota": 21,
+    "zero": 1,
+    "median": 8.0
+  },
+  "leaves_new": {
+    "at_quota": 22,
+    "zero": 1,
+    "median": 8.0
+  },
+  "default_rare_share_median_old": 0.45993589743589747,
+  "default_rare_share_median_new": 0.25,
+  "gained_examples": [
+    "Name a deep sea fish. Answer with one word.",
+    "Name a frozen dessert. Answer with one word.",
+    "Name a one-word shrub starting with D.",
+    "Name a fern. Answer with one word.",
+    "Name a one-word flower with exactly nine letters, starting with C.",
+    "Name a one-word mineral starting with O.",
+    "Name a one-word mineral with exactly eight letters, starting with S.",
+    "Name a metallic ore. Answer with one word.",
+    "Name a fluorescent mineral. Answer with one word.",
+    "Name a metal used in coins. Answer with one word.",
+    "Name a one-word part of the human body starting with U.",
+    "Name a one-word microorganism starting with A.",
+    "Name a one-word microorganism starting with S.",
+    "Name a one-word microorganism ending in A.",
+    "Name a one-word chemical compound starting with K.",
+    "Name a one-word chemical compound starting with T.",
+    "Name a bone in the human hand. Answer with one word.",
+    "Name a cell organelle. Answer with one word.",
+    "Name an amino acid chemical compound. Answer with one word.",
+    "Name a one-word item of tableware ending in N.",
+    "Name an athletic shoe. Answer with one word.",
+    "Name a piece of furniture with a hinged lid. Answer with one word.",
+    "Name a silk fabric. Answer with one word.",
+    "Name a one-word playing position in a team sport starting with C.",
+    "Name a matching card game. Answer with one word.",
+    "Name a one-word kind of scientist ending in R."
+  ],
+  "lost_examples": [
+    "Name a one-word condiment, sauce or spice ending in E.",
+    "Name a one-word fastener starting with S.",
+    "Name a striking hand tool. Answer with one word.",
+    "Name a garden tool for watering. Answer with one word.",
+    "Name a one-word landform starting with F.",
+    "Name a one-word weather phenomenon ending in L.",
+    "Name a coastal inlet. Answer with one word.",
+    "Name a subterranean habitat. Answer with one word.",
+    "Name a recyclable plastic. Answer with one word.",
+    "Name a one-word type of dwelling starting with H.",
+    "Name a one-word type of building starting with G.",
+    "Name a one-word room starting with B.",
+    "Name a four-wheeled passenger car. Answer with one word.",
+    "Name a necklace. Answer with one word.",
+    "Name a piece of furniture used for sleeping. Answer with one word.",
+    "Name a piece of furniture for holding books. Answer with one word.",
+    "Name a one-word linguistic term with exactly seven letters, starting with A.",
+    "Name a one-word figure of speech ending in N.",
+    "Name a literary genre of imaginative fiction. Answer with one word.",
+    "Name a one-word piece of sports equipment ending in R.",
+    "Name a one-word playing position in a team sport starting with S.",
+    "Name a one-word toy ending in E.",
+    "Name a piece of sports equipment used in gymnastics. Answer with one word."
+  ],
+  "band_words_top": [
+    [
+      "camellia",
+      14
+    ],
+    [
+      "fjord",
+      14
+    ],
+    [
+      "chive",
+      9
+    ],
+    [
+      "alpaca",
+      8
+    ],
+    [
+      "guava",
+      8
+    ],
+    [
+      "spatula",
+      8
+    ],
+    [
+      "honeysuckle",
+      8
+    ],
+    [
+      "tourmaline",
+      8
+    ],
+    [
+      "zircon",
+      8
+    ],
+    [
+      "apricot",
+      7
+    ],
+    [
+      "oregano",
+      7
+    ],
+    [
+      "coriander",
+      7
+    ],
+    [
+      "fennel",
+      7
+    ],
+    [
+      "chisel",
+      7
+    ],
+    [
+      "tumbler",
+      7
+    ],
+    [
+      "dogwood",
+      7
+    ],
+    [
+      "jute",
+      7
+    ],
+    [
+      "skiff",
+      7
+    ],
+    [
+      "scallop",
+      6
+    ],
+    [
+      "nautilus",
+      6
+    ],
+    [
+      "crayfish",
+      6
+    ],
+    [
+      "persimmon",
+      6
+    ],
+    [
+      "scone",
+      6
+    ],
+    [
+      "brioche",
+      6
+    ],
+    [
+      "cilantro",
+      6
+    ],
+    [
+      "mimosa",
+      6
+    ],
+    [
+      "sieve",
+      6
+    ],
+    [
+      "rivet",
+      6
+    ],
+    [
+      "beaker",
+      6
+    ],
+    [
+      "goblet",
+      6
+    ],
+    [
+      "rhododendron",
+      6
+    ],
+    [
+      "atoll",
+      6
+    ],
+    [
+      "aquamarine",
+      6
+    ],
+    [
+      "obsidian",
+      6
+    ],
+    [
+      "spandex",
+      6
+    ],
+    [
+      "sloop",
+      6
+    ],
+    [
+      "trawler",
+      6
+    ],
+    [
+      "muslin",
+      6
+    ],
+    [
+      "rumba",
+      6
+    ],
+    [
+      "stork",
+      5
+    ],
+    [
+      "osprey",
+      5
+    ],
+    [
+      "tern",
+      5
+    ],
+    [
+      "gull",
+      5
+    ],
+    [
+      "mussel",
+      5
+    ],
+    [
+      "cuttlefish",
+      5
+    ],
+    [
+      "papaya",
+      5
+    ],
+    [
+      "croissant",
+      5
+    ],
+    [
+      "baguette",
+      5
+    ],
+    [
+      "pita",
+      5
+    ],
+    [
+      "turmeric",
+      5
+    ],
+    [
+      "ladle",
+      5
+    ],
+    [
+      "trimmer",
+      5
+    ],
+    [
+      "chalice",
+      5
+    ],
+    [
+      "mangrove",
+      5
+    ],
+    [
+      "hibiscus",
+      5
+    ],
+    [
+      "fuchsia",
+      5
+    ],
+    [
+      "sleet",
+      5
+    ],
+    [
+      "agate",
+      5
+    ],
+    [
+      "calcite",
+      5
+    ],
+    [
+      "onyx",
+      5
+    ],
+    [
+      "topaz",
+      5
+    ],
+    [
+      "beryl",
+      5
+    ],
+    [
+      "polypropylene",
+      5
+    ],
+    [
+      "rayon",
+      5
+    ],
+    [
+      "angora",
+      5
+    ],
+    [
+      "hexagon",
+      5
+    ],
+    [
+      "octagon",
+      5
+    ],
+    [
+      "ellipse",
+      5
+    ],
+    [
+      "tricycle",
+      5
+    ],
+    [
+      "dinghy",
+      5
+    ],
+    [
+      "beret",
+      5
+    ],
+    [
+      "beanie",
+      5
+    ],
+    [
+      "bookcase",
+      5
+    ],
+    [
+      "calico",
+      5
+    ],
+    [
+      "cymbal",
+      5
+    ],
+    [
+      "foxtrot",
+      5
+    ],
+    [
+      "sonnet",
+      5
+    ],
+    [
+      "sweeper",
+      5
+    ],
+    [
+      "pontiff",
+      5
+    ],
+    [
+      "walrus",
+      4
+    ]
+  ]
+}

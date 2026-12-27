@@ -1,0 +1,100 @@
+ 1. Name a coastal inlet. Answer with one word.  ->  port
+    senses: A place on the coast at which ships can shelter, or dock to load and unload cargo or passe; A town or city containing such a place, a port city.; The left-hand side of a vessel, including aircraft, when one is facing forward. Used to un; A sweep rower that primarily rows with an oar on the port side.
+ 2. Name a natural disaster. Answer with one word.  ->  scorch
+    senses: A slight or surface burn.; A discolouration caused by heat.; Brown discoloration on the leaves of plants caused by heat, lack of water or by fungi.
+ 3. Name a glacial feature involving polished or scratched rock. Answer with one word.  ->  boulder
+    senses: A large mass of stone detached from the surrounding land.; A particle greater than 256 mm in diameter, following the Wentworth scale; A large marble, in children's games.; A session of bouldering; involvement in bouldering.
+ 4. Name a glacial feature shaped like a hill. Answer with one word.  ->  till
+    senses: A cash register.; A removable box within a cash register containing the money.; The contents of a cash register, for example at the beginning or end of the day or of a ca; A cash drawer in a bank, used by a teller.
+ 5. Name a one-word weather phenomenon ending in T.  ->  blast
+    senses: A violent gust of wind (in windy weather) or apparent wind (around a moving vehicle).; A forcible stream of gas or liquid from an orifice, for example from a bellows, the tuyere; A hit of a recreational drug from a pipe.; The continuous blowing to which one charge of ore or metal is subjected in a furnace.
+ 6. Name an aquatic ecosystem. Answer with one word.  ->  pond
+    senses: An inland body of standing water, either natural or man-made, that is smaller than a lake.; An inland body of standing water of any size that is fed by springs rather than by a river
+ 7. Name a glacial or ice feature. Answer with one word.  ->  arete
+    senses: excellence, goodness; virtue.; The proper state or condition for a human.; Alternative spelling of arête.
+ 8. Name a shallow natural coastal feature protected by a reef. Answer with one word.  ->  strait
+    senses: A narrow channel of water connecting two larger bodies of water.; A narrow pass, passage or street.; A neck of land; an isthmus.; A difficult position.
+ 9. Name a one-word natural disaster ending in E.  ->  debacle
+    senses: An event or enterprise that ends suddenly and disastrously, often with humiliating consequ; A breaking up of a natural dam, usually made of ice, by a river and the ensuing rush of wa
+10. Name a soil or sediment. Answer with one word.  ->  chalk
+    senses: A soft, white, powdery limestone (calcium carbonate, CaCO₃).; A piece of chalk, or nowadays processed compressed gypsum (calcium sulfate, CaSO₄), that i; Tailor's chalk.; A white powdery substance used to prevent hands slipping from holds when climbing, or losi
+11. Name a one-word landform ending in E.  ->  moraine
+    senses: An accumulation of rocks and debris carried and deposited by a glacier.
+12. Name a coastal landform. Answer with one word.  ->  lagoon
+    senses: A shallow body of water separated from deeper sea by a bar.
+13. Name a river tributary. Answer with one word.  ->  outflow
+    senses: The process of flowing out.; A fluid that flows out.; Any outward movement.; A stream of gaseous material emanating from an active galactic nucleus.
+14. Name an organic soil. Answer with one word.  ->  delta
+    senses: The fourth letter of the modern Greek alphabet Δ, δ.; A landform at the mouth of a river where it empties into a body of water.; Alternative letter-case form of Delta from the NATO/ICAO Phonetic Alphabet.; The symbol Δ; A change in a quantity, likely from "d" for "difference".
+15. Name a natural coastal feature. Answer with one word.  ->  canyon
+    senses: A valley, especially a long, narrow, steep valley, cut in rock by a river.
+16. Name an ecosystem found in a desert. Answer with one word.  ->  cliff
+    senses: A vertical (or nearly vertical) rock face.; A point beyond which something abruptly fails or decreases in value, performance, etc.
+17. Name a subterranean habitat. Answer with one word.  ->  tunnel
+    senses: An underground or underwater passage.; A passage through or under some obstacle.; A hole in the ground made by an animal, a burrow.; A wrapper for a protocol that cannot otherwise be used because it is unsupported, blocked,
+18. Name an organic soil. Answer with one word.  ->  loess
+    senses: Any sediment, dominated by silt, of eolian (wind-blown) origin.
+19. Name an aquatic ecosystem. Answer with one word.  ->  morass
+    senses: A tract of soft, wet ground; a marsh; a fen.; Anything that entraps or makes progress difficult.
+20. Name a one-word body of water starting with B.  ->  bloom
+    senses: A blossom; the flower of a plant; an expanded bud.; Flowers.; The opening of flowers in general; the state of blossoming or of having the flowers open.; A state or time of beauty, freshness, and vigor; an opening to higher perfection, analogou
+21. Name an island coastal feature. Answer with one word.  ->  skerry
+    senses: A small rocky island which may be covered by the sea at high tide or during storms.
+22. Name a river tributary. Answer with one word.  ->  levee
+    senses: An elevated ridge of deposited sediment on the banks of a river, formed by the river's ove; An embankment to prevent inundation; as, the levees along the Mississippi.; The steep bank of a river.; The border of an irrigated field.
+23. Name a geological natural disaster. Answer with one word.  ->  tremor
+    senses: A shake, quiver, or vibration.; A rhythmic, uncontrollable shaking of all or part of the body due to partial muscle contra; An earthquake.
+24. Name an atmospheric phenomenon involving electricity. Answer with one word.  ->  corona
+    senses: A large, round, pendent chandelier, with spikes around its upper rim to hold candles or la; A region of the skull located along the coronal suture, at the junction between the fronta; The external (supragingival) portion of the tooth, covered by enamel; the crown.; The circumference of the base of the glans penis in human males.
+25. Name a one-word landform starting with M.  ->  mound
+    senses: An artificial hill or elevation of earth; a raised bank; an embankment thrown up for defen; A natural elevation appearing as if thrown up artificially; a regular and isolated hill, h; An elevated area of dirt upon which the pitcher stands to pitch.; A ball or globe forming part of the regalia of an emperor or other sovereign. It is encirc
+26. Name a glacial landform. Answer with one word.  ->  grotto
+    senses: A small cave.; An artificial cavern-like retreat.; A Marian shrine, usually built in a cavern-like structure.; A local organization of cavers that typically organizes trips to caves and provides inform
+27. Name a coastal inlet. Answer with one word.  ->  stream
+    senses: A small river; a large creek; a body of moving water confined by banks.; All moving waters.; A thin connected passing of a liquid through a lighter gas (e.g. air).; Current, the force of moving water.
+28. Name a high-altitude habitat. Answer with one word.  ->  slack
+    senses: The part of anything that hangs loose, having no strain upon it.; A dip in a surface.; In particular, a shallow dell or hollow; a dip in the surface of terrain, such as between ; A low-lying marsh or a pool, especially a tidal or intermittent one which periodically fil
+29. Name a one-word landform starting with M.  ->  monocline
+    senses: A unidirectional dip in strata that is not a part of an anticline or syncline; A single flexure in otherwise flat-lying strata
+30. Name a one-word weather phenomenon ending in N.  ->  simoon
+    senses: Alternative spelling of simoom.
+31. Name a glacial feature shaped like a hill. Answer with one word.  ->  knoll
+    senses: A small mound or rounded hill.; A rounded, underwater hill with a prominence of less than 1,000 metres, which does not bre; A knell.
+32. Name a one-word landform ending in E.  ->  grade
+    senses: A rating.; Performance on a test or other evaluation(s), expressed by a number, letter, or other symb; A degree or level of something; a position within a scale; a degree of quality.; Degree (any of the three stages (positive, comparative, superlative) in the comparison of 
+33. Name a landform with steep sides. Answer with one word.  ->  mesa
+    senses: A flat area of land or plateau higher than other land, with one or more clifflike edges.; a structure with components rising above the insulating substrate that surrounds it
+34. Name a volcanic landform. Answer with one word.  ->  neck
+    senses: The part of the body connecting the head and the trunk found in humans and some animals.; The corresponding part in some other anatomical contexts.; The part of a shirt, dress etc., which fits a person's neck.; The tapered part of a bottle toward the opening.
+35. Name a glacial feature formed by meltwater. Answer with one word.  ->  till
+    senses: A cash register.; A removable box within a cash register containing the money.; The contents of a cash register, for example at the beginning or end of the day or of a ca; A cash drawer in a bank, used by a teller.
+36. Name a landform. Answer with one word.  ->  fjord
+    senses: A long, narrow, deep inlet between cliffs.
+37. Name a rocky outcrop. Answer with one word.  ->  cliff
+    senses: A vertical (or nearly vertical) rock face.; A point beyond which something abruptly fails or decreases in value, performance, etc.
+38. Name a destructive weather phenomenon. Answer with one word.  ->  monsoon
+    senses: Any of a number of winds associated with regions where most rain falls during a particular; Tropical rainy season when the rain lasts for several months with few interruptions.; The rains themselves.; Entire meteorological systems with such characteristics.
+39. Name a volcanic landform. Answer with one word.  ->  headland
+    senses: Coastal land that juts into the sea.; The unplowed boundary of a field.
+40. Name a landform created by erosion. Answer with one word.  ->  cape
+    senses: A piece or point of land, extending beyond the adjacent coast into a sea or lake; a promon; A sleeveless garment or part of a garment, hanging from the neck over the back, arms, and ; A superhero.
+41. Name a coastal feature consisting of sand or gravel. Answer with one word.  ->  bank
+    senses: An institution where one can place and borrow money and take care of financial affairs.; A branch office of such an institution.; An underwriter or controller of a card game.; A fund from deposits or contributions, to be used in transacting business; a joint stock o
+42. Name a soil or sediment. Answer with one word.  ->  topsoil
+    senses: The upper layer of soil, typically most fertile and in which it is the easiest to start ne
+43. Name a coastal feature where freshwater and saltwater mix. Answer with one word.  ->  rias
+    senses: A narrow inlet of the sea formed by a flooded unglaciated river valley.
+44. Name a landform created by erosion. Answer with one word.  ->  fjord
+    senses: A long, narrow, deep inlet between cliffs.
+45. Name an atmospheric phenomenon involving electricity. Answer with one word.  ->  ionization
+    senses: Any process that leads to the dissociation of a neutral atom or molecule into charged part
+46. Name a coastal feature formed by coral. Answer with one word.  ->  reef
+    senses: A chain or range of rocks, sand, or coral lying at or near the surface of the water.; A large vein of auriferous quartz; hence, any body of rock yielding valuable ore.; A portion of a sail rolled and tied down to lessen the area exposed in a high wind.; A reef knot.
+47. Name a one-word landform starting with D.  ->  dip
+    senses: A lower section of a road or geological feature.; Inclination downward; direction below a horizontal line; slope; pitch.; The action of dipping or plunging for a moment into a liquid.; A tank or trough where cattle or sheep are immersed in chemicals to kill parasites.
+48. Name a landform that is an island. Answer with one word.  ->  skerry
+    senses: A small rocky island which may be covered by the sea at high tide or during storms.
+49. Name a volcanic landform. Answer with one word.  ->  pumice
+    senses: A light, porous type of pyroclastic igneous rock, formed during explosive volcanic eruptio
+50. Name an atmospheric phenomenon involving light. Answer with one word.  ->  rainbow
+    senses: A multicoloured arch in the sky, produced by prismatic refraction of light within droplets; Any prismatic refraction of light showing a spectrum of colours.; A wide assortment; a varied multitude.; An illusion; a mirage.

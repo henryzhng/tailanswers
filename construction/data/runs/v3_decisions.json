@@ -1,0 +1,17 @@
+{
+ "taxonomy": "taxonomy/taxonomy_v0.4.json",
+ "decided": "2026-12-10 (owner); criteria in taxonomy/taxonomy_v0.4_proposals.md, as amended; details in data/experiments/LAB_LOG.md",
+ "kept": [
+  "v3-MED",
+  "v3-IDE",
+  "v3-COM"
+ ],
+ "excluded": {
+  "v3-PPL": "spot-check false accepts 7/33 (p = 0.0002 vs 3.7%)",
+  "v3-SOC": "spot-check false accepts 5/29 (p = 0.004 vs 3.7%)",
+  "v3-TIM": "24 accepted < 40"
+ },
+ "dropped_questions": {
+  "COM.REF.category.encyclopedia-entry.p0": "degenerate: nearly any noun is an encyclopedia entry (109 accepted, incl. a control)"
+ }
+}

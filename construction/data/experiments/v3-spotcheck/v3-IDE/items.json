@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "IDE.MYT.property.winged-mythical-creature.p0",
+"answer": "wraith"
+},
+{
+"n": 2,
+"question_id": "IDE.MYT.category.p0",
+"answer": "wraith"
+},
+{
+"n": 3,
+"question_id": "IDE.SOS.property.social-science-studying-government-and-p.p0",
+"answer": "ideology"
+},
+{
+"n": 4,
+"question_id": "IDE.SCI.category.branch-of-chemistry.p0",
+"answer": "aerology"
+},
+{
+"n": 5,
+"question_id": "IDE.DOC.letter.p.p0",
+"answer": "probabilism"
+},
+{
+"n": 6,
+"question_id": "IDE.SPR.property.spirit-believed-to-cause-unexplained-noi.p0",
+"answer": "elf"
+},
+{
+"n": 7,
+"question_id": "IDE.SOS.category.p0",
+"answer": "paleopathology"
+},
+{
+"n": 8,
+"question_id": "IDE.SCI.property.branch-of-science-that-studies-animals.p0",
+"answer": "analysis"
+},
+{
+"n": 9,
+"question_id": "IDE.MYT.combo.n.p0",
+"answer": "unicorn"
+},
+{
+"n": 10,
+"question_id": "IDE.DOC.combo.y.p0",
+"answer": "gerontocracy"
+},
+{
+"n": 11,
+"question_id": "IDE.SCI.letter.p.p0",
+"answer": "phlebotomy"
+},
+{
+"n": 12,
+"question_id": "IDE.RIT.category.p0",
+"answer": "procession"
+},
+{
+"n": 13,
+"question_id": "IDE.MYT.property.fire-breathing-mythical-creature.p0",
+"answer": "troll"
+},
+{
+"n": 14,
+"question_id": "IDE.SPR.category.guardian-spirit.p0",
+"answer": "gods"
+},
+{
+"n": 15,
+"question_id": "IDE.SCI.letter.t.p0",
+"answer": "tocology"
+},
+{
+"n": 16,
+"question_id": "IDE.MYT.category.european-mythical-beast.p0",
+"answer": "phoenix"
+},
+{
+"n": 17,
+"question_id": "IDE.SPR.property.ghost-that-haunts-a-specific-place.p0",
+"answer": "banshee"
+},
+{
+"n": 18,
+"question_id": "IDE.SPR.category.guardian-spirit.p0",
+"answer": "fairies"
+},
+{
+"n": 19,
+"question_id": "IDE.SPR.property.spirit-of-a-deceased-person.p0",
+"answer": "pixie"
+},
+{
+"n": 20,
+"question_id": "IDE.DOC.category.p0",
+"answer": "determinism"
+},
+{
+"n": 21,
+"question_id": "IDE.SCI.category.medical-specialty.p0",
+"answer": "surgery"
+},
+{
+"n": 22,
+"question_id": "IDE.MYT.property.fire-breathing-mythical-creature.p0",
+"answer": "character"
+},
+{
+"n": 23,
+"question_id": "IDE.OCC.property.form-of-divination-using-internal-organs.p0",
+"answer": "osteomancy"
+},
+{
+"n": 24,
+"question_id": "IDE.MYT.property.aquatic-mythical-creature.p0",
+"answer": "ray"
+},
+{
+"n": 25,
+"question_id": "IDE.SCI.letter.e.p0",
+"answer": "exodontics"
+},
+{
+"n": 26,
+"question_id": "IDE.DOC.property.philosophical-doctrine-denying-the-exist.p0",
+"answer": "semiotics"
+},
+{
+"n": 27,
+"question_id": "IDE.MYT.property.winged-mythical-creature.p0",
+"answer": "sphinx"
+},
+{
+"n": 28,
+"question_id": "IDE.MYT.category.humanoid-mythical-creature.p0",
+"answer": "nymph"
+},
+{
+"n": 29,
+"question_id": "IDE.SCI.letter.g.p0",
+"answer": "gravimetry"
+},
+{
+"n": 30,
+"question_id": "IDE.DOC.letter.p.p0",
+"answer": "postmodernism"
+},
+{
+"n": 31,
+"question_id": "IDE.SCI.category.branch-of-chemistry.p0",
+"answer": "organometallic"
+},
+{
+"n": 32,
+"question_id": "IDE.SCI.letter.p.p0",
+"answer": "palynology"
+},
+{
+"n": 33,
+"question_id": "IDE.SPR.letter.d.p0",
+"answer": "divinity"
+},
+{
+"n": 34,
+"question_id": "IDE.OCC.category.p0",
+"answer": "cartomancy"
+},
+{
+"n": 35,
+"question_id": "IDE.SOS.property.social-science-studying-human-societies.p0",
+"answer": "ethnology"
+},
+{
+"n": 36,
+"question_id": "IDE.SCI.category.p0",
+"answer": "medicine"
+},
+{
+"n": 37,
+"question_id": "IDE.OCC.category.p0",
+"answer": "hexing"
+},
+{
+"n": 38,
+"question_id": "IDE.MYT.property.half-human-half-animal-mythical-creature.p0",
+"answer": "goblin"
+},
+{
+"n": 39,
+"question_id": "IDE.OCC.category.p0",
+"answer": "tasseography"
+},
+{
+"n": 40,
+"question_id": "IDE.SPR.category.p0",
+"answer": "pooka"
+},
+{
+"n": 41,
+"question_id": "IDE.SCI.property.branch-of-science-that-studies-rocks-and.p0",
+"answer": "oology"
+},
+{
+"n": 42,
+"question_id": "IDE.DOC.combo.m.p0",
+"answer": "federalism"
+},
+{
+"n": 43,
+"question_id": "IDE.SCI.property.branch-of-science-that-studies-animals.p0",
+"answer": "cetology"
+},
+{
+"n": 44,
+"question_id": "IDE.SPR.category.p0",
+"answer": "changeling"
+},
+{
+"n": 45,
+"question_id": "IDE.MYT.property.aquatic-mythical-creature.p0",
+"answer": "mussel"
+},
+{
+"n": 46,
+"question_id": "IDE.OCC.combo.y.p0",
+"answer": "thaumaturgy"
+},
+{
+"n": 47,
+"question_id": "IDE.SCI.letter.b.p0",
+"answer": "brachylogy"
+},
+{
+"n": 48,
+"question_id": "IDE.SPR.combo.d.l5.p0",
+"answer": "devil"
+},
+{
+"n": 49,
+"question_id": "IDE.RIT.combo.n.p0",
+"answer": "confirmation"
+},
+{
+"n": 50,
+"question_id": "IDE.MYT.property.serpentine-mythical-creature.p0",
+"answer": "lamia"
+}
+]

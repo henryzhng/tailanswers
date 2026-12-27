@@ -1,0 +1,1643 @@
+{
+ "taxonomy_version": "0.2",
+ "status": "approved by owner 2026-12-08 (3 slice domains first, the other 9 later the same day)",
+ "notes": [
+  "question_noun is the phrase used in templated prompts, e.g. 'Name a one-word {question_noun} starting with C.'",
+  "wordnet_anchors are WordNet 3.0 noun synsets. All single-word, lowercase, ASCII lemmas below them form the leaf's reference inventory, used for feasibility checks, bottom-up candidate answers and judge evidence. The inventory is never shown to the model being evaluated.",
+  "wordnet_exclude removes subtrees that fall under an anchor but outside the leaf definition.",
+  "overlap_group links leaves whose answer spaces overlap strongly; grouped leaves must land in the same split.",
+  "example_properties are seeds for factual-property questions; question proposers may add others, subject to the critic."
+ ],
+ "domains": [
+  {
+   "domain_id": "ANI",
+   "name": "Animals",
+   "leaves": [
+    {
+     "leaf_id": "ANI.MAM",
+     "name": "Mammals",
+     "question_noun": "mammal",
+     "definition": "Any mammal species or well-known group of mammals, wild or domestic, living or recently extinct.",
+     "exclusions": "Breed names that are proper nouns; generic terms for age or sex (calf, cow, bull) only count when the question allows them.",
+     "wordnet_anchors": [
+      "mammal.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "nocturnal",
+      "native to Australia",
+      "marine",
+      "that hibernates"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "ANI.BRD",
+     "name": "Birds",
+     "question_noun": "bird",
+     "definition": "Any bird species or well-known group of birds, wild or domestic, living or recently extinct.",
+     "exclusions": "Breed names that are proper nouns.",
+     "wordnet_anchors": [
+      "bird.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "flightless",
+      "bird of prey",
+      "seabird",
+      "wading bird"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "ANI.FSH",
+     "name": "Fish",
+     "question_noun": "fish",
+     "definition": "Any fish (bony, cartilaginous or jawless) species or well-known group of fish.",
+     "exclusions": "Shellfish, cetaceans and other non-fish called 'fish' (starfish, jellyfish, cuttlefish).",
+     "wordnet_anchors": [
+      "fish.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "freshwater",
+      "flatfish",
+      "found in coral reefs"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "ANI.REP",
+     "name": "Reptiles",
+     "question_noun": "reptile",
+     "definition": "Any reptile: snakes, lizards, turtles and tortoises, crocodilians, tuatara, and extinct reptiles commonly named as such.",
+     "exclusions": "Amphibians.",
+     "wordnet_anchors": [
+      "reptile.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "venomous snake",
+      "lizard"
+     ],
+     "overlap_group": "herps"
+    },
+    {
+     "leaf_id": "ANI.AMP",
+     "name": "Amphibians",
+     "question_noun": "amphibian",
+     "definition": "Any amphibian: frogs, toads, salamanders, newts, caecilians.",
+     "exclusions": "Reptiles.",
+     "wordnet_anchors": [
+      "amphibian.n.03"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "herps",
+     "risk": "Small answer space; likely supports only category-only questions."
+    },
+    {
+     "leaf_id": "ANI.INS",
+     "name": "Insects",
+     "question_noun": "insect",
+     "definition": "Any insect species or well-known group of insects, including larval names (e.g. maggot).",
+     "exclusions": "Spiders, mites, ticks, centipedes and other non-insect arthropods.",
+     "wordnet_anchors": [
+      "insect.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "that undergoes complete metamorphosis",
+      "aquatic",
+      "social"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "ANI.MOL",
+     "name": "Mollusks",
+     "question_noun": "mollusk",
+     "definition": "Any mollusk: snails, slugs, bivalves, cephalopods, chitons and related groups.",
+     "exclusions": "Crustaceans and other non-mollusk shellfish.",
+     "wordnet_anchors": [
+      "mollusk.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "bivalve",
+      "cephalopod"
+     ],
+     "overlap_group": "shellfish"
+    },
+    {
+     "leaf_id": "ANI.CRU",
+     "name": "Crustaceans",
+     "question_noun": "crustacean",
+     "definition": "Any crustacean: crabs, lobsters, shrimps, barnacles, krill, woodlice and related groups.",
+     "exclusions": "Mollusks and insects.",
+     "wordnet_anchors": [
+      "crustacean.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "shellfish"
+    }
+   ]
+  },
+  {
+   "domain_id": "PLT",
+   "name": "Plants and fungi",
+   "leaves": [
+    {
+     "leaf_id": "PLT.TRE",
+     "name": "Trees",
+     "question_noun": "tree",
+     "definition": "A kind of tree: a woody perennial plant usually with a single main trunk.",
+     "exclusions": "Shrubs that never reach tree form; the wood or fruit of a tree as opposed to the tree.",
+     "wordnet_anchors": [
+      "tree.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "coniferous",
+      "deciduous",
+      "palm",
+      "tropical"
+     ],
+     "overlap_group": "woody_plants"
+    },
+    {
+     "leaf_id": "PLT.SHR",
+     "name": "Shrubs",
+     "question_noun": "shrub",
+     "definition": "A kind of shrub or bush: a woody plant smaller than a tree, usually with several stems.",
+     "exclusions": "Plants that are normally trees.",
+     "wordnet_anchors": [
+      "shrub.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "evergreen",
+      "flowering"
+     ],
+     "overlap_group": "woody_plants"
+    },
+    {
+     "leaf_id": "PLT.GRS",
+     "name": "Grasses, sedges and cereals",
+     "question_noun": "grass",
+     "definition": "A grass, sedge, rush or cereal plant.",
+     "exclusions": "Lawn-care or hay products as opposed to plants.",
+     "wordnet_anchors": [
+      "graminaceous_plant.n.01",
+      "sedge.n.01",
+      "rush.n.03"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "cereal grain"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "PLT.HRB",
+     "name": "Herbs (culinary and medicinal)",
+     "question_noun": "herb",
+     "definition": "A plant valued for flavoring, scent or medicinal use, such as the culinary herbs.",
+     "exclusions": "The botanical sense of 'herb' as any non-woody plant.",
+     "wordnet_anchors": [
+      "herb.n.02"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "used in Italian cooking",
+      "used in herbal medicine"
+     ],
+     "overlap_group": "herbs_spices",
+     "risk": "Overlaps FOD.CND (spices); must share a split with it."
+    },
+    {
+     "leaf_id": "PLT.FRN",
+     "name": "Ferns and fern allies",
+     "question_noun": "fern",
+     "definition": "A fern or fern ally (horsetails, clubmosses, quillworts).",
+     "exclusions": "Flowering plants with fern-like leaves.",
+     "wordnet_anchors": [
+      "fern.n.01",
+      "fern_ally.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null,
+     "risk": "Few one-word common names; may support only category-only questions or fail the gates."
+    },
+    {
+     "leaf_id": "PLT.VIN",
+     "name": "Vines and climbing plants",
+     "question_noun": "vine or climbing plant",
+     "definition": "A plant that climbs, trails or twines, such as ivy, wisteria or clematis.",
+     "exclusions": "Ground covers that do not climb.",
+     "wordnet_anchors": [
+      "vine.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null,
+     "change_from_outline": "Replaces 'mosses', which has too few one-word common names."
+    },
+    {
+     "leaf_id": "PLT.FLW",
+     "name": "Flowering ornamental plants",
+     "question_noun": "flower",
+     "definition": "A plant grown mainly for its flowers.",
+     "exclusions": "Trees and shrubs grown for flowers fall under those leaves when the question names them.",
+     "wordnet_anchors": [
+      "flower.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "that grows from a bulb",
+      "wildflower"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "PLT.FUN",
+     "name": "Fungi",
+     "question_noun": "fungus",
+     "definition": "A fungus, including mushrooms, molds, yeasts, rusts and smuts.",
+     "exclusions": "Lichens, slime molds unless the question allows them.",
+     "wordnet_anchors": [
+      "fungus.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "edible mushroom"
+     ],
+     "overlap_group": null
+    }
+   ]
+  },
+  {
+   "domain_id": "FOD",
+   "name": "Food and drink",
+   "leaves": [
+    {
+     "leaf_id": "FOD.FRU",
+     "name": "Fruits",
+     "question_noun": "fruit",
+     "definition": "A fruit eaten as food, in the culinary sense.",
+     "exclusions": "Culinary vegetables that are botanically fruits (tomato, cucumber) are rejected unless the question asks for botanical fruits.",
+     "wordnet_anchors": [
+      "edible_fruit.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "citrus",
+      "tropical",
+      "stone fruit"
+     ],
+     "overlap_group": "produce"
+    },
+    {
+     "leaf_id": "FOD.VEG",
+     "name": "Vegetables",
+     "question_noun": "vegetable",
+     "definition": "A vegetable in the culinary sense: a plant part eaten as a savory food.",
+     "exclusions": "Culinary fruits; herbs and spices.",
+     "wordnet_anchors": [
+      "vegetable.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "root vegetable",
+      "leafy green"
+     ],
+     "overlap_group": "produce"
+    },
+    {
+     "leaf_id": "FOD.CHS",
+     "name": "Cheeses",
+     "question_noun": "cheese",
+     "definition": "A kind of cheese.",
+     "exclusions": "Brand names.",
+     "wordnet_anchors": [
+      "cheese.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "blue cheese",
+      "soft cheese"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "FOD.BRD",
+     "name": "Breads and baked goods",
+     "question_noun": "bread or baked good",
+     "definition": "A kind of bread, roll, flatbread, pastry, cake or other baked item.",
+     "exclusions": "Unbaked desserts.",
+     "wordnet_anchors": [
+      "bread.n.01",
+      "baked_goods.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "flatbread"
+     ],
+     "overlap_group": "baked_sweets"
+    },
+    {
+     "leaf_id": "FOD.DES",
+     "name": "Desserts and confectionery",
+     "question_noun": "dessert or sweet",
+     "definition": "A dessert, confection or sweet.",
+     "exclusions": "Ordinary fruit served plain.",
+     "wordnet_anchors": [
+      "dessert.n.01",
+      "sweet.n.03"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "frozen dessert"
+     ],
+     "overlap_group": "baked_sweets"
+    },
+    {
+     "leaf_id": "FOD.DSH",
+     "name": "Savory dishes",
+     "question_noun": "dish",
+     "definition": "A named prepared savory dish, such as a stew, soup or casserole type.",
+     "exclusions": "Single ingredients; desserts.",
+     "wordnet_anchors": [
+      "dish.n.02"
+     ],
+     "wordnet_exclude": [
+      "dessert.n.01"
+     ],
+     "example_properties": [
+      "soup",
+      "stew"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "FOD.CND",
+     "name": "Condiments, sauces and spices",
+     "question_noun": "condiment, sauce or spice",
+     "definition": "A condiment, sauce, dressing or spice used to flavor food.",
+     "exclusions": "Main ingredients.",
+     "wordnet_anchors": [
+      "condiment.n.01",
+      "sauce.n.01",
+      "spice.n.02"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "spice"
+     ],
+     "overlap_group": "herbs_spices"
+    },
+    {
+     "leaf_id": "FOD.BEV",
+     "name": "Beverages",
+     "question_noun": "drink",
+     "definition": "A beverage, alcoholic or non-alcoholic.",
+     "exclusions": "Brand names.",
+     "wordnet_anchors": [
+      "beverage.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "alcoholic",
+      "hot drink",
+      "fermented"
+     ],
+     "overlap_group": null
+    }
+   ],
+   "definition_note": "Names derived from place names count when they are in standard use as lowercase common nouns for the food or drink (e.g. cheddar, champagne); proper names and brands do not."
+  },
+  {
+   "domain_id": "ERT",
+   "name": "Earth and environment",
+   "leaves": [
+    {
+     "leaf_id": "ERT.LND",
+     "name": "Landforms",
+     "question_noun": "landform",
+     "definition": "A natural landform or terrain feature on land (hills, valleys, plateaus, canyons).",
+     "exclusions": "Coastal and glacial features (own leaves); bodies of water.",
+     "wordnet_anchors": [
+      "geological_formation.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "volcanic",
+      "formed by erosion"
+     ],
+     "overlap_group": "landforms"
+    },
+    {
+     "leaf_id": "ERT.CST",
+     "name": "Coastal features",
+     "question_noun": "coastal feature",
+     "definition": "A natural feature of coasts and shorelines (spits, coves, atolls, estuaries).",
+     "exclusions": "Man-made harbor structures.",
+     "wordnet_anchors": [
+      "shore.n.01",
+      "inlet.n.01",
+      "reef.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "landforms"
+    },
+    {
+     "leaf_id": "ERT.GLC",
+     "name": "Glacial and ice features",
+     "question_noun": "glacial or ice feature",
+     "definition": "A landform or ice feature made by glaciers or ice (moraines, eskers, crevasses, icebergs).",
+     "exclusions": "Weather events such as snowfall.",
+     "wordnet_anchors": [
+      "glacier.n.01",
+      "ice_mass.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "landforms",
+     "risk": "WordNet coverage is thin here; inventory will lean on LLM explorers."
+    },
+    {
+     "leaf_id": "ERT.WAT",
+     "name": "Bodies of water and watercourses",
+     "question_noun": "body of water",
+     "definition": "A natural or artificial body of water or watercourse (lakes, ponds, creeks, canals).",
+     "exclusions": "Proper names of specific lakes or rivers.",
+     "wordnet_anchors": [
+      "body_of_water.n.01",
+      "stream.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "flowing"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "ERT.WTH",
+     "name": "Weather, atmospheric phenomena and clouds",
+     "question_noun": "weather phenomenon",
+     "definition": "A weather event, atmospheric phenomenon, wind type, form of precipitation or cloud type.",
+     "exclusions": "Climate zones; seasons.",
+     "wordnet_anchors": [
+      "atmospheric_phenomenon.n.01",
+      "precipitation.n.03",
+      "wind.n.01",
+      "cloud.n.02"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "type of cloud",
+      "form of precipitation",
+      "wind"
+     ],
+     "overlap_group": null,
+     "change_from_outline": "Absorbs 'cloud types', which has too few common one-word answers to pass the frequency-spread gate on its own."
+    },
+    {
+     "leaf_id": "ERT.ECO",
+     "name": "Ecosystems, biomes and habitats",
+     "question_noun": "ecosystem or habitat",
+     "definition": "A type of ecosystem, biome or natural habitat (tundra, savanna, marsh, reef).",
+     "exclusions": "Specific named places.",
+     "wordnet_anchors": [
+      "biome.n.01",
+      "wetland.n.01",
+      "grassland.n.01",
+      "forest.n.01",
+      "desert.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "wetland"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "ERT.SED",
+     "name": "Soils and sediments",
+     "question_noun": "soil or sediment",
+     "definition": "A type of soil, sediment or loose deposit (loam, silt, loess, marl).",
+     "exclusions": "Solid rocks (MAT.ROC).",
+     "wordnet_anchors": [
+      "soil.n.02",
+      "sediment.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "rocks_soils"
+    },
+    {
+     "leaf_id": "ERT.HAZ",
+     "name": "Natural hazards and disasters",
+     "question_noun": "natural disaster",
+     "definition": "A kind of natural hazard or disaster (earthquake, avalanche, lahar, tsunami).",
+     "exclusions": "Human-made disasters.",
+     "wordnet_anchors": [
+      "geological_phenomenon.n.01",
+      "catastrophe.n.03",
+      "slide.n.02",
+      "flood.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null,
+     "change_from_outline": "Replaces the generic 'geological features', which overlapped landforms."
+    }
+   ]
+  },
+  {
+   "domain_id": "MAT",
+   "name": "Materials and substances",
+   "leaves": [
+    {
+     "leaf_id": "MAT.MIN",
+     "name": "Minerals",
+     "question_noun": "mineral",
+     "definition": "A naturally occurring mineral species or well-known mineral group.",
+     "exclusions": "Rocks (aggregates of minerals); man-made compounds.",
+     "wordnet_anchors": [
+      "mineral.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "ore of iron",
+      "silicate"
+     ],
+     "overlap_group": "minerals_gems"
+    },
+    {
+     "leaf_id": "MAT.GEM",
+     "name": "Gemstones",
+     "question_noun": "gemstone",
+     "definition": "A mineral or organic material cut or polished as a gem.",
+     "exclusions": "Imitation gems.",
+     "wordnet_anchors": [
+      "gem.n.02",
+      "transparent_gem.n.01",
+      "opaque_gem.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "naturally occurring",
+      "green",
+      "organic"
+     ],
+     "overlap_group": "minerals_gems"
+    },
+    {
+     "leaf_id": "MAT.ROC",
+     "name": "Rocks",
+     "question_noun": "rock",
+     "definition": "A kind of rock (igneous, sedimentary or metamorphic).",
+     "exclusions": "Individual minerals; loose sediments.",
+     "wordnet_anchors": [
+      "rock.n.02"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "igneous",
+      "sedimentary",
+      "metamorphic"
+     ],
+     "overlap_group": "rocks_soils"
+    },
+    {
+     "leaf_id": "MAT.MET",
+     "name": "Metals",
+     "question_noun": "metal",
+     "definition": "A metallic chemical element.",
+     "exclusions": "Alloys (MAT.ALY).",
+     "wordnet_anchors": [
+      "metallic_element.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "precious",
+      "radioactive",
+      "rare-earth"
+     ],
+     "overlap_group": "metals",
+     "risk": "Closed set of about 90 elements; the open-set principle is weaker here."
+    },
+    {
+     "leaf_id": "MAT.ALY",
+     "name": "Alloys",
+     "question_noun": "alloy",
+     "definition": "A named metal alloy (bronze, pewter, electrum).",
+     "exclusions": "Pure elements.",
+     "wordnet_anchors": [
+      "alloy.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "metals"
+    },
+    {
+     "leaf_id": "MAT.BLD",
+     "name": "Construction and ceramic materials",
+     "question_noun": "building material",
+     "definition": "A material used in construction, masonry or ceramics (concrete, stucco, terracotta, porcelain).",
+     "exclusions": "Tools; finished structures.",
+     "wordnet_anchors": [
+      "building_material.n.01",
+      "ceramic.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "MAT.PLY",
+     "name": "Plastics, resins and polymers",
+     "question_noun": "plastic or polymer",
+     "definition": "A plastic, synthetic or natural resin, rubber or other polymer material.",
+     "exclusions": "Brand names that are not in generic use.",
+     "wordnet_anchors": [
+      "plastic.n.01",
+      "polymer.n.01",
+      "resin.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "MAT.FIB",
+     "name": "Fibers",
+     "question_noun": "fiber",
+     "definition": "A natural or synthetic fiber used for textiles, rope or paper (jute, sisal, nylon).",
+     "exclusions": "Woven fabrics (HOU.FAB).",
+     "wordnet_anchors": [
+      "fiber.n.01",
+      "natural_fiber.n.01",
+      "synthetic_fiber.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "plant fiber",
+      "animal fiber"
+     ],
+     "overlap_group": "textiles"
+    }
+   ]
+  },
+  {
+   "domain_id": "SCI",
+   "name": "Science and mathematics",
+   "leaves": [
+    {
+     "leaf_id": "SCI.ANA",
+     "name": "Anatomy",
+     "question_noun": "part of the human body",
+     "definition": "A named part of the human body: organ, bone, muscle, gland, vessel or region.",
+     "exclusions": "Cells and organelles (SCI.CEL).",
+     "wordnet_anchors": [
+      "body_part.n.01",
+      "bone.n.01",
+      "muscle.n.01",
+      "gland.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "bone",
+      "organ",
+      "gland"
+     ],
+     "overlap_group": "biology"
+    },
+    {
+     "leaf_id": "SCI.CEL",
+     "name": "Cells and cell structures",
+     "question_noun": "cell type or cell structure",
+     "definition": "A type of cell or a structure inside or on a cell (neuron, ribosome, cilium).",
+     "exclusions": "Whole organs.",
+     "wordnet_anchors": [
+      "cell.n.02",
+      "organelle.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "organelle",
+      "blood cell"
+     ],
+     "overlap_group": "biology"
+    },
+    {
+     "leaf_id": "SCI.MIC",
+     "name": "Microorganisms",
+     "question_noun": "microorganism",
+     "definition": "A microorganism or well-known microbial group (bacteria, protists, microscopic algae), named by a common noun.",
+     "exclusions": "Capitalized binomial or genus names used as proper names.",
+     "wordnet_anchors": [
+      "microorganism.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "that causes disease"
+     ],
+     "overlap_group": "biology"
+    },
+    {
+     "leaf_id": "SCI.CHM",
+     "name": "Chemical compounds",
+     "question_noun": "chemical compound",
+     "definition": "A named chemical compound or common chemical substance (ammonia, benzene, glucose).",
+     "exclusions": "Elements alone; brand names.",
+     "wordnet_anchors": [
+      "compound.n.02"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "acid",
+      "gas at room temperature",
+      "sugar"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "SCI.AST",
+     "name": "Astronomical objects",
+     "question_noun": "type of astronomical object",
+     "definition": "A kind of astronomical object or phenomenon (comet, quasar, nebula), not a named individual body.",
+     "exclusions": "Proper names of planets, stars and constellations.",
+     "wordnet_anchors": [
+      "celestial_body.n.01",
+      "nebula.n.03",
+      "star.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "SCI.GEO",
+     "name": "Geometric shapes",
+     "question_noun": "geometric shape",
+     "definition": "A named geometric figure or solid (rhombus, nonagon, torus).",
+     "exclusions": "Non-geometric mathematical terms.",
+     "wordnet_anchors": [
+      "plane_figure.n.01",
+      "solid.n.03"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "polygon",
+      "three-dimensional"
+     ],
+     "overlap_group": null,
+     "change_from_outline": "Narrows 'mathematical objects', which is too vague to judge objectively."
+    },
+    {
+     "leaf_id": "SCI.UNT",
+     "name": "Units of measurement",
+     "question_noun": "unit of measurement",
+     "definition": "A named unit of measurement, including historical and non-SI units.",
+     "exclusions": "Abbreviations and symbols.",
+     "wordnet_anchors": [
+      "unit_of_measurement.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "unit of length",
+      "unit of energy"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "SCI.DIS",
+     "name": "Diseases and medical conditions",
+     "question_noun": "disease or medical condition",
+     "definition": "A named disease, disorder or medical condition (measles, gout, rickets).",
+     "exclusions": "Symptoms alone; eponymous names that are proper nouns.",
+     "wordnet_anchors": [
+      "disease.n.01",
+      "disorder.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "infectious",
+      "caused by a vitamin deficiency"
+     ],
+     "overlap_group": null,
+     "change_from_outline": "Added in place of a separate 'mathematical objects' leaf."
+    }
+   ]
+  },
+  {
+   "domain_id": "TOL",
+   "name": "Tools and machines",
+   "leaves": [
+    {
+     "leaf_id": "TOL.HND",
+     "name": "Hand tools",
+     "question_noun": "hand tool",
+     "definition": "A tool held and operated by hand, powered or unpowered.",
+     "exclusions": "Kitchen utensils and medical instruments (own leaves).",
+     "wordnet_anchors": [
+      "hand_tool.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "used in woodworking",
+      "used for cutting",
+      "used in metalworking"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "TOL.MSR",
+     "name": "Measuring instruments",
+     "question_noun": "measuring instrument",
+     "definition": "An instrument for measuring a physical quantity (barometer, caliper, hygrometer).",
+     "exclusions": "Units of measurement.",
+     "wordnet_anchors": [
+      "measuring_instrument.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "used in weather forecasting"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "TOL.FST",
+     "name": "Fasteners",
+     "question_noun": "fastener",
+     "definition": "A device that joins or holds things together (rivet, dowel, grommet, toggle).",
+     "exclusions": "Adhesives.",
+     "wordnet_anchors": [
+      "fastener.n.02"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "used on clothing"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "TOL.KIT",
+     "name": "Kitchen implements",
+     "question_noun": "kitchen utensil",
+     "definition": "A utensil, tool or vessel used to prepare or cook food (whisk, colander, mandoline).",
+     "exclusions": "Tableware used for eating (HOU.TAB).",
+     "wordnet_anchors": [
+      "kitchen_utensil.n.01",
+      "cooking_utensil.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "used for baking"
+     ],
+     "overlap_group": "kitchen_table"
+    },
+    {
+     "leaf_id": "TOL.MPT",
+     "name": "Machine parts",
+     "question_noun": "machine part",
+     "definition": "A mechanical component of a machine or engine (cam, piston, sprocket, flywheel).",
+     "exclusions": "Whole machines; electronic components.",
+     "wordnet_anchors": [
+      "mechanism.n.05",
+      "mechanical_device.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "part of an engine"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "TOL.AGR",
+     "name": "Garden and farm tools",
+     "question_noun": "garden or farm tool",
+     "definition": "A tool or implement used in gardening or farming (hoe, scythe, harrow, dibble).",
+     "exclusions": "Large self-propelled vehicles unless the question allows them.",
+     "wordnet_anchors": [
+      "garden_tool.n.01",
+      "farm_machine.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "used for harvesting"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "TOL.MED",
+     "name": "Medical and surgical instruments",
+     "question_noun": "medical instrument",
+     "definition": "An instrument used in medicine, surgery or dentistry (scalpel, forceps, speculum).",
+     "exclusions": "Drugs; large imaging machines unless the question allows them.",
+     "wordnet_anchors": [
+      "medical_instrument.n.01",
+      "surgical_instrument.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "used in surgery"
+     ],
+     "overlap_group": null,
+     "change_from_outline": "Added; the outline's list had seven tool leaves."
+    },
+    {
+     "leaf_id": "TOL.CON",
+     "name": "Containers and vessels",
+     "question_noun": "container",
+     "definition": "A kind of container or vessel for holding, storing or carrying things (barrel, ewer, amphora, demijohn).",
+     "exclusions": "Tableware used at table (HOU.TAB); kitchen utensils (TOL.KIT); vehicles; buildings and rooms.",
+     "wordnet_anchors": [
+      "vessel.n.03",
+      "box.n.01",
+      "bag.n.01",
+      "basket.n.01",
+      "receptacle.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "used for liquids",
+      "woven"
+     ],
+     "overlap_group": "kitchen_table",
+     "change_from_outline": "Added in place of weapons (owner decision, 2026-12-08)."
+    }
+   ]
+  },
+  {
+   "domain_id": "BLT",
+   "name": "Built environment and transport",
+   "leaves": [
+    {
+     "leaf_id": "BLT.ARC",
+     "name": "Architectural elements",
+     "question_noun": "architectural element",
+     "definition": "A structural or decorative element of a building (lintel, cornice, buttress, gable).",
+     "exclusions": "Whole buildings; rooms.",
+     "wordnet_anchors": [
+      "structural_member.n.01",
+      "architectural_ornament.n.01",
+      "support.n.10"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "found in classical architecture"
+     ],
+     "overlap_group": "buildings"
+    },
+    {
+     "leaf_id": "BLT.DWL",
+     "name": "Dwellings and shelters",
+     "question_noun": "type of dwelling",
+     "definition": "A kind of house, dwelling or shelter (yurt, bungalow, igloo, chalet).",
+     "exclusions": "Non-residential buildings.",
+     "wordnet_anchors": [
+      "dwelling.n.01",
+      "shelter.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "portable"
+     ],
+     "overlap_group": "buildings"
+    },
+    {
+     "leaf_id": "BLT.BLD",
+     "name": "Non-residential buildings and structures",
+     "question_noun": "type of building",
+     "definition": "A kind of non-residential building or structure (silo, pagoda, granary, lighthouse).",
+     "exclusions": "Dwellings; rooms.",
+     "wordnet_anchors": [
+      "building.n.01",
+      "tower.n.01"
+     ],
+     "wordnet_exclude": [
+      "dwelling.n.01"
+     ],
+     "example_properties": [
+      "religious building",
+      "military fortification"
+     ],
+     "overlap_group": "buildings"
+    },
+    {
+     "leaf_id": "BLT.RMS",
+     "name": "Rooms",
+     "question_noun": "room",
+     "definition": "A kind of room or interior space (pantry, scullery, vestibule, attic).",
+     "exclusions": "Whole buildings.",
+     "wordnet_anchors": [
+      "room.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "found in a church"
+     ],
+     "overlap_group": "buildings"
+    },
+    {
+     "leaf_id": "BLT.RTE",
+     "name": "Roads, routes and paths",
+     "question_noun": "road, route or path",
+     "definition": "A kind of road, street, path or route (avenue, boulevard, causeway, towpath).",
+     "exclusions": "Proper names of specific roads.",
+     "wordnet_anchors": [
+      "road.n.01",
+      "path.n.04",
+      "thoroughfare.n.01",
+      "track.n.04"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "BLT.VEH",
+     "name": "Land vehicles",
+     "question_noun": "land vehicle",
+     "definition": "A kind of land vehicle, motorized or not (sedan, tram, rickshaw, landau).",
+     "exclusions": "Brand and model names.",
+     "wordnet_anchors": [
+      "wheeled_vehicle.n.01",
+      "sled.n.01",
+      "tracked_vehicle.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "horse-drawn carriage"
+     ],
+     "overlap_group": "vehicles"
+    },
+    {
+     "leaf_id": "BLT.AIR",
+     "name": "Aircraft",
+     "question_noun": "aircraft",
+     "definition": "A kind of aircraft (biplane, glider, airship, autogyro).",
+     "exclusions": "Brand and model names; spacecraft.",
+     "wordnet_anchors": [
+      "aircraft.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "vehicles"
+    },
+    {
+     "leaf_id": "BLT.WCR",
+     "name": "Watercraft",
+     "question_noun": "boat or ship",
+     "definition": "A kind of boat, ship or other watercraft (ketch, dhow, sampan, galleon).",
+     "exclusions": "Names of individual ships.",
+     "wordnet_anchors": [
+      "vessel.n.02",
+      "boat.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "sailing vessel",
+      "warship"
+     ],
+     "overlap_group": "vehicles"
+    }
+   ]
+  },
+  {
+   "domain_id": "HOU",
+   "name": "Household and clothing",
+   "leaves": [
+    {
+     "leaf_id": "HOU.GAR",
+     "name": "Garments",
+     "question_noun": "garment",
+     "definition": "An article of clothing worn on the body (tunic, kimono, cardigan, sarong).",
+     "exclusions": "Headwear, footwear and jewelry (own leaves).",
+     "wordnet_anchors": [
+      "garment.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "outerwear",
+      "traditional garment"
+     ],
+     "overlap_group": "clothing"
+    },
+    {
+     "leaf_id": "HOU.HED",
+     "name": "Headwear",
+     "question_noun": "type of hat or headwear",
+     "definition": "A hat, cap, hood or other headwear (fedora, beret, turban, bonnet).",
+     "exclusions": "Hairstyles.",
+     "wordnet_anchors": [
+      "headdress.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "clothing"
+    },
+    {
+     "leaf_id": "HOU.FTW",
+     "name": "Footwear",
+     "question_noun": "type of footwear",
+     "definition": "A kind of shoe, boot, sandal or other footwear (moccasin, clog, espadrille).",
+     "exclusions": "Brand names; hosiery.",
+     "wordnet_anchors": [
+      "footwear.n.02",
+      "footwear.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "clothing",
+     "risk": "Moderate answer space; letter questions may be thin."
+    },
+    {
+     "leaf_id": "HOU.JWL",
+     "name": "Jewelry and accessories",
+     "question_noun": "piece of jewelry",
+     "definition": "A kind of jewelry or personal ornament (brooch, anklet, torc, tiara).",
+     "exclusions": "Gem materials (MAT.GEM).",
+     "wordnet_anchors": [
+      "jewelry.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "clothing"
+    },
+    {
+     "leaf_id": "HOU.FUR",
+     "name": "Furniture",
+     "question_noun": "piece of furniture",
+     "definition": "A kind of furniture (ottoman, armoire, credenza, settee).",
+     "exclusions": "Fixtures built into the structure.",
+     "wordnet_anchors": [
+      "furniture.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "for sitting",
+      "for storage"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "HOU.BED",
+     "name": "Bedding and linens",
+     "question_noun": "item of bedding or household linen",
+     "definition": "An item of bedding or household linen (duvet, bolster, counterpane, doily).",
+     "exclusions": "Beds themselves (HOU.FUR).",
+     "wordnet_anchors": [
+      "bedclothes.n.01",
+      "linen.n.03",
+      "pillow.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null,
+     "risk": "Small answer space."
+    },
+    {
+     "leaf_id": "HOU.TAB",
+     "name": "Tableware and drinking vessels",
+     "question_noun": "item of tableware",
+     "definition": "An item used for serving, eating or drinking at table (tureen, goblet, ramekin, tankard).",
+     "exclusions": "Cooking utensils (TOL.KIT).",
+     "wordnet_anchors": [
+      "tableware.n.01",
+      "drinking_vessel.n.01",
+      "serving_dish.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "drinking vessel"
+     ],
+     "overlap_group": "kitchen_table"
+    },
+    {
+     "leaf_id": "HOU.FAB",
+     "name": "Fabrics and textiles",
+     "question_noun": "fabric",
+     "definition": "A kind of woven, knitted or felted fabric (chiffon, tweed, gingham, muslin).",
+     "exclusions": "Raw fibers (MAT.FIB).",
+     "wordnet_anchors": [
+      "fabric.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "made from silk",
+      "made from wool"
+     ],
+     "overlap_group": "textiles"
+    }
+   ]
+  },
+  {
+   "domain_id": "ART",
+   "name": "Arts and language",
+   "leaves": [
+    {
+     "leaf_id": "ART.INS",
+     "name": "Musical instruments",
+     "question_noun": "musical instrument",
+     "definition": "A musical instrument (bassoon, sitar, marimba, theremin).",
+     "exclusions": "Brand names.",
+     "wordnet_anchors": [
+      "musical_instrument.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "stringed",
+      "percussion",
+      "woodwind"
+     ],
+     "overlap_group": "music"
+    },
+    {
+     "leaf_id": "ART.DNC",
+     "name": "Dances",
+     "question_noun": "dance",
+     "definition": "A named dance or dance style (waltz, tango, polka, hornpipe).",
+     "exclusions": "Generic dance moves unless the question asks for them.",
+     "wordnet_anchors": [
+      "dancing.n.01",
+      "dance.n.03"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "ballroom dance",
+      "folk dance",
+      "from Latin America"
+     ],
+     "overlap_group": "music"
+    },
+    {
+     "leaf_id": "ART.TEC",
+     "name": "Art techniques and media",
+     "question_noun": "art technique or medium",
+     "definition": "A visual-art technique, process or medium (fresco, etching, gouache, collage).",
+     "exclusions": "Art movements and styles.",
+     "wordnet_anchors": [
+      "graphic_art.n.01",
+      "painting.n.01",
+      "printmaking.n.01",
+      "paint.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "printmaking technique"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "ART.LIT",
+     "name": "Literary genres and forms",
+     "question_noun": "literary genre or form",
+     "definition": "A genre or prose form of literature (novella, fable, satire, memoir).",
+     "exclusions": "Poetic forms (ART.POE).",
+     "wordnet_anchors": [
+      "literary_composition.n.01",
+      "story.n.02"
+     ],
+     "wordnet_exclude": [
+      "poem.n.01"
+     ],
+     "example_properties": [],
+     "overlap_group": "literature"
+    },
+    {
+     "leaf_id": "ART.POE",
+     "name": "Poetic forms",
+     "question_noun": "poetic form",
+     "definition": "A named form or type of poem or stanza (sonnet, villanelle, haiku, ode).",
+     "exclusions": "Metrical feet unless the question asks for them.",
+     "wordnet_anchors": [
+      "poem.n.01",
+      "stanza.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "literature"
+    },
+    {
+     "leaf_id": "ART.LNG",
+     "name": "Grammatical and linguistic terms",
+     "question_noun": "linguistic term",
+     "definition": "A technical term of grammar or linguistics naming a unit or category (morpheme, diphthong, gerund).",
+     "exclusions": "Figures of speech (ART.RHT).",
+     "wordnet_anchors": [
+      "part_of_speech.n.01",
+      "language_unit.n.01",
+      "phone.n.02"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "part of speech"
+     ],
+     "overlap_group": "language",
+     "risk": "Fuzzy boundary; the critic should reject vague questions here."
+    },
+    {
+     "leaf_id": "ART.MUS",
+     "name": "Musical forms and compositions",
+     "question_noun": "type of musical composition",
+     "definition": "A named musical form or type of composition (fugue, sonata, nocturne, toccata).",
+     "exclusions": "Instruments; popular-music genres unless the question asks for them.",
+     "wordnet_anchors": [
+      "musical_composition.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "music",
+     "change_from_outline": "Narrows 'music terminology', which is too broad to judge objectively."
+    },
+    {
+     "leaf_id": "ART.RHT",
+     "name": "Figures of speech",
+     "question_noun": "figure of speech",
+     "definition": "A named rhetorical device or figure of speech (simile, litotes, zeugma).",
+     "exclusions": "Grammatical categories.",
+     "wordnet_anchors": [
+      "rhetorical_device.n.01",
+      "trope.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "language",
+     "change_from_outline": "Added; replaces the overlap between 'linguistic terms' and 'literary genres'."
+    }
+   ]
+  },
+  {
+   "domain_id": "SPT",
+   "name": "Sports and games",
+   "leaves": [
+    {
+     "leaf_id": "SPT.SPO",
+     "name": "Sports",
+     "question_noun": "sport",
+     "definition": "A sport or athletic activity (lacrosse, curling, fencing).",
+     "exclusions": "Board and card games; brand names.",
+     "wordnet_anchors": [
+      "sport.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "played with a ball",
+      "winter sport",
+      "water sport"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "SPT.MAR",
+     "name": "Martial arts and combat sports",
+     "question_noun": "martial art",
+     "definition": "A martial art or combat sport (judo, kendo, capoeira, savate).",
+     "exclusions": "Individual moves (SPT.MOV).",
+     "wordnet_anchors": [
+      "martial_art.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "combat",
+     "risk": "Moderate answer space."
+    },
+    {
+     "leaf_id": "SPT.EQP",
+     "name": "Sports equipment",
+     "question_noun": "piece of sports equipment",
+     "definition": "Equipment used to play a sport (shuttlecock, puck, javelin, stirrup).",
+     "exclusions": "Clothing unless specific to the sport.",
+     "wordnet_anchors": [
+      "sports_equipment.n.01",
+      "game_equipment.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "SPT.MOV",
+     "name": "Moves and maneuvers",
+     "question_noun": "named move or maneuver in a sport or game",
+     "definition": "A named move, technique, jump or maneuver in a sport or game (axel, gambit, slalom, suplex).",
+     "exclusions": "Generic verbs (run, kick).",
+     "wordnet_anchors": [
+      "maneuver.n.03",
+      "maneuver.n.04",
+      "chess_move.n.01",
+      "jump.n.06"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "figure-skating jump",
+      "chess move"
+     ],
+     "overlap_group": "combat",
+     "risk": "Heterogeneous; best used with a property naming the sport."
+    },
+    {
+     "leaf_id": "SPT.CRD",
+     "name": "Card games",
+     "question_noun": "card game",
+     "definition": "A card game (cribbage, canasta, euchre, solitaire).",
+     "exclusions": "Trademarked game names.",
+     "wordnet_anchors": [
+      "card_game.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "tabletop"
+    },
+    {
+     "leaf_id": "SPT.BRD",
+     "name": "Board and tabletop games",
+     "question_noun": "board game",
+     "definition": "A traditional board or tabletop game (chess, backgammon, mancala, go).",
+     "exclusions": "Trademarked game names.",
+     "wordnet_anchors": [
+      "board_game.n.01",
+      "parlor_game.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": "tabletop",
+     "risk": "Many famous games are trademarks; the answer space of common nouns is small."
+    },
+    {
+     "leaf_id": "SPT.POS",
+     "name": "Playing positions",
+     "question_noun": "playing position in a team sport",
+     "definition": "A named position or role in a team sport (goalkeeper, quarterback, libero, hooker).",
+     "exclusions": "Coaching and officiating roles.",
+     "wordnet_anchors": [
+      "position.n.09",
+      "player.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "in cricket",
+      "in rugby"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "SPT.TOY",
+     "name": "Toys",
+     "question_noun": "toy",
+     "definition": "A kind of toy or plaything (kite, whirligig, kaleidoscope, marionette).",
+     "exclusions": "Brand names.",
+     "wordnet_anchors": [
+      "plaything.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    }
+   ]
+  },
+  {
+   "domain_id": "OCC",
+   "name": "Occupations and roles",
+   "leaves": [
+    {
+     "leaf_id": "OCC.TRD",
+     "name": "Skilled trades and crafts",
+     "question_noun": "skilled trade or craftsperson",
+     "definition": "A person in a skilled manual trade or craft (cooper, farrier, glazier, wheelwright).",
+     "exclusions": "Professional and office roles.",
+     "wordnet_anchors": [
+      "craftsman.n.03",
+      "skilled_worker.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "historical trade"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "OCC.HLT",
+     "name": "Healthcare roles",
+     "question_noun": "healthcare worker",
+     "definition": "A person whose job is in healthcare (midwife, podiatrist, anesthetist).",
+     "exclusions": "Patients; non-clinical hospital staff unless the question allows them.",
+     "wordnet_anchors": [
+      "health_professional.n.01",
+      "medical_practitioner.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "medical specialist"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "OCC.SCI",
+     "name": "Scientists",
+     "question_noun": "kind of scientist",
+     "definition": "A scientist named by field (entomologist, seismologist, botanist).",
+     "exclusions": "Names of individual scientists.",
+     "wordnet_anchors": [
+      "scientist.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "who studies animals",
+      "who studies the Earth"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "OCC.CRE",
+     "name": "Creative and performing roles",
+     "question_noun": "creative or performing artist",
+     "definition": "A person in a creative or performing role (sculptor, choreographer, puppeteer).",
+     "exclusions": "Craft trades (OCC.TRD).",
+     "wordnet_anchors": [
+      "artist.n.01",
+      "performer.n.01",
+      "writer.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [
+      "musician"
+     ],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "OCC.MAR",
+     "name": "Maritime roles",
+     "question_noun": "maritime job or role",
+     "definition": "A job or rank aboard ships or in seafaring (boatswain, coxswain, purser, helmsman).",
+     "exclusions": "Watercraft.",
+     "wordnet_anchors": [
+      "mariner.n.01",
+      "crewman.n.01",
+      "naval_officer.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "OCC.AGR",
+     "name": "Agricultural roles",
+     "question_noun": "agricultural job",
+     "definition": "A job in farming, herding, forestry or fishing (shepherd, drover, vintner, forester).",
+     "exclusions": "Agricultural tools.",
+     "wordnet_anchors": [
+      "farmer.n.01",
+      "herder.n.02",
+      "farmhand.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "OCC.LAW",
+     "name": "Legal and governmental roles",
+     "question_noun": "legal or governmental role",
+     "definition": "A legal, judicial or governmental office or role (magistrate, bailiff, notary, alderman).",
+     "exclusions": "Titles of nobility unless the question allows them.",
+     "wordnet_anchors": [
+      "lawyer.n.01",
+      "judge.n.01",
+      "official.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    },
+    {
+     "leaf_id": "OCC.REL",
+     "name": "Religious roles",
+     "question_noun": "religious role or office",
+     "definition": "A religious office, clergy rank or religious role (abbot, imam, deacon, cantor).",
+     "exclusions": "Proper names of religious figures.",
+     "wordnet_anchors": [
+      "clergyman.n.01",
+      "religious.n.01",
+      "spiritual_leader.n.01"
+     ],
+     "wordnet_exclude": [],
+     "example_properties": [],
+     "overlap_group": null
+    }
+   ]
+  }
+ ],
+ "changelog": [
+  "0.2 status (2026-12-08): owner approved all 12 domains; MAT.MET kept as a closed leaf; unseen-domain split to be chosen at the merge step.",
+  "0.2 (2026-12-08, owner decisions): TOL.WPN weapons replaced by TOL.CON containers and vessels; food and drink names derived from place names are accepted when in standard use as lowercase common nouns (FOD domain definition_note); thin leaves kept, gates decide.",
+  "0.1 (2026-12-08): first draft; six WordNet anchors corrected after validation."
+ ]
+}

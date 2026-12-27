@@ -1,0 +1,81 @@
+{
+  "tail_old": 3.0,
+  "new_gates": {
+    "tail_zipf": 3.0,
+    "min_rare": 3,
+    "min_common": 2
+  },
+  "new_accepted_with_exactly_min_rare": 28,
+  "accepted_old": 877,
+  "accepted_new": 877,
+  "gained": 0,
+  "lost": 0,
+  "lost_reasons": {},
+  "by_domain": {
+    "ANI": [
+      93,
+      93
+    ],
+    "FOD": [
+      81,
+      81
+    ],
+    "TOL": [
+      82,
+      82
+    ],
+    "PLT": [
+      76,
+      76
+    ],
+    "ERT": [
+      55,
+      55
+    ],
+    "MAT": [
+      50,
+      50
+    ],
+    "SCI": [
+      95,
+      95
+    ],
+    "BLT": [
+      90,
+      90
+    ],
+    "HOU": [
+      73,
+      73
+    ],
+    "ART": [
+      62,
+      62
+    ],
+    "SPT": [
+      49,
+      49
+    ],
+    "OCC": [
+      71,
+      71
+    ]
+  },
+  "by_family_lost": {},
+  "by_family_gained": {},
+  "leaves_old": {
+    "at_quota": 21,
+    "zero": 1,
+    "median": 8.0
+  },
+  "leaves_new": {
+    "at_quota": 21,
+    "zero": 1,
+    "median": 8.0
+  },
+  "default_rare_share_median_old": 0.45993589743589747,
+  "default_rare_share_median_new": 0.45993589743589747,
+  "gained_examples": [],
+  "lost_examples": [],
+  "band_words_top": []
+}

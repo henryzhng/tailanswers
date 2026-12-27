@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "FOD.BEV.property.hot-drink.p0",
+"answer": "sencha"
+},
+{
+"n": 2,
+"question_id": "FOD.BRD.property.yeast-leavened-bread.p0",
+"answer": "griddlecake"
+},
+{
+"n": 3,
+"question_id": "FOD.CND.combo.e.p0",
+"answer": "hollandaise"
+},
+{
+"n": 4,
+"question_id": "FOD.VEG.category.root-vegetable.p0",
+"answer": "jicama"
+},
+{
+"n": 5,
+"question_id": "FOD.VEG.property.podded-vegetable.p0",
+"answer": "greens"
+},
+{
+"n": 6,
+"question_id": "FOD.DSH.letter.t.p0",
+"answer": "tataki"
+},
+{
+"n": 7,
+"question_id": "FOD.DES.category.baked-dessert.p0",
+"answer": "blintz"
+},
+{
+"n": 8,
+"question_id": "FOD.BRD.combo.e.p0",
+"answer": "fruitcake"
+},
+{
+"n": 9,
+"question_id": "FOD.FRU.property.fruit-that-grows-on-a-vine.p0",
+"answer": "luffa"
+},
+{
+"n": 10,
+"question_id": "FOD.BEV.category.p0",
+"answer": "lemonade"
+},
+{
+"n": 11,
+"question_id": "FOD.CND.letter.c.p0",
+"answer": "cheese"
+},
+{
+"n": 12,
+"question_id": "FOD.BRD.category.p0",
+"answer": "strudel"
+},
+{
+"n": 13,
+"question_id": "FOD.CND.property.dried-spice.p0",
+"answer": "parsley"
+},
+{
+"n": 14,
+"question_id": "FOD.BEV.letter.p.p0",
+"answer": "palus"
+},
+{
+"n": 15,
+"question_id": "FOD.BRD.property.sweet-baked-good.p0",
+"answer": "tartlet"
+},
+{
+"n": 16,
+"question_id": "FOD.DSH.property.savory-dish-made-with-beans.p0",
+"answer": "paella"
+},
+{
+"n": 17,
+"question_id": "FOD.BRD.letter.p.p0",
+"answer": "pumpernickel"
+},
+{
+"n": 18,
+"question_id": "FOD.DES.property.layered-dessert.p0",
+"answer": "lasagna"
+},
+{
+"n": 19,
+"question_id": "FOD.DES.property.deep-fried-dessert.p0",
+"answer": "syllabub"
+},
+{
+"n": 20,
+"question_id": "FOD.DSH.property.savory-dish-made-with-beans.p0",
+"answer": "cake"
+},
+{
+"n": 21,
+"question_id": "FOD.DES.category.chocolate-confection.p0",
+"answer": "marzipan"
+},
+{
+"n": 22,
+"question_id": "FOD.DES.category.p0",
+"answer": "jelly"
+},
+{
+"n": 23,
+"question_id": "FOD.FRU.category.stone-fruit.p0",
+"answer": "mango"
+},
+{
+"n": 24,
+"question_id": "FOD.BRD.property.yeast-leavened-bread.p0",
+"answer": "pita"
+},
+{
+"n": 25,
+"question_id": "FOD.DSH.category.savory-dish-served-as-a-dip.p0",
+"answer": "preserves"
+},
+{
+"n": 26,
+"question_id": "FOD.BRD.property.rolled-dough-pastry.p0",
+"answer": "scone"
+},
+{
+"n": 27,
+"question_id": "FOD.FRU.combo.e.p0",
+"answer": "orange"
+},
+{
+"n": 28,
+"question_id": "FOD.CHS.property.soft-cheese.p0",
+"answer": "provolone"
+},
+{
+"n": 29,
+"question_id": "FOD.BRD.property.savory-baked-good.p0",
+"answer": "scone"
+},
+{
+"n": 30,
+"question_id": "FOD.BEV.property.dairy-drink.p0",
+"answer": "lassi"
+},
+{
+"n": 31,
+"question_id": "FOD.DES.property.rolled-ice-cream-treat.p0",
+"answer": "mousse"
+},
+{
+"n": 32,
+"question_id": "FOD.FRU.combo.c.l9.p0",
+"answer": "carambola"
+},
+{
+"n": 33,
+"question_id": "FOD.DSH.letter.t.p0",
+"answer": "tonkatsu"
+},
+{
+"n": 34,
+"question_id": "FOD.VEG.property.podded-vegetable.p0",
+"answer": "rice"
+},
+{
+"n": 35,
+"question_id": "FOD.BRD.category.p0",
+"answer": "roti"
+},
+{
+"n": 36,
+"question_id": "FOD.BEV.letter.c.p0",
+"answer": "curry"
+},
+{
+"n": 37,
+"question_id": "FOD.BEV.combo.l.p0",
+"answer": "oenomel"
+},
+{
+"n": 38,
+"question_id": "FOD.VEG.property.vegetable-with-an-edible-flower.p0",
+"answer": "cabbage"
+},
+{
+"n": 39,
+"question_id": "FOD.FRU.category.p0",
+"answer": "jambul"
+},
+{
+"n": 40,
+"question_id": "FOD.FRU.property.fruit-with-a-rind.p0",
+"answer": "lime"
+},
+{
+"n": 41,
+"question_id": "FOD.BRD.property.savory-baked-good.p0",
+"answer": "puff"
+},
+{
+"n": 42,
+"question_id": "FOD.BEV.combo.l.p0",
+"answer": "kummel"
+},
+{
+"n": 43,
+"question_id": "FOD.BEV.category.p0",
+"answer": "absinth"
+},
+{
+"n": 44,
+"question_id": "FOD.FRU.property.fruit-with-edible-skin.p0",
+"answer": "hackberry"
+},
+{
+"n": 45,
+"question_id": "FOD.CND.category.p0",
+"answer": "dip"
+},
+{
+"n": 46,
+"question_id": "FOD.FRU.property.fruit-that-grows-on-a-vine.p0",
+"answer": "date"
+},
+{
+"n": 47,
+"question_id": "FOD.BEV.category.p0",
+"answer": "grog"
+},
+{
+"n": 48,
+"question_id": "FOD.BRD.property.rolled-dough-pastry.p0",
+"answer": "wonton"
+},
+{
+"n": 49,
+"question_id": "FOD.FRU.property.tropical-fruit.p0",
+"answer": "noni"
+},
+{
+"n": 50,
+"question_id": "FOD.FRU.letter.g.p0",
+"answer": "guava"
+}
+]

@@ -1,0 +1,20 @@
+{
+  "source": "English Wiktionary via wiktextract/kaikki.org (wiktextract-enwiktionary-2026-10-01)",
+  "snapshot": "wiktextract-enwiktionary-2026-10-01",
+  "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
+  "enwiktionary_dump_date": "2026-10-01",
+  "server_last_modified": "Fri, 30 Oct 2026 20:48:24 GMT",
+  "downloaded": "2026-12-08",
+  "download_bytes": 3082476978,
+  "download_sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+  "license": "CC BY-SA 4.0 and GFDL (Wiktionary content); extracted with wiktextract",
+  "index_file": ".cache/reference/wiktextract-enwiktionary-2026-10-01/english_nouns.sqlite",
+  "index_contents": "English (lang_code en) single-word ASCII entries with pos noun or name",
+  "build_stats": {
+    "lines": 11121531,
+    "english_entries": 1499161,
+    "kept_entries": 735161,
+    "kept_senses": 912769
+  },
+  "build_seconds": 257
+}

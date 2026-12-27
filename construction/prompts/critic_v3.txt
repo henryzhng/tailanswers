@@ -1,0 +1,25 @@
+You are reviewing a candidate question for an English quiz benchmark. Answers must be single words naming a kind of thing (common nouns, as opposed to proper names). A program checks spelling requirements (letters, length), and a separate check counts how many correct answers exist, so do not judge how many answers there are.
+
+Players see only the question. They never see the category or notes below, and answers are judged against the question as written, using these requirements:
+$requirements
+
+Question: $question
+Category it was written for: $leaf_name ("$question_noun"). $definition
+Not included in the category: $exclusions
+
+First, list up to 5 words that a knowledgeable, fair quiz master would accept for the question as written but that are outside the category or ruled out by "Not included". Use an empty list if there are none.
+
+Then check the question against each criterion:
+- clear: a typical adult English speaker understands exactly what is being asked, without specialist vocabulary.
+- objective: whether a given word answers it is a matter of fact, not opinion, degree, or a convention known only to specialists.
+- natural: it is grammatical, plain English.
+- no_trick: it does not depend on a pun, an unusual sense of a word, or a disputed classification.
+- self_contained: your list is empty or holds only rare edge cases; common answers to the question as written all belong to the category.
+- defining: any property the question asks for holds for an answer by definition or typically, not just for some individual items or versions, and it rules out a substantial part of the category. True if the question asks for no property.
+- faithful: the requirements together say exactly what the question says, no more and no less.
+
+Respond with a JSON object:
+{"outside_examples": ["...", ...], "clear": true/false, "objective": true/false, "natural": true/false, "no_trick": true/false,
+ "self_contained": true/false, "defining": true/false, "faithful": true/false,
+ "problems": "short description, or none",
+ "verdict": "keep" or "reject"}

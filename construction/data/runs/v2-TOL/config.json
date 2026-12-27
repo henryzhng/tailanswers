@@ -1,0 +1,92 @@
+{
+  "run_id": "v2-TOL",
+  "started": "2026-12-09T18:49:01",
+  "domains": [
+    "TOL"
+  ],
+  "taxonomy": "taxonomy/taxonomy_v0.3.1.json",
+  "taxonomy_version": "0.3.1",
+  "inventory": "/home/triangle/research/elicitation/data/inventories/inventory_0.3.1.jsonl",
+  "seed": 0,
+  "models": {
+    "qwen": {
+      "key": "qwen",
+      "hf_id": "Qwen/Qwen3.8-27B-FP8",
+      "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+      "family": "Qwen (Alibaba)",
+      "max_model_len": 8192,
+      "max_num_seqs": 96,
+      "gpu_memory_utilization": 0.95
+    },
+    "gemma": {
+      "key": "gemma",
+      "hf_id": "google/gemma-4-31B-it-qat-w4a16-ct",
+      "revision": "52f3f65bc7a02d555763bc923bd1d9094898219d",
+      "family": "Gemma (Google)",
+      "max_model_len": 8192,
+      "max_num_seqs": 256,
+      "gpu_memory_utilization": 0.95
+    }
+  },
+  "judge_models": [
+    "qwen",
+    "gemma"
+  ],
+  "generator_models": [
+    "qwen",
+    "gemma"
+  ],
+  "rubric_version": "rubric-v4",
+  "round2_max_tokens": 7000,
+  "attestation_source": "English Wiktionary via wiktextract/kaikki.org (wiktextract-enwiktionary-2026-10-01)",
+  "frequency_source": "wordfreq==3.1.1 (en, wordlist=large)",
+  "frequency_rule": "freq-v2-max-over-wordnet-and-wiktionary-base-forms-and-spelling-variants",
+  "reference_source": "WordNet 3.0 via nltk==3.10.4",
+  "versions": {
+    "vllm": "0.35.0",
+    "torch": "2.14.0",
+    "transformers": "5.25.1",
+    "wordfreq": "3.1.1",
+    "nltk": "3.10.4"
+  },
+  "settings": {
+    "propose_prompt": "propose_questions_v2.txt",
+    "critic_prompt": "critic_v3.txt",
+    "requirements_version": "requirements-v1",
+    "tiebreak_model": "qwen",
+    "gates": {
+      "min_accepted": 10,
+      "min_rare": 3,
+      "min_common": 2,
+      "min_spread": 1.5,
+      "tail_zipf": 3.0
+    },
+    "generation_sampling": {
+      "qwen": {
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "top_k": 20,
+        "presence_penalty": 1.5
+      },
+      "gemma": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 64
+      }
+    },
+    "explorer_strategies": {
+      "ordinary": "List correct answers as they come to mind.",
+      "unfamiliar": "Concentrate on correct answers that are less familiar: real, established words that many people would not think of. Every answer must still be correct.",
+      "systematic": "Work systematically: think of the main subgroups of the category, then give correct answers from as many different subgroups as you can."
+    },
+    "max_answers_per_call": 30,
+    "letter_questions_per_leaf": 12,
+    "combo_questions_per_leaf": 3,
+    "proposals_per_model": 10,
+    "property_questions_per_leaf": 6,
+    "subgroup_questions_per_leaf": 3,
+    "inventory_sample_per_question": 20,
+    "controls_per_type": 2
+  },
+  "finished": "2026-12-09T19:51:52"
+}

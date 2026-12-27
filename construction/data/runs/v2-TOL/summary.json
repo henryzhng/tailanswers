@@ -1,0 +1,73 @@
+{
+  "question_status": {
+    "accepted": 82,
+    "rejected_gates": 33,
+    "rejected_critic": 17
+  },
+  "accepted_by_domain": {
+    "TOL": 82
+  },
+  "accepted_by_family": {
+    "category": 15,
+    "letter": 33,
+    "combo": 13,
+    "property": 21
+  },
+  "candidates_by_family": {
+    "category": 32,
+    "letter": 33,
+    "combo": 19,
+    "property": 48
+  },
+  "gate_failures": {
+    "too_few_accepted": 32,
+    "too_few_common": 18,
+    "frequency_spread_too_small": 15,
+    "too_few_rare": 23
+  },
+  "answer_verdicts": {
+    "accept": 2584,
+    "reject": 2669,
+    "unresolved": 63
+  },
+  "answer_attestation": {
+    "attested": 5103,
+    "absent": 160,
+    "null": 39,
+    "proper_name_only": 9,
+    "capitalized_only": 3,
+    "obsolete_only": 2
+  },
+  "accepted_variant_name": 55,
+  "answer_verdict_reasons": {
+    "round1_unanimous_accept": 2516,
+    "round1_unanimous_reject": 1741,
+    "round2_tiebreak_accept": 71,
+    "round2_tiebreak_reject": 427,
+    "round2_tiebreak_uncertain": 63,
+    "deterministic_unattested_absent": 386,
+    "deterministic_constraint": 493,
+    "deterministic_format": 39,
+    "deterministic_unattested_obsolete_only": 3,
+    "deterministic_category_name": 23,
+    "deterministic_unattested_capitalized_only": 4,
+    "deterministic_unattested_proper_name_only": 8
+  },
+  "judge_round1_agreement": 0.8850145288501453,
+  "share_sent_to_round2": 0.11643835616438356,
+  "judge_parse_failures": 1,
+  "control_verdicts": {
+    "control_invented": {
+      "reject": 228
+    },
+    "control_wrong_category": {
+      "reject": 227,
+      "accept": 3
+    }
+  },
+  "accepted_answers_frequency_missing": 238,
+  "llm_requests": 10192,
+  "llm_prompt_tokens": 4791640,
+  "llm_completion_tokens": 1070954,
+  "llm_wall_seconds": 3764.4
+}

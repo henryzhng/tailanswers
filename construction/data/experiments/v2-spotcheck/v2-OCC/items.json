@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "OCC.REL.property.male-religious-officer.p0",
+"answer": "cantor"
+},
+{
+"n": 2,
+"question_id": "OCC.CRE.property.sculptor-who-works-with-stone.p0",
+"answer": "encyclopedist"
+},
+{
+"n": 3,
+"question_id": "OCC.AGR.category.p0",
+"answer": "shipper"
+},
+{
+"n": 4,
+"question_id": "OCC.TRD.property.skilled-trade-that-works-with-glass.p0",
+"answer": "blower"
+},
+{
+"n": 5,
+"question_id": "OCC.TRD.property.skilled-trade-that-works-with-wood.p0",
+"answer": "sailor"
+},
+{
+"n": 6,
+"question_id": "OCC.CRE.letter.v.p0",
+"answer": "visualizer"
+},
+{
+"n": 7,
+"question_id": "OCC.AGR.category.job-in-forestry.p0",
+"answer": "goatherd"
+},
+{
+"n": 8,
+"question_id": "OCC.CRE.category.p0",
+"answer": "bandleader"
+},
+{
+"n": 9,
+"question_id": "OCC.REL.category.p0",
+"answer": "saint"
+},
+{
+"n": 10,
+"question_id": "OCC.AGR.category.p0",
+"answer": "woodsman"
+},
+{
+"n": 11,
+"question_id": "OCC.MAR.combo.r.p0",
+"answer": "mariner"
+},
+{
+"n": 12,
+"question_id": "OCC.SCI.combo.r.p0",
+"answer": "scholar"
+},
+{
+"n": 13,
+"question_id": "OCC.REL.property.religious-role-that-leads-a-congregation.p0",
+"answer": "rector"
+},
+{
+"n": 14,
+"question_id": "OCC.LAW.letter.p.p0",
+"answer": "pope"
+},
+{
+"n": 15,
+"question_id": "OCC.HLT.category.clinical-healthcare-professional-who-wor.p0",
+"answer": "nurse"
+},
+{
+"n": 16,
+"question_id": "OCC.LAW.property.governmental-role-in-a-city.p0",
+"answer": "engineer"
+},
+{
+"n": 17,
+"question_id": "OCC.SCI.combo.t.p0",
+"answer": "botanist"
+},
+{
+"n": 18,
+"question_id": "OCC.MAR.category.ship-s-officer.p0",
+"answer": "steerer"
+},
+{
+"n": 19,
+"question_id": "OCC.AGR.property.manager-of-a-poultry-farm.p0",
+"answer": "keeper"
+},
+{
+"n": 20,
+"question_id": "OCC.LAW.property.governmental-role-in-a-city.p0",
+"answer": "planner"
+},
+{
+"n": 21,
+"question_id": "OCC.AGR.category.job-in-fishing.p0",
+"answer": "smoker"
+},
+{
+"n": 22,
+"question_id": "OCC.CRE.category.p0",
+"answer": "milliner"
+},
+{
+"n": 23,
+"question_id": "OCC.REL.combo.t.p0",
+"answer": "priest"
+},
+{
+"n": 24,
+"question_id": "OCC.HLT.category.clinical-healthcare-professional-who-wor.p0",
+"answer": "hakim"
+},
+{
+"n": 25,
+"question_id": "OCC.LAW.category.governmental-role-in-the-executive-branc.p0",
+"answer": "mayor"
+},
+{
+"n": 26,
+"question_id": "OCC.CRE.category.writer.p0",
+"answer": "copyist"
+},
+{
+"n": 27,
+"question_id": "OCC.HLT.letter.p.p0",
+"answer": "periodontist"
+},
+{
+"n": 28,
+"question_id": "OCC.TRD.property.skilled-trade-that-works-with-stone.p0",
+"answer": "paver"
+},
+{
+"n": 29,
+"question_id": "OCC.CRE.property.puppeteer-who-performs-marionettes.p0",
+"answer": "operator"
+},
+{
+"n": 30,
+"question_id": "OCC.REL.category.islamic-religious-role.p0",
+"answer": "faqir"
+},
+{
+"n": 31,
+"question_id": "OCC.AGR.property.person-who-drives-cattle-overland.p0",
+"answer": "stockman"
+},
+{
+"n": 32,
+"question_id": "OCC.HLT.combo.t.p0",
+"answer": "optometrist"
+},
+{
+"n": 33,
+"question_id": "OCC.CRE.letter.s.p0",
+"answer": "sculpturer"
+},
+{
+"n": 34,
+"question_id": "OCC.TRD.property.skilled-trade-that-works-with-wood.p0",
+"answer": "organbuilder"
+},
+{
+"n": 35,
+"question_id": "OCC.SCI.letter.p.p0",
+"answer": "pomologist"
+},
+{
+"n": 36,
+"question_id": "OCC.LAW.category.p0",
+"answer": "arbitrator"
+},
+{
+"n": 37,
+"question_id": "OCC.LAW.combo.e.p0",
+"answer": "dodge"
+},
+{
+"n": 38,
+"question_id": "OCC.TRD.property.skilled-trade-that-works-with-metal.p0",
+"answer": "roller"
+},
+{
+"n": 39,
+"question_id": "OCC.TRD.letter.g.p0",
+"answer": "glassblower"
+},
+{
+"n": 40,
+"question_id": "OCC.LAW.combo.e.p0",
+"answer": "magistrate"
+},
+{
+"n": 41,
+"question_id": "OCC.CRE.category.visual-artist.p0",
+"answer": "delineator"
+},
+{
+"n": 42,
+"question_id": "OCC.LAW.combo.e.p0",
+"answer": "bridge"
+},
+{
+"n": 43,
+"question_id": "OCC.AGR.combo.r.p0",
+"answer": "cultivator"
+},
+{
+"n": 44,
+"question_id": "OCC.REL.letter.a.p0",
+"answer": "archimandrite"
+},
+{
+"n": 45,
+"question_id": "OCC.MAR.category.p0",
+"answer": "skipper"
+},
+{
+"n": 46,
+"question_id": "OCC.REL.category.p0",
+"answer": "sahib"
+},
+{
+"n": 47,
+"question_id": "OCC.AGR.combo.r.p0",
+"answer": "sheepherder"
+},
+{
+"n": 48,
+"question_id": "OCC.CRE.category.writer.p0",
+"answer": "scriptwriter"
+},
+{
+"n": 49,
+"question_id": "OCC.LAW.combo.r.p0",
+"answer": "regulator"
+},
+{
+"n": 50,
+"question_id": "OCC.TRD.combo.m.l10.p0",
+"answer": "magistrate"
+}
+]

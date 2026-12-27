@@ -1,0 +1,7 @@
+Below are candidate quiz questions in the category "$leaf_name". Some may ask for essentially the same set of answers in different words (for example "nocturnal mammal" and "mammal active at night").
+
+$numbered_list
+
+Group the numbers of questions that ask for essentially the same set of answers. Every number must appear in exactly one group; a question with no duplicate forms a group by itself.
+
+Respond with a JSON object: {"groups": [[1], [2, 5], [3], ...]}

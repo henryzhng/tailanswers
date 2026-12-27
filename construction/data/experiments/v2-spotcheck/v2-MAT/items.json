@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "MAT.BLD.category.building-material-that-is-a-type-of-ston.p0",
+"answer": "grindstone"
+},
+{
+"n": 2,
+"question_id": "MAT.MIN.property.metallic-ore.p0",
+"answer": "wolframite"
+},
+{
+"n": 3,
+"question_id": "MAT.MET.category.transition-metal.p0",
+"answer": "zinc"
+},
+{
+"n": 4,
+"question_id": "MAT.MET.property.radioactive-metallic-element.p0",
+"answer": "roentgenium"
+},
+{
+"n": 5,
+"question_id": "MAT.BLD.combo.d.p0",
+"answer": "mud"
+},
+{
+"n": 6,
+"question_id": "MAT.MET.combo.m.p0",
+"answer": "indium"
+},
+{
+"n": 7,
+"question_id": "MAT.GEM.property.hard-gemstone.p0",
+"answer": "moissanite"
+},
+{
+"n": 8,
+"question_id": "MAT.MIN.property.metallic-ore.p0",
+"answer": "pyroxene"
+},
+{
+"n": 9,
+"question_id": "MAT.FIB.category.p0",
+"answer": "angora"
+},
+{
+"n": 10,
+"question_id": "MAT.ROC.combo.e.p0",
+"answer": "sandstone"
+},
+{
+"n": 11,
+"question_id": "MAT.MIN.category.gemstone.p0",
+"answer": "coral"
+},
+{
+"n": 12,
+"question_id": "MAT.BLD.property.building-material-made-of-metal.p0",
+"answer": "linoleum"
+},
+{
+"n": 13,
+"question_id": "MAT.MET.category.p0",
+"answer": "holmium"
+},
+{
+"n": 14,
+"question_id": "MAT.FIB.property.protein-based-textile-fiber.p0",
+"answer": "strand"
+},
+{
+"n": 15,
+"question_id": "MAT.FIB.category.plant-based-textile-fiber.p0",
+"answer": "qiviut"
+},
+{
+"n": 16,
+"question_id": "MAT.ALY.category.p0",
+"answer": "silver"
+},
+{
+"n": 17,
+"question_id": "MAT.ROC.category.sedimentary-rock.p0",
+"answer": "chert"
+},
+{
+"n": 18,
+"question_id": "MAT.BLD.category.building-material-that-is-a-type-of-ston.p0",
+"answer": "shale"
+},
+{
+"n": 19,
+"question_id": "MAT.PLY.property.recyclable-plastic.p0",
+"answer": "lid"
+},
+{
+"n": 20,
+"question_id": "MAT.GEM.category.p0",
+"answer": "tourmaline"
+},
+{
+"n": 21,
+"question_id": "MAT.ALY.property.magnetic-alloy.p0",
+"answer": "pinchbeck"
+},
+{
+"n": 22,
+"question_id": "MAT.BLD.category.building-material-that-is-a-type-of-wood.p0",
+"answer": "oak"
+},
+{
+"n": 23,
+"question_id": "MAT.FIB.category.synthetic-textile-fiber.p0",
+"answer": "twill"
+},
+{
+"n": 24,
+"question_id": "MAT.GEM.category.p0",
+"answer": "carnelian"
+},
+{
+"n": 25,
+"question_id": "MAT.BLD.combo.g.p0",
+"answer": "coping"
+},
+{
+"n": 26,
+"question_id": "MAT.MET.property.radioactive-metallic-element.p0",
+"answer": "berkelium"
+},
+{
+"n": 27,
+"question_id": "MAT.ROC.letter.s.p0",
+"answer": "shingle"
+},
+{
+"n": 28,
+"question_id": "MAT.MIN.property.fluorescent-mineral.p0",
+"answer": "barite"
+},
+{
+"n": 29,
+"question_id": "MAT.GEM.property.blue-gemstone.p0",
+"answer": "corundum"
+},
+{
+"n": 30,
+"question_id": "MAT.MET.property.metal-used-in-coins.p0",
+"answer": "aluminum"
+},
+{
+"n": 31,
+"question_id": "MAT.MIN.letter.a.p0",
+"answer": "antimonite"
+},
+{
+"n": 32,
+"question_id": "MAT.GEM.property.blue-gemstone.p0",
+"answer": "benitoite"
+},
+{
+"n": 33,
+"question_id": "MAT.BLD.category.building-material-that-is-a-type-of-wood.p0",
+"answer": "spillikin"
+},
+{
+"n": 34,
+"question_id": "MAT.GEM.property.blue-gemstone.p0",
+"answer": "tourmaline"
+},
+{
+"n": 35,
+"question_id": "MAT.MIN.property.transparent-mineral.p0",
+"answer": "sphene"
+},
+{
+"n": 36,
+"question_id": "MAT.ROC.category.igneous-rock.p0",
+"answer": "granite"
+},
+{
+"n": 37,
+"question_id": "MAT.PLY.combo.n.p0",
+"answer": "boron"
+},
+{
+"n": 38,
+"question_id": "MAT.GEM.property.hard-gemstone.p0",
+"answer": "garnet"
+},
+{
+"n": 39,
+"question_id": "MAT.MIN.property.transparent-mineral.p0",
+"answer": "gadolinite"
+},
+{
+"n": 40,
+"question_id": "MAT.PLY.property.recyclable-plastic.p0",
+"answer": "thermoplastic"
+},
+{
+"n": 41,
+"question_id": "MAT.GEM.property.green-gemstone.p0",
+"answer": "chrysoprase"
+},
+{
+"n": 42,
+"question_id": "MAT.MIN.combo.e.p0",
+"answer": "chlorite"
+},
+{
+"n": 43,
+"question_id": "MAT.MIN.property.fluorescent-mineral.p0",
+"answer": "carnelian"
+},
+{
+"n": 44,
+"question_id": "MAT.GEM.property.organic-gemstone.p0",
+"answer": "amber"
+},
+{
+"n": 45,
+"question_id": "MAT.PLY.category.acrylic-polymer.p0",
+"answer": "acrylate"
+},
+{
+"n": 46,
+"question_id": "MAT.BLD.letter.s.p0",
+"answer": "staff"
+},
+{
+"n": 47,
+"question_id": "MAT.BLD.category.p0",
+"answer": "coign"
+},
+{
+"n": 48,
+"question_id": "MAT.ROC.combo.e.p0",
+"answer": "caliche"
+},
+{
+"n": 49,
+"question_id": "MAT.MET.property.radioactive-metallic-element.p0",
+"answer": "nihonium"
+},
+{
+"n": 50,
+"question_id": "MAT.PLY.letter.a.p0",
+"answer": "azide"
+}
+]

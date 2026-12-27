@@ -1,0 +1,26 @@
+{
+  "exp": "probe-01",
+  "items_file": "data/experiments/probe-01/items.jsonl",
+  "n_items": 86,
+  "variants": [
+    "production",
+    "nodef",
+    "direct_evidence",
+    "direct_noevidence",
+    "grounded_direct",
+    "decomposed_evidence",
+    "decomposed_noevidence"
+  ],
+  "models": {
+    "qwen": {
+      "hf_id": "Qwen/Qwen3.8-27B-FP8",
+      "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81"
+    },
+    "gemma": {
+      "hf_id": "google/gemma-4-31B-it-qat-w4a16-ct",
+      "revision": "52f3f65bc7a02d555763bc923bd1d9094898219d"
+    }
+  },
+  "started_at": "2026-12-09T05:15:54.266998+00:00",
+  "git_commit": null
+}

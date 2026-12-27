@@ -1,0 +1,1073 @@
+{
+  "release": "data/v1.0",
+  "question_flag": 0.5,
+  "held_out": {
+    "leaf": {
+      "questions": 190,
+      "flagged": 10
+    },
+    "domain": {
+      "questions": 210,
+      "flagged": 0
+    }
+  },
+  "flagged_questions": [
+    {
+      "question_id": "ERT.HAZ.category.meteorological-natural-disaster.p0",
+      "question": "a meteorological natural disaster",
+      "leaf": "ERT.HAZ",
+      "held_out_as": "leaf",
+      "seeds": 14,
+      "shared": 14,
+      "share": 1.0,
+      "rare_shared": 3,
+      "rare": 3,
+      "best_seen_question": "a destructive weather phenomenon",
+      "best_seen_leaf": "ERT.WTH",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "MAT.BLD.category.building-material-that-is-a-type-of-ston.p0",
+      "question": "a building material that is a type of stone",
+      "leaf": "MAT.BLD",
+      "held_out_as": "leaf",
+      "seeds": 35,
+      "shared": 29,
+      "share": 0.829,
+      "rare_shared": 14,
+      "rare": 16,
+      "best_seen_question": "a type of rock",
+      "best_seen_leaf": "MAT.ROC",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "TOL.AGR.property.garden-tool-used-for-cutting.p0",
+      "question": "a garden tool used for cutting",
+      "leaf": "TOL.AGR",
+      "held_out_as": "leaf",
+      "seeds": 15,
+      "shared": 11,
+      "share": 0.733,
+      "rare_shared": 4,
+      "rare": 5,
+      "best_seen_question": "a cutting hand tool",
+      "best_seen_leaf": "TOL.HND",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "ERT.ECO.category.aquatic-ecosystem.p0",
+      "question": "an aquatic ecosystem",
+      "leaf": "ERT.ECO",
+      "held_out_as": "leaf",
+      "seeds": 34,
+      "shared": 22,
+      "share": 0.647,
+      "rare_shared": 0,
+      "rare": 2,
+      "best_seen_question": "a body of water",
+      "best_seen_leaf": "ERT.WAT",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "HOU.BED.property.bed-linen-made-of-cotton.p0",
+      "question": "a bed linen made of cotton",
+      "leaf": "HOU.BED",
+      "held_out_as": "leaf",
+      "seeds": 11,
+      "shared": 7,
+      "share": 0.636,
+      "rare_shared": 5,
+      "rare": 5,
+      "best_seen_question": "a woven cotton fabric",
+      "best_seen_leaf": "HOU.FAB",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "MAT.BLD.category.building-material-that-is-a-type-of-wood.p0",
+      "question": "a building material that is a type of wood",
+      "leaf": "MAT.BLD",
+      "held_out_as": "leaf",
+      "seeds": 38,
+      "shared": 24,
+      "share": 0.632,
+      "rare_shared": 2,
+      "rare": 12,
+      "best_seen_question": "a tree",
+      "best_seen_leaf": "PLT.TRE",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "PLT.VIN.property.vine-that-produces-edible-fruit.p0",
+      "question": "a vine that produces edible fruit",
+      "leaf": "PLT.VIN",
+      "held_out_as": "leaf",
+      "seeds": 24,
+      "shared": 14,
+      "share": 0.583,
+      "rare_shared": 4,
+      "rare": 10,
+      "best_seen_question": "a fruit that grows on a vine",
+      "best_seen_leaf": "FOD.FRU",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "TOL.AGR.property.garden-tool-with-a-long-handle.p0",
+      "question": "a garden tool with a long handle",
+      "leaf": "TOL.AGR",
+      "held_out_as": "leaf",
+      "seeds": 14,
+      "shared": 7,
+      "share": 0.5,
+      "rare_shared": 1,
+      "rare": 2,
+      "best_seen_question": "a hand tool",
+      "best_seen_leaf": "TOL.HND",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "TOL.AGR.property.hand-held-garden-tool.p0",
+      "question": "a hand-held garden tool",
+      "leaf": "TOL.AGR",
+      "held_out_as": "leaf",
+      "seeds": 22,
+      "shared": 11,
+      "share": 0.5,
+      "rare_shared": 3,
+      "rare": 9,
+      "best_seen_question": "a hand tool",
+      "best_seen_leaf": "TOL.HND",
+      "best_seen_split": "train"
+    },
+    {
+      "question_id": "TOL.MSR.property.measuring-instrument-for-length.p0",
+      "question": "a measuring instrument for length",
+      "leaf": "TOL.MSR",
+      "held_out_as": "leaf",
+      "seeds": 12,
+      "shared": 6,
+      "share": 0.5,
+      "rare_shared": 2,
+      "rare": 3,
+      "best_seen_question": "a measuring hand tool",
+      "best_seen_leaf": "TOL.HND",
+      "best_seen_split": "train"
+    }
+  ],
+  "unseen_leaves": [
+    {
+      "leaf": "ANI.INS",
+      "seeds": 207,
+      "share_in_seen_pool": 0.106,
+      "best_seen_leaf": "ANI.FSH",
+      "share_in_best_leaf": 0.014
+    },
+    {
+      "leaf": "ANI.MAM",
+      "seeds": 333,
+      "share_in_seen_pool": 0.081,
+      "best_seen_leaf": "MAT.FIB",
+      "share_in_best_leaf": 0.015
+    },
+    {
+      "leaf": "ART.TEC",
+      "seeds": 191,
+      "share_in_seen_pool": 0.361,
+      "best_seen_leaf": "MAT.MIN",
+      "share_in_best_leaf": 0.11
+    },
+    {
+      "leaf": "BLT.RTE",
+      "seeds": 115,
+      "share_in_seen_pool": 0.191,
+      "best_seen_leaf": "BLT.ARC",
+      "share_in_best_leaf": 0.061
+    },
+    {
+      "leaf": "COM.BKP",
+      "seeds": 73,
+      "share_in_seen_pool": 0.247,
+      "best_seen_leaf": "ART.LNG",
+      "share_in_best_leaf": 0.068
+    },
+    {
+      "leaf": "COM.PUN",
+      "seeds": 57,
+      "share_in_seen_pool": 0.211,
+      "best_seen_leaf": "ART.LNG",
+      "share_in_best_leaf": 0.123
+    },
+    {
+      "leaf": "ERT.ECO",
+      "seeds": 110,
+      "share_in_seen_pool": 0.545,
+      "best_seen_leaf": "ERT.LND",
+      "share_in_best_leaf": 0.318
+    },
+    {
+      "leaf": "ERT.HAZ",
+      "seeds": 42,
+      "share_in_seen_pool": 0.452,
+      "best_seen_leaf": "ERT.WTH",
+      "share_in_best_leaf": 0.405
+    },
+    {
+      "leaf": "FOD.BEV",
+      "seeds": 228,
+      "share_in_seen_pool": 0.162,
+      "best_seen_leaf": "FOD.DES",
+      "share_in_best_leaf": 0.022
+    },
+    {
+      "leaf": "FOD.DSH",
+      "seeds": 266,
+      "share_in_seen_pool": 0.233,
+      "best_seen_leaf": "FOD.BRD",
+      "share_in_best_leaf": 0.064
+    },
+    {
+      "leaf": "HOU.BED",
+      "seeds": 47,
+      "share_in_seen_pool": 0.404,
+      "best_seen_leaf": "HOU.FAB",
+      "share_in_best_leaf": 0.213
+    },
+    {
+      "leaf": "HOU.FUR",
+      "seeds": 126,
+      "share_in_seen_pool": 0.357,
+      "best_seen_leaf": "BLT.ARC",
+      "share_in_best_leaf": 0.111
+    },
+    {
+      "leaf": "MAT.BLD",
+      "seeds": 221,
+      "share_in_seen_pool": 0.493,
+      "best_seen_leaf": "MAT.ROC",
+      "share_in_best_leaf": 0.145
+    },
+    {
+      "leaf": "MAT.PLY",
+      "seeds": 61,
+      "share_in_seen_pool": 0.197,
+      "best_seen_leaf": "MAT.FIB",
+      "share_in_best_leaf": 0.18
+    },
+    {
+      "leaf": "OCC.LAW",
+      "seeds": 183,
+      "share_in_seen_pool": 0.169,
+      "best_seen_leaf": "OCC.REL",
+      "share_in_best_leaf": 0.077
+    },
+    {
+      "leaf": "OCC.MAR",
+      "seeds": 73,
+      "share_in_seen_pool": 0.479,
+      "best_seen_leaf": "OCC.TRD",
+      "share_in_best_leaf": 0.315
+    },
+    {
+      "leaf": "PLT.FUN",
+      "seeds": 46,
+      "share_in_seen_pool": 0.087,
+      "best_seen_leaf": "ANI.MOL",
+      "share_in_best_leaf": 0.022
+    },
+    {
+      "leaf": "PLT.VIN",
+      "seeds": 110,
+      "share_in_seen_pool": 0.555,
+      "best_seen_leaf": "FOD.FRU",
+      "share_in_best_leaf": 0.191
+    },
+    {
+      "leaf": "SPT.POS",
+      "seeds": 70,
+      "share_in_seen_pool": 0.229,
+      "best_seen_leaf": "TOL.MPT",
+      "share_in_best_leaf": 0.086
+    },
+    {
+      "leaf": "SPT.SPO",
+      "seeds": 174,
+      "share_in_seen_pool": 0.207,
+      "best_seen_leaf": "SPT.EQP",
+      "share_in_best_leaf": 0.103
+    },
+    {
+      "leaf": "TOL.AGR",
+      "seeds": 65,
+      "share_in_seen_pool": 0.738,
+      "best_seen_leaf": "TOL.HND",
+      "share_in_best_leaf": 0.431
+    },
+    {
+      "leaf": "TOL.MSR",
+      "seeds": 180,
+      "share_in_seen_pool": 0.15,
+      "best_seen_leaf": "TOL.HND",
+      "share_in_best_leaf": 0.106
+    }
+  ],
+  "unseen_leaf_answer_overlap": 0.254,
+  "leaf_pairs": [
+    {
+      "leaves": [
+        "MAT.GEM",
+        "MAT.MIN"
+      ],
+      "share_of_first_in_second": 0.785,
+      "share_of_second_in_first": 0.284
+    },
+    {
+      "leaves": [
+        "COM.PUB",
+        "COM.REF"
+      ],
+      "share_of_first_in_second": 0.128,
+      "share_of_second_in_first": 0.692
+    },
+    {
+      "leaves": [
+        "ERT.CST",
+        "ERT.LND"
+      ],
+      "share_of_first_in_second": 0.65,
+      "share_of_second_in_first": 0.187
+    },
+    {
+      "leaves": [
+        "COM.NOI",
+        "COM.VOC"
+      ],
+      "share_of_first_in_second": 0.219,
+      "share_of_second_in_first": 0.559
+    },
+    {
+      "leaves": [
+        "BLT.BLD",
+        "BLT.DWL"
+      ],
+      "share_of_first_in_second": 0.198,
+      "share_of_second_in_first": 0.527
+    },
+    {
+      "leaves": [
+        "HOU.TAB",
+        "TOL.CON"
+      ],
+      "share_of_first_in_second": 0.5,
+      "share_of_second_in_first": 0.18
+    },
+    {
+      "leaves": [
+        "IDE.MYT",
+        "IDE.SPR"
+      ],
+      "share_of_first_in_second": 0.469,
+      "share_of_second_in_first": 0.473
+    },
+    {
+      "leaves": [
+        "IDE.SCI",
+        "IDE.SOS"
+      ],
+      "share_of_first_in_second": 0.039,
+      "share_of_second_in_first": 0.462
+    },
+    {
+      "leaves": [
+        "TOL.AGR",
+        "TOL.HND"
+      ],
+      "share_of_first_in_second": 0.431,
+      "share_of_second_in_first": 0.153
+    },
+    {
+      "leaves": [
+        "ERT.HAZ",
+        "ERT.WTH"
+      ],
+      "share_of_first_in_second": 0.405,
+      "share_of_second_in_first": 0.116
+    },
+    {
+      "leaves": [
+        "ART.LNG",
+        "ART.RHT"
+      ],
+      "share_of_first_in_second": 0.046,
+      "share_of_second_in_first": 0.396
+    },
+    {
+      "leaves": [
+        "FOD.FRU",
+        "PLT.TRE"
+      ],
+      "share_of_first_in_second": 0.395,
+      "share_of_second_in_first": 0.23
+    },
+    {
+      "leaves": [
+        "ART.LIT",
+        "ART.POE"
+      ],
+      "share_of_first_in_second": 0.159,
+      "share_of_second_in_first": 0.391
+    },
+    {
+      "leaves": [
+        "ERT.GLC",
+        "ERT.LND"
+      ],
+      "share_of_first_in_second": 0.385,
+      "share_of_second_in_first": 0.072
+    },
+    {
+      "leaves": [
+        "ERT.CST",
+        "ERT.ECO"
+      ],
+      "share_of_first_in_second": 0.35,
+      "share_of_second_in_first": 0.191
+    },
+    {
+      "leaves": [
+        "TOL.FST",
+        "TOL.MPT"
+      ],
+      "share_of_first_in_second": 0.349,
+      "share_of_second_in_first": 0.09
+    },
+    {
+      "leaves": [
+        "ART.MUS",
+        "ART.POE"
+      ],
+      "share_of_first_in_second": 0.096,
+      "share_of_second_in_first": 0.326
+    },
+    {
+      "leaves": [
+        "ERT.ECO",
+        "ERT.LND"
+      ],
+      "share_of_first_in_second": 0.318,
+      "share_of_second_in_first": 0.167
+    },
+    {
+      "leaves": [
+        "OCC.MAR",
+        "OCC.TRD"
+      ],
+      "share_of_first_in_second": 0.315,
+      "share_of_second_in_first": 0.089
+    },
+    {
+      "leaves": [
+        "MAT.PLY",
+        "SCI.CHM"
+      ],
+      "share_of_first_in_second": 0.311,
+      "share_of_second_in_first": 0.033
+    },
+    {
+      "leaves": [
+        "ERT.ECO",
+        "ERT.WAT"
+      ],
+      "share_of_first_in_second": 0.2,
+      "share_of_second_in_first": 0.297
+    },
+    {
+      "leaves": [
+        "HOU.FAB",
+        "MAT.FIB"
+      ],
+      "share_of_first_in_second": 0.112,
+      "share_of_second_in_first": 0.297
+    },
+    {
+      "leaves": [
+        "FOD.CND",
+        "PLT.HRB"
+      ],
+      "share_of_first_in_second": 0.248,
+      "share_of_second_in_first": 0.294
+    },
+    {
+      "leaves": [
+        "FOD.BRD",
+        "FOD.DES"
+      ],
+      "share_of_first_in_second": 0.279,
+      "share_of_second_in_first": 0.286
+    },
+    {
+      "leaves": [
+        "MAT.BLD",
+        "MAT.ROC"
+      ],
+      "share_of_first_in_second": 0.145,
+      "share_of_second_in_first": 0.264
+    },
+    {
+      "leaves": [
+        "HOU.FTW",
+        "HOU.GAR"
+      ],
+      "share_of_first_in_second": 0.258,
+      "share_of_second_in_first": 0.052
+    },
+    {
+      "leaves": [
+        "PLT.FLW",
+        "PLT.SHR"
+      ],
+      "share_of_first_in_second": 0.191,
+      "share_of_second_in_first": 0.25
+    }
+  ],
+  "exact_duplicates": [
+    {
+      "prompt": "Name a gemstone. Answer with one word.",
+      "copies": [
+        [
+          "MAT.GEM.category.p0",
+          "train"
+        ],
+        [
+          "MAT.MIN.category.gemstone.p0",
+          "train"
+        ]
+      ]
+    }
+  ],
+  "near_duplicates": [
+    {
+      "jaccard": 0.722,
+      "a": [
+        "a culinary herb",
+        "train"
+      ],
+      "b": [
+        "an aromatic herb",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.622,
+      "a": [
+        "a cotton fabric",
+        "train"
+      ],
+      "b": [
+        "a woven cotton fabric",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.6,
+      "a": [
+        "a plant-based textile fiber",
+        "train"
+      ],
+      "b": [
+        "a textile fiber used for paper",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.6,
+      "a": [
+        "a gemstone",
+        "train"
+      ],
+      "b": [
+        "a gemstone",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.593,
+      "a": [
+        "a metallic element",
+        "dev"
+      ],
+      "b": [
+        "a one-word metallic element ending in M",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.576,
+      "a": [
+        "a philosophical or political doctrine",
+        "test_unseen_domains"
+      ],
+      "b": [
+        "a one-word philosophical or political doctrine ending in M",
+        "test_unseen_domains"
+      ]
+    },
+    {
+      "jaccard": 0.56,
+      "a": [
+        "a sweet baked good",
+        "test_seen"
+      ],
+      "b": [
+        "a baked dessert",
+        "dev"
+      ]
+    },
+    {
+      "jaccard": 0.547,
+      "a": [
+        "a natural coastal feature",
+        "train"
+      ],
+      "b": [
+        "a coastal landform",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.545,
+      "a": [
+        "a marine crustacean",
+        "train"
+      ],
+      "b": [
+        "a crustacean with pincers",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.545,
+      "a": [
+        "a mollusk",
+        "train"
+      ],
+      "b": [
+        "a marine mollusk",
+        "test_seen"
+      ]
+    },
+    {
+      "jaccard": 0.545,
+      "a": [
+        "a card game",
+        "train"
+      ],
+      "b": [
+        "a shuffling card game",
+        "test_seen"
+      ]
+    },
+    {
+      "jaccard": 0.538,
+      "a": [
+        "an edible mollusk",
+        "train"
+      ],
+      "b": [
+        "a shelled mollusk",
+        "dev"
+      ]
+    },
+    {
+      "jaccard": 0.537,
+      "a": [
+        "a crustacean",
+        "test_seen"
+      ],
+      "b": [
+        "a crustacean with a hard shell",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.528,
+      "a": [
+        "an edible mollusk",
+        "train"
+      ],
+      "b": [
+        "a marine mollusk",
+        "test_seen"
+      ]
+    },
+    {
+      "jaccard": 0.527,
+      "a": [
+        "a building material that is a type of stone",
+        "test_unseen_leaves"
+      ],
+      "b": [
+        "a type of rock",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.527,
+      "a": [
+        "a plastic or polymer",
+        "test_unseen_leaves"
+      ],
+      "b": [
+        "a synthetic polymer",
+        "test_unseen_leaves"
+      ]
+    },
+    {
+      "jaccard": 0.52,
+      "a": [
+        "a crustacean with a hard shell",
+        "train"
+      ],
+      "b": [
+        "a crustacean with pincers",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.519,
+      "a": [
+        "a meteorological natural disaster",
+        "test_unseen_leaves"
+      ],
+      "b": [
+        "a destructive weather phenomenon",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.516,
+      "a": [
+        "a birthstone",
+        "train"
+      ],
+      "b": [
+        "a hard gemstone",
+        "dev"
+      ]
+    },
+    {
+      "jaccard": 0.509,
+      "a": [
+        "a herb",
+        "train"
+      ],
+      "b": [
+        "an aromatic herb",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.508,
+      "a": [
+        "a geometric shape",
+        "test_unseen_domains"
+      ],
+      "b": [
+        "a closed geometric shape",
+        "test_unseen_domains"
+      ]
+    },
+    {
+      "jaccard": 0.507,
+      "a": [
+        "an insect",
+        "test_unseen_leaves"
+      ],
+      "b": [
+        "an insect with wings",
+        "test_unseen_leaves"
+      ]
+    },
+    {
+      "jaccard": 0.5,
+      "a": [
+        "a geological natural disaster",
+        "test_unseen_leaves"
+      ],
+      "b": [
+        "a natural disaster involving soil or rock",
+        "test_unseen_leaves"
+      ]
+    },
+    {
+      "jaccard": 0.5,
+      "a": [
+        "a fruit that grows on a vine",
+        "train"
+      ],
+      "b": [
+        "a vine that produces edible fruit",
+        "test_unseen_leaves"
+      ]
+    },
+    {
+      "jaccard": 0.5,
+      "a": [
+        "an aromatic herb",
+        "train"
+      ],
+      "b": [
+        "a herb that is also a spice",
+        "train"
+      ]
+    },
+    {
+      "jaccard": 0.5,
+      "a": [
+        "a martial art",
+        "train"
+      ],
+      "b": [
+        "a striking martial art",
+        "train"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "option": "as built",
+      "unseen_leaves": [
+        "ANI.INS",
+        "ANI.MAM",
+        "ART.TEC",
+        "BLT.RTE",
+        "COM.BKP",
+        "COM.PUN",
+        "ERT.ECO",
+        "ERT.HAZ",
+        "FOD.BEV",
+        "FOD.DSH",
+        "HOU.BED",
+        "HOU.FUR",
+        "MAT.BLD",
+        "MAT.PLY",
+        "OCC.LAW",
+        "OCC.MAR",
+        "PLT.FUN",
+        "PLT.VIN",
+        "SPT.POS",
+        "SPT.SPO",
+        "TOL.AGR",
+        "TOL.MSR"
+      ],
+      "held_out_leaf_questions": 190,
+      "flagged": [
+        "a meteorological natural disaster",
+        "a building material that is a type of stone",
+        "a garden tool used for cutting",
+        "an aquatic ecosystem",
+        "a bed linen made of cotton",
+        "a building material that is a type of wood",
+        "a vine that produces edible fruit",
+        "a garden tool with a long handle",
+        "a hand-held garden tool",
+        "a measuring instrument for length"
+      ],
+      "leaf_answer_overlap": 0.254
+    },
+    {
+      "option": "leaf groups at 40%",
+      "unseen_leaves": [
+        "ANI.INS",
+        "ANI.MAM",
+        "ART.TEC",
+        "BLT.RTE",
+        "COM.GES",
+        "COM.PUN",
+        "ERT.ECO",
+        "FOD.BEV",
+        "FOD.DSH",
+        "HOU.BED",
+        "HOU.FUR",
+        "MAT.BLD",
+        "MAT.PLY",
+        "OCC.LAW",
+        "OCC.MAR",
+        "PLT.FUN",
+        "PLT.VIN",
+        "SPT.POS",
+        "SPT.SPO",
+        "TOL.MED",
+        "TOL.MSR"
+      ],
+      "held_out_leaf_questions": 180,
+      "flagged": [
+        "an aquatic ecosystem",
+        "a bed linen made of cotton",
+        "a building material that is a type of wood",
+        "a building material that is a type of stone",
+        "a vine that produces edible fruit",
+        "a measuring instrument for length"
+      ],
+      "leaf_answer_overlap": 0.24,
+      "domains_with_fewer_than_2": {
+        "ERT": 1,
+        "BLT": 1,
+        "ART": 1
+      }
+    },
+    {
+      "option": "leaf groups at 30%",
+      "unseen_leaves": [
+        "ANI.INS",
+        "ANI.MAM",
+        "ART.TEC",
+        "BLT.RTE",
+        "COM.BKP",
+        "COM.MSG",
+        "ERT.HAZ",
+        "ERT.WTH",
+        "FOD.BEV",
+        "FOD.DSH",
+        "HOU.BED",
+        "HOU.FUR",
+        "MAT.BLD",
+        "OCC.LAW",
+        "OCC.SCI",
+        "PLT.FUN",
+        "PLT.VIN",
+        "SPT.EQP",
+        "SPT.SPO",
+        "TOL.MED",
+        "TOL.MSR"
+      ],
+      "held_out_leaf_questions": 192,
+      "flagged": [
+        "a bed linen made of cotton",
+        "a building material that is a type of wood",
+        "a building material that is a type of stone",
+        "a vine that produces edible fruit",
+        "a measuring instrument for length"
+      ],
+      "leaf_answer_overlap": 0.228,
+      "domains_with_fewer_than_2": {
+        "MAT": 1,
+        "BLT": 1,
+        "ART": 1
+      }
+    },
+    {
+      "option": "leaf groups at 25%",
+      "unseen_leaves": [
+        "ANI.INS",
+        "ANI.MAM",
+        "ART.TEC",
+        "BLT.RTE",
+        "COM.BKP",
+        "COM.MSG",
+        "ERT.HAZ",
+        "ERT.WTH",
+        "FOD.BEV",
+        "FOD.DSH",
+        "HOU.BED",
+        "HOU.FUR",
+        "MAT.ALY",
+        "MAT.MET",
+        "OCC.LAW",
+        "OCC.SCI",
+        "PLT.FUN",
+        "PLT.VIN",
+        "SPT.EQP",
+        "SPT.SPO",
+        "TOL.MED",
+        "TOL.MSR"
+      ],
+      "held_out_leaf_questions": 189,
+      "flagged": [
+        "a bed linen made of cotton",
+        "a vine that produces edible fruit",
+        "a measuring instrument for length"
+      ],
+      "leaf_answer_overlap": 0.211,
+      "domains_with_fewer_than_2": {
+        "BLT": 1,
+        "ART": 1
+      }
+    }
+  ],
+  "canonical_suspicious": [
+    {
+      "answer": "sheet",
+      "canonical": "shit",
+      "accepted_labels": 7
+    },
+    {
+      "answer": "beach",
+      "canonical": "bitch",
+      "accepted_labels": 5
+    },
+    {
+      "answer": "billhook",
+      "canonical": "bill hook",
+      "accepted_labels": 5
+    },
+    {
+      "answer": "circle",
+      "canonical": "words",
+      "accepted_labels": 4
+    },
+    {
+      "answer": "sheep",
+      "canonical": "shoop",
+      "accepted_labels": 2
+    },
+    {
+      "answer": "pen",
+      "canonical": "pan",
+      "accepted_labels": 2
+    },
+    {
+      "answer": "opera",
+      "canonical": "opus",
+      "accepted_labels": 2
+    },
+    {
+      "answer": "habit",
+      "canonical": "growth or general appearance and structure of a plant or crystal",
+      "accepted_labels": 2
+    },
+    {
+      "answer": "kine",
+      "canonical": "cow",
+      "accepted_labels": 1
+    },
+    {
+      "answer": "flies",
+      "canonical": "fly",
+      "accepted_labels": 1
+    },
+    {
+      "answer": "lice",
+      "canonical": "louse",
+      "accepted_labels": 1
+    },
+    {
+      "answer": "ouverture",
+      "canonical": "overture",
+      "accepted_labels": 1
+    },
+    {
+      "answer": "pastress",
+      "canonical": "pastoress",
+      "accepted_labels": 1
+    },
+    {
+      "answer": "ulema",
+      "canonical": "alim",
+      "accepted_labels": 1
+    },
+    {
+      "answer": "dice",
+      "canonical": "die",
+      "accepted_labels": 1
+    }
+  ]
+}

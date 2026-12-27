@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "PLT.VIN.property.twining-vine.p0",
+"answer": "madder"
+},
+{
+"n": 2,
+"question_id": "PLT.SHR.property.berry-bearing-shrub.p0",
+"answer": "raspberry"
+},
+{
+"n": 3,
+"question_id": "PLT.VIN.letter.c.p0",
+"answer": "cryptomeria"
+},
+{
+"n": 4,
+"question_id": "PLT.TRE.category.palm-tree.p0",
+"answer": "areca"
+},
+{
+"n": 5,
+"question_id": "PLT.TRE.property.flowering-tree.p0",
+"answer": "quince"
+},
+{
+"n": 6,
+"question_id": "PLT.HRB.category.p0",
+"answer": "fenugreek"
+},
+{
+"n": 7,
+"question_id": "PLT.HRB.property.herb-with-a-citrus-scent.p0",
+"answer": "oregano"
+},
+{
+"n": 8,
+"question_id": "PLT.SHR.letter.c.p0",
+"answer": "caltrop"
+},
+{
+"n": 9,
+"question_id": "PLT.FUN.letter.m.p0",
+"answer": "morel"
+},
+{
+"n": 10,
+"question_id": "PLT.VIN.letter.m.p0",
+"answer": "muskmelon"
+},
+{
+"n": 11,
+"question_id": "PLT.VIN.category.p0",
+"answer": "akebia"
+},
+{
+"n": 12,
+"question_id": "PLT.SHR.category.p0",
+"answer": "oregano"
+},
+{
+"n": 13,
+"question_id": "PLT.VIN.property.herbaceous-vine.p0",
+"answer": "bryony"
+},
+{
+"n": 14,
+"question_id": "PLT.FLW.letter.c.p0",
+"answer": "chamomile"
+},
+{
+"n": 15,
+"question_id": "PLT.SHR.property.deciduous-shrub.p0",
+"answer": "guayule"
+},
+{
+"n": 16,
+"question_id": "PLT.HRB.property.aromatic-herb.p0",
+"answer": "yarrow"
+},
+{
+"n": 17,
+"question_id": "PLT.SHR.letter.a.p0",
+"answer": "anil"
+},
+{
+"n": 18,
+"question_id": "PLT.GRS.property.grazing-grass.p0",
+"answer": "corn"
+},
+{
+"n": 19,
+"question_id": "PLT.FLW.category.annual-flower.p0",
+"answer": "mimosa"
+},
+{
+"n": 20,
+"question_id": "PLT.GRS.property.annual-grass.p0",
+"answer": "orchardgrass"
+},
+{
+"n": 21,
+"question_id": "PLT.HRB.property.aromatic-herb.p0",
+"answer": "wormwood"
+},
+{
+"n": 22,
+"question_id": "PLT.HRB.property.herb-with-a-minty-flavor.p0",
+"answer": "catnip"
+},
+{
+"n": 23,
+"question_id": "PLT.SHR.letter.m.p0",
+"answer": "mesquite"
+},
+{
+"n": 24,
+"question_id": "PLT.TRE.property.tropical-tree.p0",
+"answer": "cashew"
+},
+{
+"n": 25,
+"question_id": "PLT.SHR.property.deciduous-shrub.p0",
+"answer": "elm"
+},
+{
+"n": 26,
+"question_id": "PLT.FRN.property.fern-that-reproduces-by-spores-only.p0",
+"answer": "swordfern"
+},
+{
+"n": 27,
+"question_id": "PLT.SHR.property.evergreen-shrub.p0",
+"answer": "elderberry"
+},
+{
+"n": 28,
+"question_id": "PLT.TRE.letter.l.p0",
+"answer": "lime"
+},
+{
+"n": 29,
+"question_id": "PLT.TRE.category.deciduous-tree.p0",
+"answer": "mulberry"
+},
+{
+"n": 30,
+"question_id": "PLT.SHR.property.berry-bearing-shrub.p0",
+"answer": "salmonberry"
+},
+{
+"n": 31,
+"question_id": "PLT.FLW.property.shrub-flower.p0",
+"answer": "callistemon"
+},
+{
+"n": 32,
+"question_id": "PLT.FUN.category.cup-fungus.p0",
+"answer": "tray"
+},
+{
+"n": 33,
+"question_id": "PLT.GRS.property.perennial-grass.p0",
+"answer": "crabgrass"
+},
+{
+"n": 34,
+"question_id": "PLT.TRE.letter.l.p0",
+"answer": "lodgepole"
+},
+{
+"n": 35,
+"question_id": "PLT.HRB.category.p0",
+"answer": "vervain"
+},
+{
+"n": 36,
+"question_id": "PLT.FUN.property.poisonous-fungus.p0",
+"answer": "toxin"
+},
+{
+"n": 37,
+"question_id": "PLT.TRE.property.flowering-tree.p0",
+"answer": "guava"
+},
+{
+"n": 38,
+"question_id": "PLT.SHR.category.p0",
+"answer": "aloe"
+},
+{
+"n": 39,
+"question_id": "PLT.VIN.combo.t.p0",
+"answer": "peanut"
+},
+{
+"n": 40,
+"question_id": "PLT.FLW.letter.p.p0",
+"answer": "paeony"
+},
+{
+"n": 41,
+"question_id": "PLT.TRE.property.flowering-tree.p0",
+"answer": "pandanus"
+},
+{
+"n": 42,
+"question_id": "PLT.FLW.property.water-flower.p0",
+"answer": "nymph"
+},
+{
+"n": 43,
+"question_id": "PLT.TRE.category.p0",
+"answer": "baobab"
+},
+{
+"n": 44,
+"question_id": "PLT.FLW.letter.s.p0",
+"answer": "starflower"
+},
+{
+"n": 45,
+"question_id": "PLT.SHR.property.evergreen-shrub.p0",
+"answer": "lavender"
+},
+{
+"n": 46,
+"question_id": "PLT.FLW.letter.p.p0",
+"answer": "puttyroot"
+},
+{
+"n": 47,
+"question_id": "PLT.VIN.letter.p.p0",
+"answer": "pimpernel"
+},
+{
+"n": 48,
+"question_id": "PLT.TRE.property.fruit-bearing-tree.p0",
+"answer": "grape"
+},
+{
+"n": 49,
+"question_id": "PLT.VIN.category.p0",
+"answer": "bean"
+},
+{
+"n": 50,
+"question_id": "PLT.FLW.combo.e.p0",
+"answer": "immortelle"
+}
+]

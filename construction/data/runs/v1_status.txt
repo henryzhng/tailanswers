@@ -1,0 +1,8 @@
+2026-12-08 23:30:01 driver started (pid 1486470) for domains: ANI FOD TOL PLT ERT MAT SCI BLT HOU ART SPT OCC
+2026-12-08 23:30:01 v1-ANI attempt 1 started
+2026-12-09 00:32:47 v1-ANI complete: 89 questions accepted
+2026-12-09 00:32:47 v1-FOD attempt 1 started
+2026-12-09 01:52:36 v1-FOD complete: 86 questions accepted
+2026-12-09 01:52:36 v1-TOL attempt 1 started
+2026-12-09 02:21:00 driver stopped by owner request (pause at 3/12 domains); v1-TOL left to finish on its own, no further domains will start
+2026-12-09 04:17:15 v1-TOL complete: 94 questions accepted (finished after driver stop; build paused at 3/12 domains by owner request)

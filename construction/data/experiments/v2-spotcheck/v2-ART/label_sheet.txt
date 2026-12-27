@@ -1,0 +1,100 @@
+ 1. Name a painting medium. Answer with one word.  ->  acrylic
+    senses: An acrylic resin.; A paint containing an acrylic resin.; A painting executed using such a paint.; A thick sheet of plastic.
+ 2. Name a one-word linguistic term starting with S.  ->  singular
+    senses: A form of a word that refers to only one person or thing.; That which is not general; a specific determinate instance.; A group of boars.
+ 3. Name an american dance. Answer with one word.  ->  waltz
+    senses: A ballroom dance in 3/4 time.; A piece of music for this dance (or in triple time).; A simple task.
+ 4. Name a partner dance. Answer with one word.  ->  chacha
+    senses: A traditional Georgian clear strong liquor distilled from pomace.; A type of cylindrical metal rattle, derived from an instrument in the Haitian musical trad; An uncle, especially one's father's younger brother.
+ 5. Name a one-word linguistic term starting with L.  ->  label
+    senses: A small ticket or sign giving information about something to which it is attached or inten; A name given to something or someone to categorise them as part of a particular social gro; A company that sells records.; A user-defined alias for a numerical designation, the reverse of an enumeration.
+ 6. Name a poetic form with a refrain. Answer with one word.  ->  elegy
+    senses: A mournful or plaintive poem; a funeral song; a poem of lamentation.; A composition of mournful character.; A classical poem written in elegiac meter
+ 7. Name a poetic form. Answer with one word.  ->  odes
+    senses: A short poetical composition proper to be set to music or sung; a lyric poem; especially, ; An odonate; a dragonfly or damselfly.
+ 8. Name a musical instrument from Asia. Answer with one word.  ->  suona
+    senses: A traditional Chinese double-reeded horn with a distinctively loud and high-pitched sound.
+ 9. Name a one-word linguistic term starting with T.  ->  teleology
+    senses: The study of the design or final purpose of natural occurrences, that is, of such occurren; Design, final purpose, or intention in a natural occurrence; (countable) an assertion or i; The belief or theory that a natural occurrence is the result of divine design or intention
+10. Name a one-word linguistic term starting with R.  ->  rounding
+    senses: The act by which a numerical value is rounded.; The numerical value obtained by this process.; The act of making anything round, as the lips in pronouncing some vowels.; A rounded surface; a curve.
+11. Name a one-word dance ending in E.  ->  prance
+    senses: A prancing movement.
+12. Name a one-word type of musical composition ending in E.  ->  recitative
+    senses: dialogue, in an opera etc, that, rather than being sung as an aria, is reproduced with the
+13. Name an art technique involving layering. Answer with one word.  ->  mezzotint
+    senses: A form of intaglio etching in which a metal plate is roughened evenly and then smoothed to; An etching or print made using this method.
+14. Name a linguistic term for a vowel sound. Answer with one word.  ->  open
+    senses: Open or unobstructed space; an exposed location.; Public knowledge or scrutiny; full view.; A defect in an electrical circuit preventing current from flowing.; A sports event in which anybody can compete, especially or originally irrespective of amat
+15. Name a literary genre or form. Answer with one word.  ->  fabliau
+    senses: A short, farcical, often bawdy tale of a genre written in the North of France in the 12th,
+16. Name a non-fiction literary genre. Answer with one word.  ->  diary
+    senses: A daily log of experiences, especially those of the writer.; A personal organizer or appointment diary.
+17. Name a poetic form consisting of three lines. Answer with one word.  ->  epithalamium
+    senses: A song or poem celebrating a marriage.; A song in praise of the bride or bridegroom
+18. Name a linguistic term for a vowel sound. Answer with one word.  ->  back
+    senses: The rear of the body, especially the part between the neck and the end of the spine and op; The spine and associated tissues.; Large and attractive buttocks.; The part of a piece of clothing which covers the back.
+19. Name a narrative poetic form. Answer with one word.  ->  clerihew
+    senses: A humorous rhyme of four lines with the rhyming scheme AABB, usually regarding a person me
+20. Name a linguistic term. Answer with one word.  ->  uvular
+    senses: A sound articulated with the uvula.
+21. Name a woodwind instrument with reeds. Answer with one word.  ->  heckelphone
+    senses: A musical instrument resembling the oboe, but pitched an octave lower.
+22. Name an art technique involving layering. Answer with one word.  ->  gouache
+    senses: A thick, opaque watercolour paint made with gum containing an inert white pigment to make ; A painting made with this paint.
+23. Name a multi-movement orchestral work. Answer with one word.  ->  divertimento
+    senses: composition that has several short movements, a style that composers started to use in the
+24. Name a printing technique. Answer with one word.  ->  photogravure
+    senses: An intaglio process for printing photographic reproductions in newspapers and books.; A print so made.
+25. Name a one-word musical instrument starting with T.  ->  theremin
+    senses: An electronic musical instrument that generates sound of varying pitch and volume dependin
+26. Name a latin dance. Answer with one word.  ->  bolero
+    senses: A lively Spanish dance in 3/4 time; also an unrelated slower-tempo dance of Cuban origin, ; A type of short, buttonless jacket or blouse, open or tied in front and ending at the diap
+27. Name a painting medium. Answer with one word.  ->  casein
+    senses: A protein present in both milk and in the seeds of leguminous plants.
+28. Name a literary genre of imaginative fiction. Answer with one word.  ->  fables
+    senses: A fictitious narrative intended to enforce some useful truth or precept, usually with anim; Any story told to excite wonder; common talk; the theme of talk.; Fiction; untruth; falsehood.; The plot, story, or connected series of events forming the subject of an epic or dramatic 
+29. Name a one-word musical instrument starting with T.  ->  tympan
+    senses: A piece of cloth padding placed under the platen of a letterpress to distribute the pressu; The stretched membrane of a drum.; A percussion instrument consisting of a hollow cylinder with such a membrane at each end.; A tympanum.
+30. Name a one-word linguistic term starting with L.  ->  loss
+    senses: The result of no longer possessing an object, a function, or a characteristic due to exter; The destruction or ruin of an object.; Something that has been destroyed or ruined.; Defeat; an instance of being defeated.
+31. Name a dance from Spain. Answer with one word.  ->  twist
+    senses: A twisting force.; Anything twisted, or the act of twisting.; The form given in twisting.; The degree of stress or strain when twisted.
+32. Name a one-word dance ending in A.  ->  rhumba
+    senses: Alternative spelling of rumba.
+33. Name a one-word linguistic term ending in R.  ->  jawbreaker
+    senses: A large, extremely hard, boiled candy, typically spherical.; A long, hard-to-pronounce word.; A hard blow to the side of the face.
+34. Name a string instrument played with a bow. Answer with one word.  ->  gamba
+    senses: Abbreviation of viola da gamba.; A rank of organ pipes, so called for a supposed resemblance of the sound to that of a viol; The metacarpus or metatarsus of ruminants, etc.; Gambling.
+35. Name an american dance. Answer with one word.  ->  tango
+    senses: A standard ballroom dance in 4/4 time; or a social dance, the Argentine tango.; A Spanish flamenco dance with different steps from the Argentine.; A piece of music suited to such a dance.; A dark orange colour shade; deep tangerine
+36. Name a musical instrument. Answer with one word.  ->  lute
+    senses: A fretted stringed instrument, similar to the guitar, having a bowl-shaped body or soundbo; Thick sticky clay or cement used to close up a hole or gap, especially to make something a; A packing ring, as of rubber, for fruit jars, etc.; A straight-edged piece of wood for striking off superfluous clay from earth.
+37. Name a string instrument played with a bow. Answer with one word.  ->  membranophone
+    senses: Any musical instrument that produces sound via the vibration of a stretched membrane.
+38. Name a painting medium. Answer with one word.  ->  fingerpaint
+    senses: A form of paint designed to be applied using the fingers, especially by children.
+39. Name a string instrument played with a bow. Answer with one word.  ->  nyckelharpa
+    senses: A string instrument (chordophone) with a long body and a boat-shaped soundbox, with keys a
+40. Name a one-word linguistic term ending in M.  ->  paronym
+    senses: A word derived from the same root or stem as another word; classes include cognates and na; A near-homophone, a word that sounds like another word (some example pairs are cognate).
+41. Name a string instrument plucked with fingers. Answer with one word.  ->  lute
+    senses: A fretted stringed instrument, similar to the guitar, having a bowl-shaped body or soundbo; Thick sticky clay or cement used to close up a hole or gap, especially to make something a; A packing ring, as of rubber, for fruit jars, etc.; A straight-edged piece of wood for striking off superfluous clay from earth.
+42. Name a one-word linguistic term starting with R.  ->  rhythm
+    senses: The variation of strong and weak elements (such as duration, accent) of sounds, notably in; A specifically defined pattern of such variation.; A flow, repetition or regularity.; The tempo or speed of a beat, song or repetitive event.
+43. Name a musical instrument from Asia. Answer with one word.  ->  guzheng
+    senses: A zither-like stringed instrument with at least eighteen strings and moveable bridges, pla
+44. Name a one-word linguistic term ending in M.  ->  metonym
+    senses: A word that names an object from a single characteristic of it or of a closely related obj; A concept, idea, or word used to represent, typify, or stand in for a broader set of ideas
+45. Name a printing technique. Answer with one word.  ->  xylography
+    senses: The art of making xylographs.
+46. Name a percussion instrument made of metal. Answer with one word.  ->  zill
+    senses: One of a set of small finger cymbals used in belly dancing and similar performances.
+47. Name a one-word musical instrument starting with C.  ->  concertina
+    senses: A musical instrument, like the various accordions, that is a member of the free-reed famil; Something multiply folded like a concertina, such as a folded book, a bus door or a set of; Coiled barbed wire for use as an obstacle.; A type of booklet label, consisting of up to 32 pages of booklet as an insert.
+48. Name a one-word type of musical composition starting with P.  ->  plainsong
+    senses: A form of monophonic chant in unison using the Gregorian scale, sung in various Christian ; A cantus firmus or theme chosen for contrapuntal treatment; so called because often an act; The simple notes of an air, without ornament or variation.; A plain unvarnished statement, without exaggeration.
+49. Name a figure of speech involving the repetition of sounds. Answer with one word.  ->  reduplication
+    senses: The act of, or an instance of, reduplicating.; The folding or doubling of a part or organ.
+50. Name a string instrument played with a bow. Answer with one word.  ->  violin
+    senses: A small unfretted stringed instrument with four strings tuned (lowest to highest) G-D-A-E,; Any instrument of the violin family, always inclusive of violins, violas and cellos, and s; A violinist in an orchestra or group.

@@ -1,0 +1,252 @@
+[
+{
+"n": 1,
+"question_id": "ANI.BRD.property.waterfowl-bird.p0",
+"answer": "brant"
+},
+{
+"n": 2,
+"question_id": "ANI.MOL.property.predatory-mollusk.p0",
+"answer": "volute"
+},
+{
+"n": 3,
+"question_id": "ANI.MOL.property.edible-mollusk.p0",
+"answer": "scallop"
+},
+{
+"n": 4,
+"question_id": "ANI.MAM.property.nocturnal-mammal.p0",
+"answer": "leopard"
+},
+{
+"n": 5,
+"question_id": "ANI.FSH.letter.l.p0",
+"answer": "loricariid"
+},
+{
+"n": 6,
+"question_id": "ANI.AMP.category.aquatic-salamander.p0",
+"answer": "axolotl"
+},
+{
+"n": 7,
+"question_id": "ANI.BRD.property.diurnal-bird.p0",
+"answer": "pigeon"
+},
+{
+"n": 8,
+"question_id": "ANI.BRD.property.migratory-bird.p0",
+"answer": "petrel"
+},
+{
+"n": 9,
+"question_id": "ANI.BRD.letter.r.p0",
+"answer": "redbird"
+},
+{
+"n": 10,
+"question_id": "ANI.FSH.property.deep-sea-fish.p0",
+"answer": "salmon"
+},
+{
+"n": 11,
+"question_id": "ANI.FSH.letter.b.p0",
+"answer": "bonito"
+},
+{
+"n": 12,
+"question_id": "ANI.FSH.combo.s.l4.p0",
+"answer": "skua"
+},
+{
+"n": 13,
+"question_id": "ANI.INS.category.beetle.p0",
+"answer": "stinkbug"
+},
+{
+"n": 14,
+"question_id": "ANI.MAM.letter.w.p0",
+"answer": "warhorse"
+},
+{
+"n": 15,
+"question_id": "ANI.CRU.property.crustacean-with-a-segmented-body.p0",
+"answer": "euphausiid"
+},
+{
+"n": 16,
+"question_id": "ANI.BRD.category.p0",
+"answer": "crow"
+},
+{
+"n": 17,
+"question_id": "ANI.MAM.property.nocturnal-mammal.p0",
+"answer": "coati"
+},
+{
+"n": 18,
+"question_id": "ANI.MOL.property.marine-mollusk.p0",
+"answer": "steamer"
+},
+{
+"n": 19,
+"question_id": "ANI.BRD.letter.p.p0",
+"answer": "passerine"
+},
+{
+"n": 20,
+"question_id": "ANI.BRD.category.seabird.p0",
+"answer": "kookaburra"
+},
+{
+"n": 21,
+"question_id": "ANI.REP.property.constrictor-snake.p0",
+"answer": "asp"
+},
+{
+"n": 22,
+"question_id": "ANI.MOL.property.shelled-mollusk.p0",
+"answer": "limpet"
+},
+{
+"n": 23,
+"question_id": "ANI.MAM.category.p0",
+"answer": "platypus"
+},
+{
+"n": 24,
+"question_id": "ANI.REP.property.venomous-snake.p0",
+"answer": "bushmaster"
+},
+{
+"n": 25,
+"question_id": "ANI.REP.property.constrictor-snake.p0",
+"answer": "slider"
+},
+{
+"n": 26,
+"question_id": "ANI.BRD.property.domestic-bird.p0",
+"answer": "dove"
+},
+{
+"n": 27,
+"question_id": "ANI.INS.property.social-insect.p0",
+"answer": "termite"
+},
+{
+"n": 28,
+"question_id": "ANI.MAM.category.primate-mammal.p0",
+"answer": "galago"
+},
+{
+"n": 29,
+"question_id": "ANI.AMP.property.amphibian-with-webbed-feet.p0",
+"answer": "salamander"
+},
+{
+"n": 30,
+"question_id": "ANI.BRD.property.domestic-bird.p0",
+"answer": "partridge"
+},
+{
+"n": 31,
+"question_id": "ANI.REP.property.armored-reptile.p0",
+"answer": "ornithomimid"
+},
+{
+"n": 32,
+"question_id": "ANI.MAM.letter.h.p0",
+"answer": "humpback"
+},
+{
+"n": 33,
+"question_id": "ANI.FSH.property.predatory-fish.p0",
+"answer": "pollock"
+},
+{
+"n": 34,
+"question_id": "ANI.FSH.property.tropical-fish.p0",
+"answer": "ploidy"
+},
+{
+"n": 35,
+"question_id": "ANI.CRU.category.p0",
+"answer": "crayfish"
+},
+{
+"n": 36,
+"question_id": "ANI.INS.letter.b.p0",
+"answer": "bloodsucker"
+},
+{
+"n": 37,
+"question_id": "ANI.BRD.letter.t.p0",
+"answer": "tern"
+},
+{
+"n": 38,
+"question_id": "ANI.MOL.property.edible-mollusk.p0",
+"answer": "conch"
+},
+{
+"n": 39,
+"question_id": "ANI.MAM.property.carnivorous-mammal.p0",
+"answer": "numbat"
+},
+{
+"n": 40,
+"question_id": "ANI.FSH.property.predatory-fish.p0",
+"answer": "trout"
+},
+{
+"n": 41,
+"question_id": "ANI.BRD.letter.p.p0",
+"answer": "puffin"
+},
+{
+"n": 42,
+"question_id": "ANI.MAM.property.carnivorous-mammal.p0",
+"answer": "dhole"
+},
+{
+"n": 43,
+"question_id": "ANI.FSH.letter.h.p0",
+"answer": "hogchoker"
+},
+{
+"n": 44,
+"question_id": "ANI.INS.property.parasitic-insect.p0",
+"answer": "lice"
+},
+{
+"n": 45,
+"question_id": "ANI.MAM.letter.a.p0",
+"answer": "apar"
+},
+{
+"n": 46,
+"question_id": "ANI.REP.property.aquatic-reptile.p0",
+"answer": "red"
+},
+{
+"n": 47,
+"question_id": "ANI.MOL.property.edible-mollusk.p0",
+"answer": "octopuses"
+},
+{
+"n": 48,
+"question_id": "ANI.INS.property.insect-with-wings.p0",
+"answer": "firefly"
+},
+{
+"n": 49,
+"question_id": "ANI.AMP.property.poisonous-amphibian.p0",
+"answer": "newt"
+},
+{
+"n": 50,
+"question_id": "ANI.MOL.property.marine-mollusk.p0",
+"answer": "squid"
+}
+]

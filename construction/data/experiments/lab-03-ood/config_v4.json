@@ -1,0 +1,31 @@
+{
+  "exp": "lab-03-ood",
+  "items_file": "data/experiments/lab-03-ood/items.jsonl",
+  "n_items": 176,
+  "variants": [
+    "decomposed4_evidence"
+  ],
+  "cascades": [
+    {
+      "from": "decomposed4_evidence",
+      "variants": [
+        "decomposed4_evidence_think"
+      ],
+      "models": [
+        "qwen"
+      ]
+    }
+  ],
+  "models": {
+    "qwen": {
+      "hf_id": "Qwen/Qwen3.8-27B-FP8",
+      "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81"
+    },
+    "gemma": {
+      "hf_id": "google/gemma-4-31B-it-qat-w4a16-ct",
+      "revision": "52f3f65bc7a02d555763bc923bd1d9094898219d"
+    }
+  },
+  "started_at": "2026-12-09T14:21:37.824795+00:00",
+  "git_commit": null
+}
