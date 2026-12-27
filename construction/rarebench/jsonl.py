@@ -1,5 +1,6 @@
 """Small JSONL helpers. Important outputs are written atomically (temp file, then rename)."""
 
+import gzip
 import json
 import os
 import tempfile
@@ -9,8 +10,12 @@ from pathlib import Path
 def read_jsonl(path: Path) -> list[dict]:
     path = Path(path)
     if not path.exists():
-        return []
-    with path.open(encoding="utf-8") as f:
+        # The published labels exceed GitHub's file size limit before compression.
+        path = path.with_suffix(path.suffix + ".gz")
+        if not path.exists():
+            return []
+    opener = gzip.open if path.suffix == ".gz" else open
+    with opener(path, "rt", encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
 
 

@@ -1,7 +1,7 @@
 """Re-tag variant names on stored answers under the current rule (wiktionary.VARIANT_RULE), from the judges'
 stored votes. No LLM calls. A run's answers.jsonl is left as built; the re-tagged copy goes to answers_<rule>.jsonl.
 
-Usage (from elicitation/construction/):
+Usage (from construction/):
     python scripts/retag_variants.py --runs v2-ANI,v3-MED,...   (default: the runs that feed the merge)
 
 First checks that the rule the runs were built with (variant-v1, kept below) reproduces every stored tag, using

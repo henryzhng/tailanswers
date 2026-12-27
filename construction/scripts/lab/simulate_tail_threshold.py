@@ -3,7 +3,7 @@
 answers and are not simulated; letter questions were pre-selected with the old threshold (questions.py), so letters a
 new threshold would add are missing.
 
-Usage (from elicitation/construction/): python scripts/lab/simulate_tail_threshold.py [--tail 2.5] [--min-rare 3] [--min-common 2]
+Usage (from construction/): python scripts/lab/simulate_tail_threshold.py [--tail 2.5] [--min-rare 3] [--min-common 2]
 Writes data/experiments/v2-build-review/threshold_<tail>_r<min-rare>_c<min-common>.json.
 """
 

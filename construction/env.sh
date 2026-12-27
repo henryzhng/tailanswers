@@ -1,14 +1,8 @@
-# Source this file before running any project command:
-#     source elicitation/construction/env.sh
-#
-# It keeps every cache, download, temp file and tool config inside the project root,
-# as required by ../../important.md. HOME is redirected too, because some libraries
-# (vLLM, FlashInfer, Triton, Jupyter) write under ~ without an override variable.
-# That only affects the shell that sources this file.
-
-PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+# From construction/, run `source env.sh` in a dedicated shell.
+# Keep the environment, model downloads and temporary files in this directory.
+PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 export PROJECT_ROOT
-export ELICITATION_ROOT="$PROJECT_ROOT/elicitation/construction"
+export ELICITATION_ROOT="$PROJECT_ROOT"
 
 export HOME="$PROJECT_ROOT/.home"
 export TMPDIR="$PROJECT_ROOT/.tmp"

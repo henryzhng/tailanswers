@@ -1,0 +1,13 @@
+.venv/
+.cache/
+.tmp/
+.home/
+.env
+*.secret
+.pytest_cache/
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+data/cache/
+data/v1.0/test/labels_all.jsonl

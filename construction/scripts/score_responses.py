@@ -1,6 +1,6 @@
 """Score a JSONL file of responses against a pipeline run's questions.
 
-Usage (from elicitation/construction/, after `source env.sh`):
+Usage (from construction/, after `source env.sh`):
     python scripts/score_responses.py --run-id slice-v0.1 --responses my_responses.jsonl [--judge]
 
 Each input line needs "question_id" and "raw_answer"; any other fields (e.g. "condition",

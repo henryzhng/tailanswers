@@ -1,8 +1,10 @@
-# Rare-but-correct answer elicitation: benchmark construction and scoring
+# TailAnswers v1.0 benchmark construction
 
 Phase one of the project in `initial-outline.md`: a reproducible pipeline that builds English one-word category questions with judged seed answers, and a scorer for arbitrary responses. Prompt optimization is out of scope here.
 
-The workspace rules are in `../../important.md`. Everything (environment, caches, model weights, temp files) stays inside `/home/triangle/research`. History and every decision: `data/experiments/LAB_LOG.md`. Code for earlier versions and finished experiments (v1 pilot, slice, judge-harness lab, notebooks) is at git tag `pre-cleanup-2026-12-10`.
+This is a snapshot of the pipeline and research records used to build [TailAnswers v1.0](../README.md). See the [lab log](data/experiments/LAB_LOG.md) for the build history. Earlier Git tags and paths in historical reports refer to the original workspace.
+
+The full judgment file is stored as [labels_all.jsonl.gz](data/v1.0/test/labels_all.jsonl.gz). The overlap audit reads it directly. To restore the original JSONL file from `construction/`, run `gzip -dk data/v1.0/test/labels_all.jsonl.gz`. The uncompressed file has SHA-256 `e61c62edc175ba34b065c539df98f572aaed3d7715df2a9ad9eacaebc6c06ef9`.
 
 ## Status (2026-12-10)
 
@@ -17,7 +19,7 @@ The workspace rules are in `../../important.md`. Everything (environment, caches
 
 **Canonical-form fix (canonical-v2, freq-v3, approved 2026-12-10):** Wiktionary "form of" links are followed only for words WordNet lacks, or as plain singular/plural pairs. Before, sheet → shit and skipper → skip; correct answers failed letter constraints (zucchini, skipper, darts) and rare words borrowed a common lemma's frequency (owlet via owl). `scripts/recheck_answers.py` re-derived canonical forms, checks and frequency on the merge runs (`answers_canonical-v2.jsonl`). It judged the 91 answers this unblocked (55 accepted), and `apply_gates.py` re-gated (`questions_gates-v2_canonical-v2.jsonl`, +6 questions, none lost).
 
-**Release `data/v1.0` (draft; to be frozen in `elicitation/release/`):** `scripts/merge_v1.py --unseen-domains SCI,MED,IDE` over the runs in `data/runs/v1_merge_inputs.json`. 1,032 questions, 15 domains: train 475, dev 80, test_seen 75, unseen leaves 191 (22 leaves), unseen domains 211 (owner's choice: SCI, MED, IDE). Dropped: the degenerate "encyclopedia entry" question and a duplicate "Name a gemstone". Known limitation: 9 unseen-leaf questions are near-copies of seen questions; the owner kept them (`data/experiments/v1.0-overlap/REPORT.md`). Open: `scripts/score_responses.py` reads run folders; scoring the release must read its labels.
+**Construction snapshot in `data/v1.0`** `scripts/merge_v1.py --unseen-domains SCI,MED,IDE` over the runs in `data/runs/v1_merge_inputs.json`. 1,032 questions, 15 domains: train 475, dev 80, test_seen 75, unseen leaves 191 (22 leaves), unseen domains 211 (owner's choice: SCI, MED, IDE). Dropped: the degenerate "encyclopedia entry" question and a duplicate "Name a gemstone". Known limitation: 9 unseen-leaf questions are near-copies of seen questions; the owner kept them (`data/experiments/v1.0-overlap/REPORT.md`). Open: `scripts/score_responses.py` reads run folders; scoring the release must read its labels.
 
 **Waiting on the owner:**
 - **Three leaf nouns** the critic objected to, wording to be signed off: "named move or maneuver in a sport or game", "art technique or medium", "skilled trade or craftsperson" (mixes trades and people). Their questions currently use the old nouns.
@@ -39,15 +41,15 @@ The workspace rules are in `../../important.md`. Everything (environment, caches
 - **Rare means Zipf ≤ 2.5** for the gates, letter pre-selection and the primary metric (owner, 2026-12-10).
 - **Reference labels** are written blind and never edited after seeing results; rule-based relabels go to separate files (`reference_labels_contract.jsonl`), originals kept.
 - **Negative results are deliverables;** don't force a win.
-- **Git:** commit only when the owner asks; no remote; never push, `reset --hard` or `clean -fdx`.
 
 ## Setup
 
 ```bash
-cd /home/triangle/research
+cd construction                           # from the repository root
 python3 -m venv .venv                      # once
-source elicitation/construction/env.sh                  # every shell: project-local caches, HOME, TMPDIR; activates .venv
-pip install -e elicitation                 # once (pins vllm 0.35.0, wordfreq 3.1.1, nltk 3.10.4)
+source env.sh                             # each shell, to activate the environment and local caches
+python -m pip install -e .                # install the construction dependencies
+mkdir -p -m 700 "$NLTK_DATA"
 python -m nltk.downloader -d "$NLTK_DATA" wordnet   # once
 hf download Qwen/Qwen3.8-27B-FP8 --revision c3a462cc3d38cf351f3b26cbd763469eeb74ef81
 hf download google/gemma-4-31B-it-qat-w4a16-ct --revision 52f3f65bc7a02d555763bc923bd1d9094898219d
@@ -55,16 +57,16 @@ hf download google/gemma-4-31B-it-qat-w4a16-ct --revision 52f3f65bc7a02d555763bc
 mkdir -p .cache/reference/wiktextract-enwiktionary-2026-10-01
 curl -L -o .cache/reference/wiktextract-enwiktionary-2026-10-01/raw-wiktextract-data.jsonl.gz \
      https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz
-python -I elicitation/construction/scripts/build_wiktionary_index.py   # checks into data/reference/wiktionary_manifest.json
+python -I scripts/build_wiktionary_index.py   # checks into data/reference/wiktionary_manifest.json
 ```
 
-The pinned extract's SHA-256 is in `data/reference/wiktionary_manifest.json`. kaikki.org replaces the file weekly, so a later download will differ: keep the original file. `env.sh` points `HOME` at `research/.home` for that shell, because some libraries write under `~` without another override; source it in a dedicated shell.
+The pinned extract's SHA-256 is in `data/reference/wiktionary_manifest.json`. kaikki.org replaces the file weekly, so a later download will differ: keep the original file. `env.sh` points `HOME` at `construction/.home` for that shell, because some libraries write under `~` without another override; source it in a dedicated shell.
 
 ## Commands
 
 ```bash
-source elicitation/construction/env.sh
-cd elicitation
+cd construction                           # from the repository root
+source env.sh
 python -m pytest -q                                                           # unit tests (no GPU)
 python scripts/build_inventories.py --taxonomy taxonomy/taxonomy_v0.3.1.json  # WordNet inventories + feasibility
 python scripts/run_pipeline.py --run-id <id> --domains ANI                    # build one domain
@@ -82,7 +84,7 @@ Long builds were run as owner-approved detached one-off jobs (`setsid nohup <com
 
 Several things carry a "v" number; they are independent. Each question and run records the versions it was built with.
 
-| Thing | Current | Earlier (code at tag `pre-cleanup-2026-12-10`) |
+| Thing | Current | Earlier versions |
 |---|---|---|
 | Dataset build (`data/runs/`) | **v2**: `v2-<DOMAIN>`, `v2-critic-recovery` | v1 pilot (`v1-ANI/FOD/TOL`); slice `slice-v0.2` |
 | Taxonomy (`taxonomy/`) | **v0.3.1** | v0.3; v0.2 (v1 pilot); v0.1 |
@@ -161,7 +163,7 @@ Inference uses vLLM 0.35.0 offline batch mode on one A100-40GB, capped at 95% me
 
 - **wordfreq 3.1.1:** code Apache-2.0; word-frequency data CC BY-SA 4.0. Its data is a 2021 snapshot and is no longer updated. Redistributing Zipf values with the dataset needs attribution, and possibly share-alike terms. [Package metadata](https://pypi.org/project/wordfreq/3.1.1/) · [Upstream notice](https://github.com/rspeer/wordfreq/blob/master/NOTICE.md)
 - **WordNet 3.0** (Princeton, via nltk): WordNet license, permissive with attribution.
-- **English Wiktionary** (dump 2026-10-01, extracted by wiktextract, from kaikki.org): CC BY-SA 4.0 and GFDL. Judge evidence quotes its definitions; a public release of the judgment records would need attribution and share-alike terms.
+- **English Wiktionary** (dump 2026-10-01, extracted by wiktextract, from kaikki.org): CC BY-SA 4.0 and GFDL. The judgment records include definitions from [Wiktionary contributors](https://en.wiktionary.org/). See the [source credits and CC BY-SA 4.0 terms](../README.md#license-and-sources) and the per-entry links in `wiktionary_sources.tsv` in the release reference archive.
 - **Model outputs:** generated questions and answers come from the two Apache-2.0 models above.
 
 ## Known limitations

@@ -1,7 +1,7 @@
 """Re-derive canonical forms, the checks that use them, and frequency on stored answers under the current rules
 (lexicon.CANONICAL_RULE, FREQUENCY_RULE_VERSION). Answers that now pass the deterministic checks are judged.
 
-Usage (from elicitation/construction/, after `source env.sh`):
+Usage (from construction/, after `source env.sh`):
     python scripts/recheck_answers.py --dry-run     # counts and the answers to judge; no LLM calls, nothing written
     python scripts/recheck_answers.py               # judges them (GPU) and writes answers_<CANONICAL_RULE>.jsonl
 

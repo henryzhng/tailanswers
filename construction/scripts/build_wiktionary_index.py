@@ -1,8 +1,8 @@
 """Build the local English-noun index from the pinned Wiktionary download.
 
-Run (from the project root, after `source elicitation/construction/env.sh`). The input is downloaded data,
+Run (from construction/, after `source env.sh`). The input is downloaded data,
 so Python runs isolated (-I):
-    python -I elicitation/construction/scripts/build_wiktionary_index.py
+    python -I scripts/build_wiktionary_index.py
 
 Writes the git-ignored index next to the download and a tracked manifest with the download's
 provenance and the build statistics.

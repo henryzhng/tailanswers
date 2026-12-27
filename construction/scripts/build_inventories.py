@@ -1,7 +1,7 @@
 """Build each leaf's WordNet reference inventory and summarize its frequency spread.
 
-Usage (from the project root, after `source elicitation/construction/env.sh`):
-    python elicitation/construction/scripts/build_inventories.py --taxonomy elicitation/construction/taxonomy/taxonomy_v0.1.json
+Usage (from construction/, after `source env.sh`):
+    python scripts/build_inventories.py --taxonomy taxonomy/taxonomy_v0.1.json
 
 Writes data/inventories/inventory_<taxonomy_version>.jsonl (one record per leaf and word) and
 prints, per leaf, the inventory size, frequency bands and the initial letters that look

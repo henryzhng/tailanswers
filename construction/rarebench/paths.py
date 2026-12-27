@@ -1,14 +1,14 @@
 """Project paths, and project-local cache locations for the libraries rarebench imports.
 
-Scripts are run after `source elicitation/construction/env.sh`, which sets the same variables. A process that never sourced it
+Scripts are run after `source env.sh`, which sets the same variables. A process that never sourced it
 (e.g. an IDE test runner) still gets them as defaults when it imports `rarebench`.
 """
 
 import os
 from pathlib import Path
 
-ELICITATION_ROOT = Path(__file__).resolve().parents[1]  # elicitation/construction
-PROJECT_ROOT = ELICITATION_ROOT.parents[1]
+ELICITATION_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = ELICITATION_ROOT
 
 TAXONOMY_DIR = ELICITATION_ROOT / "taxonomy"
 PROMPTS_DIR = ELICITATION_ROOT / "prompts"

@@ -1,7 +1,7 @@
 """Re-apply the current question gates (pipeline.GATES, GATES_VERSION) to finished runs, from their stored answers.
 No LLM calls. A run's own files keep the decisions it was built with; the new decisions go to a separate file.
 
-Usage (from elicitation/construction/):
+Usage (from construction/):
     python scripts/apply_gates.py --runs v2-ANI,v2-FOD,...   (default: the 12 v2 domain runs)
     python scripts/apply_gates.py --runs ... --answers answers_variant-v2.jsonl   (re-tagged answers)
 

@@ -1,6 +1,6 @@
 """Audit a merged release for answer overlap between held-out questions and the questions an optimizer can learn from.
 
-Usage (from elicitation/construction/, after `source env.sh`):
+Usage (from construction/, after `source env.sh`):
     python scripts/lab/audit_overlap.py [--release data/v1.0] [--out data/experiments/v1.0-overlap]
 
 Answers are compared by canonical form, over accepted, non-control seed answers. The "seen pool" is every question in a

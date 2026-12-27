@@ -1,6 +1,6 @@
 """Assemble V1 from the per-domain runs: select questions, assign splits, audit overlap.
 
-Usage (from elicitation/construction/, after `source env.sh`):
+Usage (from construction/, after `source env.sh`):
     python scripts/merge_v1.py --unseen-domains SCI,MED,IDE --version v1.0
 
 Inputs: data/runs/v1_merge_inputs.json lists the runs, the questions and answers file to read from each (accepted

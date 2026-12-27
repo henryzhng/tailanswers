@@ -1,7 +1,7 @@
 """Probe for the pending variant-name fix (awaiting owner approval; see README "Waiting on the owner").
 Counts how many variant_name tags a corrected rule would remove from stored v1-pilot answers, and whether any gate
 decision changes (under the current gates; the 2026-12-09 result, "none", was under gates-v1). No LLM calls.
-Usage (from the project root): python elicitation/construction/scripts/lab/probe_variant_fix.py ANI FOD
+Usage (from construction/): python scripts/lab/probe_variant_fix.py ANI FOD
 Written 2026-12-09 00:30 in .tmp/sizing/variant_fix_probe.py; moved here unchanged apart from this docstring.
 """
 import json, re, sys, unicodedata
@@ -30,7 +30,7 @@ def is_variant_sense_v2(sense):
     return False
 
 for dom in sys.argv[1:]:
-    rows = [json.loads(l) for l in open(f"elicitation/construction/data/runs/v1-{dom}/answers.jsonl")]
+    rows = [json.loads(l) for l in open(f"data/runs/v1-{dom}/answers.jsonl")]
     flips, kept = [], 0
     for r in rows:
         if not r.get("variant_name") or r["verdict"] != "accept":
@@ -58,9 +58,9 @@ def relabel(r):
     still = (not picked) or all(is_variant_sense_v2(ss[p - 1]) for p in picked)
     return {**r, "variant_name": still}
 for dom in sys.argv[1:]:
-    qs = [json.loads(l) for l in open(f"elicitation/construction/data/runs/v1-{dom}/questions.jsonl")]
+    qs = [json.loads(l) for l in open(f"data/runs/v1-{dom}/questions.jsonl")]
     ans = {}
-    for l in open(f"elicitation/construction/data/runs/v1-{dom}/answers.jsonl"):
+    for l in open(f"data/runs/v1-{dom}/answers.jsonl"):
         r = json.loads(l); ans.setdefault(r["question_id"], []).append(relabel(r))
     rescued = [q["question_id"] for q in qs if q["status"] == "rejected_gates" and gate_results(ans.get(q["question_id"], []))["passes_gates"]]
     lost = [q["question_id"] for q in qs if q["status"] == "accepted" and not gate_results(ans[q["question_id"]])["passes_gates"]]

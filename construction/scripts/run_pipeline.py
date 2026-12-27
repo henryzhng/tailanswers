@@ -1,18 +1,18 @@
 """Build benchmark questions and judged seed answers for selected taxonomy domains.
 
-Usage (from the project root, after `source elicitation/construction/env.sh`):
-    python elicitation/construction/scripts/run_pipeline.py --run-id v2-ANI --domains ANI
-    python elicitation/construction/scripts/run_pipeline.py --run-id dry-q --domains ANI --stop-after questions   # no answers
-    python elicitation/construction/scripts/run_pipeline.py --run-id v2-critic-recovery --domains <all> --questions-from <file.jsonl>
+Usage (from construction/, after `source env.sh`):
+    python scripts/run_pipeline.py --run-id v2-ANI --domains ANI
+    python scripts/run_pipeline.py --run-id dry-q --domains ANI --stop-after questions   # no answers
+    python scripts/run_pipeline.py --run-id v2-critic-recovery --domains <all> --questions-from <file.jsonl>
 
 --questions-from skips generation and runs the given question records (derived fields such as critic reviews and
 gate results are dropped and recomputed), e.g. to re-run questions under a new keep rule.
 
 Runs use the current versions: taxonomy v0.3.1 (default --taxonomy), propose_questions_v2, critic_v3 with
-critic-keep-v2, rubric v4, gates-v2. The v2 build used critic-keep-v1 and gates-v1 (pipeline.GATES_V1). The code
-for the v1 pilot and the slice (propose v1, critic v1/v2, rubrics v1/v2) is at git tag pre-cleanup-2026-12-10.
+critic-keep-v2, rubric v4, gates-v2. The v2 build used critic-keep-v1 and gates-v1 (pipeline.GATES_V1). The archived
+v1 pilot and slice outputs used earlier prompts and rubrics.
 
-Outputs go to elicitation/construction/data/runs/<run-id>/:
+Outputs go to data/runs/<run-id>/:
     config.json               models, revisions, library versions, settings, seed
     proposals.jsonl           LLM-proposed property/subgroup phrases, with status
     candidate_questions.jsonl every candidate question, its critic reviews, gate stats and status

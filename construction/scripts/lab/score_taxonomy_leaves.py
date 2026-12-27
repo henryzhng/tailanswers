@@ -5,7 +5,7 @@ Usable = inventory word attested by Wiktionary as a lowercase common noun with a
 Calibration (v2 build, 96 leaves, gates-v2 + critic recovery; rank correlation 0.9 between usable words and accepted
 questions): median accepted questions per leaf by usable words: < 40: 3, 40-59: 7, 60-99: 10, 100-199: 13, 200+: 19.
 
-Usage (from elicitation/construction/, after build_inventories.py for the taxonomy):
+Usage (from construction/, after build_inventories.py for the taxonomy):
     python scripts/lab/score_taxonomy_leaves.py --taxonomy taxonomy/taxonomy_v0.4.json --domains PPL,MED,SOC,IDE,COM,TIM
 """
 

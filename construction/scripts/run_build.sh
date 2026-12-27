@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Build domains one at a time with the current pipeline; each domain is run <prefix>-<DOMAIN>.
 # Long builds run as owner-approved detached one-off jobs (v3: approved 2026-12-10), e.g.
-#   cd /home/triangle/research
-#   setsid nohup bash elicitation/construction/scripts/run_build.sh v3 taxonomy/taxonomy_v0.4.json PPL MED > .tmp/v3_driver.log 2>&1 < /dev/null &
+#   cd construction
+#   setsid nohup bash scripts/run_build.sh v3 taxonomy/taxonomy_v0.4.json PPL MED > .tmp/v3_driver.log 2>&1 < /dev/null &
 # Finished domains are skipped (re-running resumes); a failed domain is retried once (LLM cache resumes it).
 # Progress: data/runs/<prefix>_status.txt. Full logs: .tmp/<prefix>_logs/ (not tracked).
 set -u
 PREFIX=$1; TAXONOMY=$2; shift 2; DOMAINS="$*"
-cd "$(dirname "$0")/.."  # elicitation/construction/
+cd "$(dirname "$0")/.."  # construction/
 source ./env.sh
 STATUS=data/runs/${PREFIX}_status.txt
 LOG_DIR="$PROJECT_ROOT/.tmp/${PREFIX}_logs"

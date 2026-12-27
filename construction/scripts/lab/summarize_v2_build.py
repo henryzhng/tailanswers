@@ -2,7 +2,7 @@
 controls, empty critic reviews. Reads data/runs/v2-<DOMAIN>/ only; no LLM calls. Writes
 data/experiments/v2-build-review/summary.json and prints the tables used in the report.
 
-Usage (from elicitation/construction/): python scripts/lab/summarize_v2_build.py
+Usage (from construction/): python scripts/lab/summarize_v2_build.py
 """
 
 import json
